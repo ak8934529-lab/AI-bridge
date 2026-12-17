@@ -1,18 +1,13 @@
-# secrets and credentials - never commit
+# secrets: .env holds a Figma API key; fetch-comments.js has a Figma token in a comment
 .env
 .env.*
-figma-ai-bridge/server/channels.json
 figma-comments/fetch-comments.js
 
-# archives that contain channels.json
-*.zip
-*.rar
-
-# dependencies and logs
-node_modules/
+# local lock files and logs
+*.lock
 *.log
 desktop.ini
-
-# local tool state
-.claude/
 .ignored_node_modules/
+
+# root node_modules links into other company code (Code/IQDS), do not publish
+/node_modules
