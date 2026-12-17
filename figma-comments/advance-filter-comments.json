@@ -1,0 +1,210 @@
+[
+  {
+    "id": "2023580165",
+    "node_id": "8:66240",
+    "offset": {
+      "x": 450,
+      "y": 216
+    },
+    "node_name": "(not pinned to a frame)",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-25T18:54:14.905Z",
+    "resolved": true,
+    "message": "this not clear.",
+    "replies": []
+  },
+  {
+    "id": "2026601677",
+    "node_id": "36:37070",
+    "offset": {
+      "x": 1101,
+      "y": 93
+    },
+    "node_name": "AI has filled rules",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-28T07:15:23.829Z",
+    "resolved": true,
+    "message": "This needs to be part of lead listing page, should be available to users without even opening the advanced filter section",
+    "replies": []
+  },
+  {
+    "id": "2026948015",
+    "node_id": "36:37093",
+    "offset": {
+      "x": 117,
+      "y": 20
+    },
+    "node_name": "AI search",
+    "author": "aditya",
+    "created_at": "2026-11-29T20:32:06.917Z",
+    "resolved": false,
+    "message": "AI Search incorporation in lead listing page",
+    "replies": []
+  },
+  {
+    "id": "2026606913",
+    "node_id": "37:39800",
+    "offset": {
+      "x": 1239,
+      "y": 28
+    },
+    "node_name": "Empty state",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-28T07:47:17.340Z",
+    "resolved": true,
+    "message": "this option should be available only once the filter has been applied.",
+    "replies": []
+  },
+  {
+    "id": "2026607987",
+    "node_id": "37:39800",
+    "offset": {
+      "x": 964,
+      "y": 96
+    },
+    "node_name": "Empty state",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-28T07:54:39.983Z",
+    "resolved": true,
+    "message": "this AI search is needed on the lead listing page as well, even when advanced filter is not opened.",
+    "replies": []
+  },
+  {
+    "id": "2026608704",
+    "node_id": "36:27181",
+    "offset": {
+      "x": 716,
+      "y": 41
+    },
+    "node_name": "Field panel · all fields",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-28T07:59:24.339Z",
+    "resolved": true,
+    "message": "give option to hide this section",
+    "replies": []
+  },
+  {
+    "id": "2026608883",
+    "node_id": "36:27181",
+    "offset": {
+      "x": 691,
+      "y": 384
+    },
+    "node_name": "Field panel · all fields",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-28T08:00:35.785Z",
+    "resolved": true,
+    "message": "This PLUS sign is giving feel like it will open list of sub fields. better to make it check box",
+    "replies": []
+  },
+  {
+    "id": "2026608957",
+    "node_id": "36:27181",
+    "offset": {
+      "x": 1178,
+      "y": 35
+    },
+    "node_name": "Field panel · all fields",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-28T08:01:07.796Z",
+    "resolved": true,
+    "message": "when will this number appear.",
+    "replies": []
+  },
+  {
+    "id": "2026606742",
+    "node_id": "36:37841",
+    "offset": {
+      "x": 604,
+      "y": 277
+    },
+    "node_name": "Filled",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-28T07:46:14.214Z",
+    "resolved": false,
+    "message": "user should be able to see SAVED and SHARED filters",
+    "replies": [
+      {
+        "author": "aditya",
+        "created_at": "2026-11-29T20:30:54.922Z",
+        "message": "okay"
+      }
+    ]
+  },
+  {
+    "id": "2026609319",
+    "node_id": "75:43981",
+    "offset": {
+      "x": 860,
+      "y": 325
+    },
+    "node_name": "lead listing page",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-28T08:03:15.502Z",
+    "resolved": false,
+    "message": "create complete view - how is lead listing page looking when filter is applied \n\nhow to remove filter",
+    "replies": [
+      {
+        "author": "aditya",
+        "created_at": "2026-11-29T20:30:45.098Z",
+        "message": "i have added an sample of how this screen will look when filters are applied \n\nif required ill create more different samples which can showcase them properly"
+      }
+    ]
+  },
+  {
+    "id": "2023583032",
+    "node_id": "19:52136",
+    "offset": {
+      "x": 747,
+      "y": 509
+    },
+    "node_name": "Sample 2A · Choosing values",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-25T18:56:45.677Z",
+    "resolved": true,
+    "message": "section for Ai search is missing",
+    "replies": []
+  },
+  {
+    "id": "2023591525",
+    "node_id": "19:52136",
+    "offset": {
+      "x": 627,
+      "y": 672
+    },
+    "node_name": "Sample 2A · Choosing values",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-25T19:04:33.728Z",
+    "resolved": true,
+    "message": "where will be the save filter option",
+    "replies": []
+  },
+  {
+    "id": "2023592086",
+    "node_id": "19:52136",
+    "offset": {
+      "x": 736,
+      "y": 681
+    },
+    "node_name": "Sample 2A · Choosing values",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-25T19:05:04.692Z",
+    "resolved": true,
+    "message": "design for the provision of sharing a filter.",
+    "replies": []
+  },
+  {
+    "id": "2023578836",
+    "node_id": "19:51180",
+    "offset": {
+      "x": 756,
+      "y": 443
+    },
+    "node_name": "Sample 2A · Field picker with a search",
+    "author": "Alkendra Singh",
+    "created_at": "2026-11-25T18:53:07.337Z",
+    "resolved": true,
+    "message": "shared design which is showing all fields is  better approach. you can exxtend the frame size",
+    "replies": []
+  }
+]

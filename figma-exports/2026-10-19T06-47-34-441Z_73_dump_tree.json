@@ -1,0 +1,3729 @@
+{
+  "id": "40000798:28312",
+  "name": "Main Admin Dashboard",
+  "type": "FRAME",
+  "x": 25421,
+  "y": 10288,
+  "w": 1366,
+  "h": 768,
+  "fill": [
+    "#ffffff"
+  ],
+  "clip": true,
+  "children": [
+    {
+      "id": "40000798:28313",
+      "name": "Quiz",
+      "type": "FRAME",
+      "x": 19,
+      "y": 21,
+      "w": 1329,
+      "h": 726.84,
+      "rotation": 0,
+      "fill": [
+        "#ffffff"
+      ],
+      "fillStyle": "Neutral/White",
+      "stroke": [
+        "#efeefc"
+      ],
+      "strokeWidth": 1.3491030931472778,
+      "strokeStyle": "Neutral/Grey 5",
+      "radius": 21.585649490356445,
+      "effects": [
+        {
+          "type": "shadow",
+          "x": 5.396412372589111,
+          "y": 5.396412372589111,
+          "blur": 48.567718505859375,
+          "spread": 6.7455153465271,
+          "color": "#150e4914"
+        }
+      ],
+      "clip": true,
+      "constraints": {
+        "h": "CENTER",
+        "v": "CENTER"
+      },
+      "children": [
+        {
+          "id": "40000798:28314",
+          "name": "Frame 1984077957",
+          "type": "FRAME",
+          "x": 0,
+          "y": -1.01,
+          "w": 1329,
+          "h": 66.58,
+          "rotation": 0,
+          "fill": [
+            "#1e2776"
+          ],
+          "clip": true,
+          "layout": {
+            "dir": "row",
+            "gap": 797.8054809570312,
+            "padding": [
+              18.24713897705078,
+              33.453086853027344,
+              18.24713897705078,
+              33.453086853027344
+            ],
+            "align": "SPACE_BETWEEN",
+            "cross": "CENTER",
+            "sizing": [
+              "FIXED",
+              "AUTO"
+            ]
+          },
+          "constraints": {
+            "h": "CENTER",
+            "v": "MIN"
+          },
+          "children": [
+            {
+              "id": "40000798:28315",
+              "name": "<Section Name> Analysis",
+              "type": "TEXT",
+              "x": 33.45,
+              "y": 21.29,
+              "w": 194,
+              "h": 24,
+              "rotation": 0,
+              "fill": [
+                "#ffffff"
+              ],
+              "sizing": [
+                "HUG",
+                "HUG"
+              ],
+              "text": {
+                "chars": "<Section Name> Analysis",
+                "family": "Rubik",
+                "style": "Medium",
+                "size": 16.189239501953125,
+                "lineHeight": "150%",
+                "align": "left",
+                "autoResize": "WIDTH_AND_HEIGHT"
+              }
+            },
+            {
+              "id": "40000798:28316",
+              "name": "Frame 1984077958",
+              "type": "FRAME",
+              "x": 1150.81,
+              "y": 18.25,
+              "w": 144.74,
+              "h": 30.08,
+              "rotation": 0,
+              "stroke": [
+                "#ffffff"
+              ],
+              "strokeWidth": 1.0137299299240112,
+              "radius": 4.054919719696045,
+              "clip": true,
+              "layout": {
+                "dir": "row",
+                "gap": 10.137299537658691,
+                "padding": [
+                  3.041189670562744,
+                  14.192218780517578,
+                  3.041189670562744,
+                  14.192218780517578
+                ],
+                "align": "CENTER",
+                "cross": "CENTER",
+                "sizing": [
+                  "AUTO",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "HUG",
+                "HUG"
+              ],
+              "children": [
+                {
+                  "id": "40000798:28317",
+                  "name": "Show",
+                  "type": "FRAME",
+                  "x": 14.19,
+                  "y": 6.93,
+                  "w": 16.22,
+                  "h": 16.22,
+                  "fill": [
+                    {
+                      "visible": false,
+                      "type": "SOLID"
+                    }
+                  ],
+                  "clip": true,
+                  "sizing": [
+                    "FIXED",
+                    "FIXED"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000798:28318",
+                      "name": "Group",
+                      "type": "GROUP",
+                      "x": 0,
+                      "y": 2.41,
+                      "w": 16.22,
+                      "h": 11.4,
+                      "children": [
+                        {
+                          "id": "40000798:28319",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "x": 4.94,
+                          "y": 4.94,
+                          "w": 6.34,
+                          "h": 6.34,
+                          "fill": [
+                            "#ffffff"
+                          ]
+                        },
+                        {
+                          "id": "40000798:28320",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "x": 0,
+                          "y": 2.41,
+                          "w": 16.22,
+                          "h": 11.4,
+                          "fill": [
+                            "#ffffff"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:28321",
+                  "name": "My Answers",
+                  "type": "TEXT",
+                  "x": 40.55,
+                  "y": 3.04,
+                  "w": 90,
+                  "h": 24,
+                  "fill": [
+                    "#ffffff"
+                  ],
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "text": {
+                    "chars": "My Answers",
+                    "family": "Rubik",
+                    "style": "Regular",
+                    "size": 16.189239501953125,
+                    "lineHeight": "150%",
+                    "align": "left",
+                    "autoResize": "WIDTH_AND_HEIGHT"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "40000798:28322",
+          "name": "Frame 1984078241",
+          "type": "FRAME",
+          "x": 33,
+          "y": 96,
+          "w": 1263,
+          "h": 168,
+          "layout": {
+            "dir": "col",
+            "gap": 20,
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align": "MIN",
+            "cross": "MIN",
+            "sizing": [
+              "AUTO",
+              "FIXED"
+            ]
+          },
+          "constraints": {
+            "h": "MIN",
+            "v": "MIN"
+          },
+          "children": [
+            {
+              "id": "40000798:28323",
+              "name": "Time Spend Analysis",
+              "type": "TEXT",
+              "x": 0,
+              "y": 0,
+              "w": 1263,
+              "h": 15,
+              "rotation": 0,
+              "fill": [
+                "#000000"
+              ],
+              "sizing": [
+                "FILL",
+                "HUG"
+              ],
+              "text": {
+                "chars": "Time Spend Analysis",
+                "family": "Rubik",
+                "style": "Medium",
+                "size": 22,
+                "lineHeight": "auto",
+                "align": "left",
+                "autoResize": "HEIGHT"
+              }
+            },
+            {
+              "id": "40000798:28324",
+              "name": "Frame 1984077956",
+              "type": "FRAME",
+              "x": 0,
+              "y": 35,
+              "w": 1263,
+              "h": 133,
+              "rotation": 0,
+              "layout": {
+                "dir": "col",
+                "gap": -1.2800023555755615,
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "align": "MIN",
+                "cross": "MIN",
+                "sizing": [
+                  "FIXED",
+                  "FIXED"
+                ]
+              },
+              "sizing": [
+                "FILL",
+                "FIXED"
+              ],
+              "children": [
+                {
+                  "id": "40000798:28325",
+                  "name": "Frame 1984077953",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 1263,
+                  "h": 33.6,
+                  "fill": [
+                    "#efeefc"
+                  ],
+                  "clip": true,
+                  "layout": {
+                    "dir": "row",
+                    "gap": -1.2800023555755615,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "MIN",
+                    "sizing": [
+                      "FIXED",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000798:28326",
+                      "name": "Frame 1984077950",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28327",
+                          "name": "Question Label",
+                          "type": "TEXT",
+                          "x": 69.3,
+                          "y": 12.8,
+                          "w": 82,
+                          "h": 8,
+                          "rotation": 0,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Question Label ",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28328",
+                      "name": "Frame 1984077955",
+                      "type": "FRAME",
+                      "x": 219.32,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "rotation": 0,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28329",
+                          "name": "Total Question",
+                          "type": "TEXT",
+                          "x": 70.8,
+                          "y": 12.8,
+                          "w": 79,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Total Question",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28330",
+                      "name": "Frame 1984077951",
+                      "type": "FRAME",
+                      "x": 438.64,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "rotation": 0,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28331",
+                          "name": "Correct",
+                          "type": "TEXT",
+                          "x": 90.3,
+                          "y": 12.8,
+                          "w": 40,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Correct",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28332",
+                      "name": "Frame 1984077952",
+                      "type": "FRAME",
+                      "x": 657.96,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "rotation": 0,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28333",
+                          "name": "Incorrect",
+                          "type": "TEXT",
+                          "x": 85.3,
+                          "y": 12.8,
+                          "w": 50,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Incorrect",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28334",
+                      "name": "Frame 1984077953",
+                      "type": "FRAME",
+                      "x": 877.28,
+                      "y": 0,
+                      "w": 166.4,
+                      "h": 33.6,
+                      "rotation": 0,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28335",
+                          "name": "Obtained Marks",
+                          "type": "TEXT",
+                          "x": 39.7,
+                          "y": 12.8,
+                          "w": 87,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Obtained Marks",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28336",
+                      "name": "Frame 1984077954",
+                      "type": "FRAME",
+                      "x": 1042.4,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "rotation": 0,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28337",
+                          "name": "Time Spent",
+                          "type": "TEXT",
+                          "x": 79.8,
+                          "y": 12.8,
+                          "w": 61,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Time Spent",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:28338",
+                  "name": "Frame 1984078236",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 32.32,
+                  "w": 1263,
+                  "h": 33.6,
+                  "rotation": 0,
+                  "layout": {
+                    "dir": "row",
+                    "gap": -1.2800023555755615,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "MIN",
+                    "sizing": [
+                      "FIXED",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000798:28339",
+                      "name": "Frame 1984077950",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28340",
+                          "name": "Easy",
+                          "type": "TEXT",
+                          "x": 97.8,
+                          "y": 12.8,
+                          "w": 25,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Easy",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28341",
+                      "name": "Frame 1984077955",
+                      "type": "FRAME",
+                      "x": 219.32,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28342",
+                          "name": "10",
+                          "type": "TEXT",
+                          "x": 103.3,
+                          "y": 12.8,
+                          "w": 14,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "10",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28343",
+                      "name": "Frame 1984077951",
+                      "type": "FRAME",
+                      "x": 438.64,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28344",
+                          "name": "5",
+                          "type": "TEXT",
+                          "x": 106.8,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "5",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28345",
+                      "name": "Frame 1984077952",
+                      "type": "FRAME",
+                      "x": 657.96,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28346",
+                          "name": "5",
+                          "type": "TEXT",
+                          "x": 106.8,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "5",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28347",
+                      "name": "Frame 1984077953",
+                      "type": "FRAME",
+                      "x": 877.28,
+                      "y": 0,
+                      "w": 166.4,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28348",
+                          "name": "0",
+                          "type": "TEXT",
+                          "x": 79.7,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "0",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28349",
+                      "name": "Frame 1984077954",
+                      "type": "FRAME",
+                      "x": 1042.4,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28350",
+                          "name": "0",
+                          "type": "TEXT",
+                          "x": 106.8,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "0",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:28351",
+                  "name": "Frame 1984078235",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 64.64,
+                  "w": 1263,
+                  "h": 33.6,
+                  "rotation": 0,
+                  "layout": {
+                    "dir": "row",
+                    "gap": -1.2800023555755615,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "MIN",
+                    "sizing": [
+                      "FIXED",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000798:28352",
+                      "name": "Frame 1984077950",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28353",
+                          "name": "Medium",
+                          "type": "TEXT",
+                          "x": 87.3,
+                          "y": 12.8,
+                          "w": 46,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Medium",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28354",
+                      "name": "Frame 1984077955",
+                      "type": "FRAME",
+                      "x": 219.32,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28355",
+                          "name": "10",
+                          "type": "TEXT",
+                          "x": 103.3,
+                          "y": 12.8,
+                          "w": 14,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "10",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28356",
+                      "name": "Frame 1984077951",
+                      "type": "FRAME",
+                      "x": 438.64,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28357",
+                          "name": "5",
+                          "type": "TEXT",
+                          "x": 106.8,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "5",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28358",
+                      "name": "Frame 1984077952",
+                      "type": "FRAME",
+                      "x": 657.96,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28359",
+                          "name": "5",
+                          "type": "TEXT",
+                          "x": 106.8,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "5",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28360",
+                      "name": "Frame 1984077953",
+                      "type": "FRAME",
+                      "x": 877.28,
+                      "y": 0,
+                      "w": 166.4,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28361",
+                          "name": "0",
+                          "type": "TEXT",
+                          "x": 79.7,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "0",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28362",
+                      "name": "Frame 1984077954",
+                      "type": "FRAME",
+                      "x": 1042.4,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28363",
+                          "name": "0",
+                          "type": "TEXT",
+                          "x": 106.8,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "0",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:28364",
+                  "name": "Frame 1984078238",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 96.96,
+                  "w": 1263,
+                  "h": 33.6,
+                  "rotation": 0,
+                  "layout": {
+                    "dir": "row",
+                    "gap": -1.2800023555755615,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "MIN",
+                    "sizing": [
+                      "FIXED",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000798:28365",
+                      "name": "Frame 1984077950",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28366",
+                          "name": "Heard",
+                          "type": "TEXT",
+                          "x": 93.3,
+                          "y": 12.8,
+                          "w": 34,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Heard",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28367",
+                      "name": "Frame 1984077955",
+                      "type": "FRAME",
+                      "x": 219.32,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28368",
+                          "name": "10",
+                          "type": "TEXT",
+                          "x": 103.3,
+                          "y": 12.8,
+                          "w": 14,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "10",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28369",
+                      "name": "Frame 1984077951",
+                      "type": "FRAME",
+                      "x": 438.64,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28370",
+                          "name": "5",
+                          "type": "TEXT",
+                          "x": 106.8,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "5",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28371",
+                      "name": "Frame 1984077952",
+                      "type": "FRAME",
+                      "x": 657.96,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28372",
+                          "name": "5",
+                          "type": "TEXT",
+                          "x": 106.8,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "5",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28373",
+                      "name": "Frame 1984077953",
+                      "type": "FRAME",
+                      "x": 877.28,
+                      "y": 0,
+                      "w": 166.4,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28374",
+                          "name": "0",
+                          "type": "TEXT",
+                          "x": 79.7,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "0",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28375",
+                      "name": "Frame 1984077954",
+                      "type": "FRAME",
+                      "x": 1042.4,
+                      "y": 0,
+                      "w": 220.6,
+                      "h": 33.6,
+                      "stroke": [
+                        "#6a5ae0"
+                      ],
+                      "strokeWidth": 1.2800023555755615,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 12.800024032592773,
+                        "padding": [
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773,
+                          12.800024032592773
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28376",
+                          "name": "0",
+                          "type": "TEXT",
+                          "x": 106.8,
+                          "y": 12.8,
+                          "w": 7,
+                          "h": 8,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "0",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 11.552290916442871,
+                            "lineHeight": 18.38,
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "40000798:28377",
+          "name": "Frame 1984077961",
+          "type": "FRAME",
+          "x": 33,
+          "y": 666.55,
+          "w": 1264,
+          "h": 38.38,
+          "rotation": 0,
+          "layout": {
+            "dir": "row",
+            "gap": 35.706214904785156,
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align": "SPACE_BETWEEN",
+            "cross": "MIN",
+            "sizing": [
+              "FIXED",
+              "AUTO"
+            ]
+          },
+          "constraints": {
+            "h": "MIN",
+            "v": "MIN"
+          },
+          "children": [
+            {
+              "id": "40000798:28378",
+              "name": "Filter",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "w": 105.61,
+              "h": 38.38,
+              "fill": [
+                {
+                  "visible": false,
+                  "type": "SOLID"
+                }
+              ],
+              "stroke": [
+                "#6a5ae0"
+              ],
+              "strokeWidth": 1.1902071237564087,
+              "radius": 9.52165699005127,
+              "clip": true,
+              "layout": {
+                "dir": "row",
+                "gap": 15.472692489624023,
+                "padding": [
+                  1.1902071237564087,
+                  23.804141998291016,
+                  1.1902071237564087,
+                  23.804141998291016
+                ],
+                "align": "CENTER",
+                "cross": "CENTER",
+                "sizing": [
+                  "AUTO",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "HUG",
+                "HUG"
+              ],
+              "children": [
+                {
+                  "id": "40000798:28379",
+                  "name": "Previous",
+                  "type": "TEXT",
+                  "x": 23.8,
+                  "y": 1.19,
+                  "w": 58,
+                  "h": 36,
+                  "fill": [
+                    "#6a5ae0"
+                  ],
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "text": {
+                    "chars": "Previous",
+                    "family": "Noto Sans",
+                    "style": "Regular",
+                    "size": 14.282485961914062,
+                    "lineHeight": 35.71,
+                    "align": "left",
+                    "autoResize": "WIDTH_AND_HEIGHT"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "40000798:28380",
+              "name": "Filter",
+              "type": "FRAME",
+              "x": 1184.39,
+              "y": 0,
+              "w": 79.61,
+              "h": 38.38,
+              "fill": [
+                "#6a5ae0"
+              ],
+              "stroke": [
+                {
+                  "visible": false,
+                  "type": "SOLID"
+                }
+              ],
+              "strokeWidth": 1.1902071237564087,
+              "radius": 9.52165699005127,
+              "clip": true,
+              "layout": {
+                "dir": "row",
+                "gap": 15.472692489624023,
+                "padding": [
+                  1.1902071237564087,
+                  23.804141998291016,
+                  1.1902071237564087,
+                  23.804141998291016
+                ],
+                "align": "CENTER",
+                "cross": "CENTER",
+                "sizing": [
+                  "AUTO",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "HUG",
+                "HUG"
+              ],
+              "children": [
+                {
+                  "id": "40000798:28381",
+                  "name": "Next",
+                  "type": "TEXT",
+                  "x": 23.8,
+                  "y": 1.19,
+                  "w": 32,
+                  "h": 36,
+                  "fill": [
+                    "#ffffff"
+                  ],
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "text": {
+                    "chars": "Next",
+                    "family": "Noto Sans",
+                    "style": "Regular",
+                    "size": 14.282485961914062,
+                    "lineHeight": 35.71,
+                    "align": "left",
+                    "autoResize": "WIDTH_AND_HEIGHT"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "40000798:28382",
+          "name": "Frame 1984078254",
+          "type": "FRAME",
+          "x": 33,
+          "y": 285,
+          "w": 528,
+          "h": 366,
+          "fill": [
+            "#ffffff"
+          ],
+          "radius": 12,
+          "effects": [
+            {
+              "type": "shadow",
+              "x": 4,
+              "y": 4,
+              "blur": 24,
+              "spread": 3,
+              "color": "#00000014"
+            }
+          ],
+          "layout": {
+            "dir": "col",
+            "gap": 32,
+            "padding": [
+              25,
+              24,
+              25,
+              24
+            ],
+            "align": "MIN",
+            "cross": "MIN",
+            "sizing": [
+              "FIXED",
+              "AUTO"
+            ]
+          },
+          "constraints": {
+            "h": "MIN",
+            "v": "MIN"
+          },
+          "children": [
+            {
+              "id": "40000798:28383",
+              "name": "Time Spend Analysis",
+              "type": "TEXT",
+              "x": 24,
+              "y": 25,
+              "w": 480,
+              "h": 15,
+              "rotation": 0,
+              "fill": [
+                "#000000"
+              ],
+              "sizing": [
+                "FILL",
+                "HUG"
+              ],
+              "text": {
+                "chars": "Time Spend Analysis",
+                "family": "Rubik",
+                "style": "Medium",
+                "size": 21.17589569091797,
+                "lineHeight": "auto",
+                "align": "left",
+                "autoResize": "HEIGHT"
+              }
+            },
+            {
+              "id": "40000798:28384",
+              "name": "Frame 1984078249",
+              "type": "FRAME",
+              "x": 24,
+              "y": 72,
+              "w": 480,
+              "h": 268,
+              "layout": {
+                "dir": "row",
+                "gap": 28.876222610473633,
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "align": "SPACE_BETWEEN",
+                "cross": "CENTER",
+                "sizing": [
+                  "FIXED",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "FIXED",
+                "HUG"
+              ],
+              "children": [
+                {
+                  "id": "40000798:28385",
+                  "name": "Frame 1984078239",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 268,
+                  "h": 268,
+                  "sizing": [
+                    "FIXED",
+                    "FIXED"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000798:28386",
+                      "name": "Ellipse 199",
+                      "type": "ELLIPSE",
+                      "x": 0,
+                      "y": 0.06,
+                      "w": 268,
+                      "h": 268,
+                      "rotation": 0,
+                      "fill": [
+                        "#ffd966"
+                      ],
+                      "constraints": {
+                        "h": "MIN",
+                        "v": "CENTER"
+                      }
+                    },
+                    {
+                      "id": "40000798:28387",
+                      "name": "Ellipse 201",
+                      "type": "ELLIPSE",
+                      "x": 0,
+                      "y": 0.06,
+                      "w": 268,
+                      "h": 268,
+                      "rotation": 0,
+                      "fill": [
+                        "#85e0a3"
+                      ],
+                      "constraints": {
+                        "h": "MIN",
+                        "v": "CENTER"
+                      }
+                    },
+                    {
+                      "id": "40000798:28388",
+                      "name": "Ellipse 200",
+                      "type": "ELLIPSE",
+                      "x": 0,
+                      "y": 0.06,
+                      "w": 268,
+                      "h": 268,
+                      "rotation": 0,
+                      "fill": [
+                        "#ffafa3"
+                      ],
+                      "constraints": {
+                        "h": "MIN",
+                        "v": "CENTER"
+                      }
+                    },
+                    {
+                      "id": "40000798:28389",
+                      "name": "Group 1410103666",
+                      "type": "GROUP",
+                      "x": -146.94,
+                      "y": 47.77,
+                      "w": 159.22,
+                      "h": 8.9,
+                      "children": [
+                        {
+                          "id": "40000798:28390",
+                          "name": "Frame 1984078240",
+                          "type": "FRAME",
+                          "x": -146.94,
+                          "y": 47.77,
+                          "w": 159.22,
+                          "h": 8.9,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 10.156221389770508,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "CENTER",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "AUTO"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28391",
+                      "name": "Frame 1984078250",
+                      "type": "FRAME",
+                      "x": 102.73,
+                      "y": 100.33,
+                      "w": 63.29,
+                      "h": 68.07,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 8.933335304260254,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "FIXED"
+                        ]
+                      },
+                      "constraints": {
+                        "h": "CENTER",
+                        "v": "CENTER"
+                      },
+                      "children": [
+                        {
+                          "id": "40000798:28392",
+                          "name": "fi_3239945",
+                          "type": "FRAME",
+                          "x": 7.58,
+                          "y": 0,
+                          "w": 48.14,
+                          "h": 48.14,
+                          "rotation": 0,
+                          "fill": [
+                            {
+                              "visible": false,
+                              "type": "SOLID"
+                            }
+                          ],
+                          "clip": true,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:28393",
+                              "name": "Group",
+                              "type": "GROUP",
+                              "x": 0,
+                              "y": 0,
+                              "w": 48.14,
+                              "h": 48.14,
+                              "rotation": 0,
+                              "children": [
+                                {
+                                  "id": "40000798:28394",
+                                  "name": "Group",
+                                  "type": "GROUP",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 48.14,
+                                  "h": 48.14,
+                                  "rotation": 0,
+                                  "children": [
+                                    {
+                                      "id": "40000798:28395",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "x": 0,
+                                      "y": 0,
+                                      "w": 48.14,
+                                      "h": 48.14,
+                                      "rotation": 0,
+                                      "fill": [
+                                        "#1e2776"
+                                      ]
+                                    },
+                                    {
+                                      "id": "40000798:28396",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "x": 22.47,
+                                      "y": 9.63,
+                                      "w": 11.23,
+                                      "h": 22.47,
+                                      "rotation": 0,
+                                      "fill": [
+                                        "#1e2776"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000798:28397",
+                          "name": "90 Mins",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 57.07,
+                          "w": 63.29,
+                          "h": 11,
+                          "rotation": 0,
+                          "fill": [
+                            "#1e2776"
+                          ],
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "90 Mins",
+                            "family": "Rubik",
+                            "style": "Medium",
+                            "size": 15.420248985290527,
+                            "lineHeight": "auto",
+                            "align": "center",
+                            "autoResize": "HEIGHT"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:28398",
+                  "name": "Frame 1984078248",
+                  "type": "FRAME",
+                  "x": 322.28,
+                  "y": 89.8,
+                  "w": 157.72,
+                  "h": 88.4,
+                  "layout": {
+                    "dir": "col",
+                    "gap": 21.56186866760254,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "MIN",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000798:28399",
+                      "name": "Frame 1984078251",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 146.72,
+                      "h": 15.09,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 8.624748229980469,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28400",
+                          "name": "Ellipse 202",
+                          "type": "ELLIPSE",
+                          "x": 0,
+                          "y": 0,
+                          "w": 15.09,
+                          "h": 15.09,
+                          "rotation": 0,
+                          "fill": [
+                            "#85e0a3"
+                          ],
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ]
+                        },
+                        {
+                          "id": "40000798:28401",
+                          "name": "Correct :- 30mins",
+                          "type": "TEXT",
+                          "x": 23.72,
+                          "y": 2.55,
+                          "w": 123,
+                          "h": 10,
+                          "rotation": 0,
+                          "fill": [
+                            "#1e2776"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Correct :- 30mins",
+                            "family": "Rubik",
+                            "style": "Medium",
+                            "size": 14.375869750976562,
+                            "lineHeight": "auto",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28402",
+                      "name": "Frame 1984078253",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 36.66,
+                      "w": 157.72,
+                      "h": 15.09,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 8.624748229980469,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28403",
+                          "name": "Ellipse 202",
+                          "type": "ELLIPSE",
+                          "x": 0,
+                          "y": 0,
+                          "w": 15.09,
+                          "h": 15.09,
+                          "rotation": 0,
+                          "fill": [
+                            "#ffafa3"
+                          ],
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ]
+                        },
+                        {
+                          "id": "40000798:28404",
+                          "name": "Incorrect :- 30mins",
+                          "type": "TEXT",
+                          "x": 23.72,
+                          "y": 2.55,
+                          "w": 134,
+                          "h": 10,
+                          "rotation": 0,
+                          "fill": [
+                            "#1e2776"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Incorrect :- 30mins",
+                            "family": "Rubik",
+                            "style": "Medium",
+                            "size": 14.375869750976562,
+                            "lineHeight": "auto",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28405",
+                      "name": "Frame 1984078252",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 73.31,
+                      "w": 140.72,
+                      "h": 15.09,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 8.624748229980469,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28406",
+                          "name": "Ellipse 202",
+                          "type": "ELLIPSE",
+                          "x": 0,
+                          "y": 0,
+                          "w": 15.09,
+                          "h": 15.09,
+                          "rotation": 0,
+                          "fill": [
+                            "#ffd966"
+                          ],
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ]
+                        },
+                        {
+                          "id": "40000798:28407",
+                          "name": "Others :- 30mins",
+                          "type": "TEXT",
+                          "x": 23.72,
+                          "y": 2.55,
+                          "w": 117,
+                          "h": 10,
+                          "rotation": 0,
+                          "fill": [
+                            "#1e2776"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Others :- 30mins",
+                            "family": "Rubik",
+                            "style": "Medium",
+                            "size": 14.375869750976562,
+                            "lineHeight": "auto",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "40000798:28408",
+          "name": "Frame 1984078257",
+          "type": "FRAME",
+          "x": 585,
+          "y": 285,
+          "w": 711,
+          "h": 366,
+          "fill": [
+            "#ffffff"
+          ],
+          "radius": 12,
+          "effects": [
+            {
+              "type": "shadow",
+              "x": 4,
+              "y": 4,
+              "blur": 24,
+              "spread": 3,
+              "color": "#00000014"
+            }
+          ],
+          "constraints": {
+            "h": "MIN",
+            "v": "MIN"
+          },
+          "children": [
+            {
+              "id": "40000798:28409",
+              "name": "Marks Analysis",
+              "type": "TEXT",
+              "x": 22,
+              "y": 25,
+              "w": 631,
+              "h": 15,
+              "rotation": 0,
+              "fill": [
+                "#000000"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "MIN"
+              },
+              "text": {
+                "chars": "Marks Analysis",
+                "family": "Rubik",
+                "style": "Medium",
+                "size": 21.34973907470703,
+                "lineHeight": "auto",
+                "align": "left",
+                "autoResize": "HEIGHT"
+              }
+            },
+            {
+              "id": "40000798:28410",
+              "name": "Vector",
+              "type": "VECTOR",
+              "x": 57.98,
+              "y": 321.61,
+              "w": 665.02,
+              "h": 0,
+              "rotation": 0,
+              "stroke": [
+                "#e0e0e0"
+              ],
+              "strokeWidth": 1.09159255027771,
+              "strokeAlign": "CENTER",
+              "constraints": {
+                "h": "MIN",
+                "v": "MIN"
+              }
+            },
+            {
+              "id": "40000798:28411",
+              "name": "Vector",
+              "type": "VECTOR",
+              "x": 58.16,
+              "y": 322.38,
+              "w": 232.06,
+              "h": 0,
+              "rotation": 90,
+              "fill": [
+                "#1e2776"
+              ],
+              "stroke": [
+                "#e0e0e0"
+              ],
+              "strokeWidth": 1.09159255027771,
+              "strokeAlign": "CENTER",
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              }
+            },
+            {
+              "id": "40000798:28412",
+              "name": "Frame 1984077982",
+              "type": "FRAME",
+              "x": 58.76,
+              "y": 73,
+              "w": 634.86,
+              "h": 267.85,
+              "rotation": 0,
+              "constraints": {
+                "h": "MIN",
+                "v": "MIN"
+              },
+              "children": [
+                {
+                  "id": "40000798:28413",
+                  "name": "Frame 1984077983",
+                  "type": "FRAME",
+                  "x": 6.24,
+                  "y": -7,
+                  "w": 70,
+                  "h": 282,
+                  "layout": {
+                    "dir": "col",
+                    "gap": 10.915924072265625,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "FIXED",
+                      "FIXED"
+                    ]
+                  },
+                  "constraints": {
+                    "h": "MIN",
+                    "v": "MIN"
+                  },
+                  "children": [
+                    {
+                      "id": "40000798:28414",
+                      "name": "Frame 1984077969",
+                      "type": "FRAME",
+                      "x": 9,
+                      "y": 0,
+                      "w": 52,
+                      "h": 255.37,
+                      "rotation": 0,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 4.36637020111084,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28415",
+                          "name": "100",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "w": 52,
+                          "h": 19,
+                          "fill": [
+                            "#1e2776"
+                          ],
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "100",
+                            "family": "Helvetica",
+                            "style": "Bold",
+                            "size": 16.37388801574707,
+                            "lineHeight": "auto",
+                            "align": "center",
+                            "autoResize": "HEIGHT"
+                          }
+                        },
+                        {
+                          "id": "40000798:28416",
+                          "name": "Frame 1984077976",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 23.37,
+                          "w": 52,
+                          "h": 232,
+                          "fill": [
+                            "#008ffb"
+                          ],
+                          "radius": 8.73274040222168,
+                          "clip": true,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28417",
+                      "name": "Not Visited",
+                      "type": "TEXT",
+                      "x": 6,
+                      "y": 266.28,
+                      "w": 58,
+                      "h": 14,
+                      "rotation": 0,
+                      "fill": [
+                        "#1e2776"
+                      ],
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "text": {
+                        "chars": "Not Visited",
+                        "family": "Helvetica",
+                        "style": "Regular",
+                        "size": 11.849969863891602,
+                        "lineHeight": "auto",
+                        "align": "center",
+                        "autoResize": "WIDTH_AND_HEIGHT"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:28418",
+                  "name": "Frame 1984077984",
+                  "type": "FRAME",
+                  "x": 133.27,
+                  "y": 89.9,
+                  "w": 88.43,
+                  "h": 184.04,
+                  "layout": {
+                    "dir": "col",
+                    "gap": 10.915924072265625,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "FIXED"
+                    ]
+                  },
+                  "constraints": {
+                    "h": "MIN",
+                    "v": "MIN"
+                  },
+                  "children": [
+                    {
+                      "id": "40000798:28419",
+                      "name": "Frame 1984077975",
+                      "type": "FRAME",
+                      "x": 18.68,
+                      "y": 0,
+                      "w": 51.07,
+                      "h": 159.13,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 4.36637020111084,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28420",
+                          "name": "45",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "w": 51.07,
+                          "h": 19,
+                          "fill": [
+                            "#1e2776"
+                          ],
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "45",
+                            "family": "Helvetica",
+                            "style": "Bold",
+                            "size": 16.37388801574707,
+                            "lineHeight": "auto",
+                            "align": "center",
+                            "autoResize": "HEIGHT"
+                          }
+                        },
+                        {
+                          "id": "40000798:28421",
+                          "name": "Frame 1984077977",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 23.37,
+                          "w": 51.07,
+                          "h": 135.76,
+                          "fill": [
+                            "#008ffb"
+                          ],
+                          "radius": 8.73274040222168,
+                          "clip": true,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28422",
+                      "name": "Not Answered",
+                      "type": "TEXT",
+                      "x": 7.22,
+                      "y": 170.04,
+                      "w": 74,
+                      "h": 14,
+                      "fill": [
+                        "#1e2776"
+                      ],
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "text": {
+                        "chars": "Not Answered",
+                        "family": "Helvetica",
+                        "style": "Regular",
+                        "size": 11.849969863891602,
+                        "lineHeight": "auto",
+                        "align": "center",
+                        "autoResize": "WIDTH_AND_HEIGHT"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:28423",
+                  "name": "Frame 1984077987",
+                  "type": "FRAME",
+                  "x": 285.22,
+                  "y": 89.9,
+                  "w": 64.77,
+                  "h": 184.04,
+                  "layout": {
+                    "dir": "col",
+                    "gap": 10.915924072265625,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "FIXED"
+                    ]
+                  },
+                  "constraints": {
+                    "h": "MIN",
+                    "v": "MIN"
+                  },
+                  "children": [
+                    {
+                      "id": "40000798:28424",
+                      "name": "Frame 1984077975",
+                      "type": "FRAME",
+                      "x": 6.85,
+                      "y": 0,
+                      "w": 51.07,
+                      "h": 159.13,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 4.36637020111084,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28425",
+                          "name": "45",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "w": 51.07,
+                          "h": 19,
+                          "fill": [
+                            "#1e2776"
+                          ],
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "45",
+                            "family": "Helvetica",
+                            "style": "Bold",
+                            "size": 16.37388801574707,
+                            "lineHeight": "auto",
+                            "align": "center",
+                            "autoResize": "HEIGHT"
+                          }
+                        },
+                        {
+                          "id": "40000798:28426",
+                          "name": "Frame 1984077977",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 23.37,
+                          "w": 51.07,
+                          "h": 135.76,
+                          "fill": [
+                            "#008ffb"
+                          ],
+                          "radius": 8.73274040222168,
+                          "clip": true,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28427",
+                      "name": "Answered",
+                      "type": "TEXT",
+                      "x": 5.88,
+                      "y": 170.04,
+                      "w": 53,
+                      "h": 14,
+                      "fill": [
+                        "#1e2776"
+                      ],
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "text": {
+                        "chars": "Answered",
+                        "family": "Helvetica",
+                        "style": "Regular",
+                        "size": 11.849969863891602,
+                        "lineHeight": "auto",
+                        "align": "center",
+                        "autoResize": "WIDTH_AND_HEIGHT"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:28428",
+                  "name": "Frame 1984077986",
+                  "type": "FRAME",
+                  "x": 412.27,
+                  "y": 89.9,
+                  "w": 94.66,
+                  "h": 198.04,
+                  "layout": {
+                    "dir": "col",
+                    "gap": 10.915924072265625,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "FIXED"
+                    ]
+                  },
+                  "constraints": {
+                    "h": "MIN",
+                    "v": "MIN"
+                  },
+                  "children": [
+                    {
+                      "id": "40000798:28429",
+                      "name": "Frame 1984077975",
+                      "type": "FRAME",
+                      "x": 21.8,
+                      "y": 0,
+                      "w": 51.07,
+                      "h": 159.13,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 4.36637020111084,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28430",
+                          "name": "45",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "w": 51.07,
+                          "h": 19,
+                          "fill": [
+                            "#1e2776"
+                          ],
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "45",
+                            "family": "Helvetica",
+                            "style": "Bold",
+                            "size": 16.37388801574707,
+                            "lineHeight": "auto",
+                            "align": "center",
+                            "autoResize": "HEIGHT"
+                          }
+                        },
+                        {
+                          "id": "40000798:28431",
+                          "name": "Frame 1984077977",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 23.37,
+                          "w": 51.07,
+                          "h": 135.76,
+                          "fill": [
+                            "#008ffb"
+                          ],
+                          "radius": 8.73274040222168,
+                          "clip": true,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28432",
+                      "name": "NOT Answered - to Review",
+                      "type": "TEXT",
+                      "x": 6.83,
+                      "y": 170.04,
+                      "w": 81,
+                      "h": 28,
+                      "fill": [
+                        "#1e2776"
+                      ],
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "text": {
+                        "chars": "NOT Answered\n- to Review",
+                        "family": "Helvetica",
+                        "style": "Regular",
+                        "size": 11.849969863891602,
+                        "lineHeight": "auto",
+                        "align": "center",
+                        "autoResize": "WIDTH_AND_HEIGHT"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:28433",
+                  "name": "Frame 1984077985",
+                  "type": "FRAME",
+                  "x": 550.45,
+                  "y": 118.55,
+                  "w": 70.99,
+                  "h": 169.4,
+                  "layout": {
+                    "dir": "col",
+                    "gap": 10.915924072265625,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "FIXED"
+                    ]
+                  },
+                  "constraints": {
+                    "h": "MIN",
+                    "v": "MIN"
+                  },
+                  "children": [
+                    {
+                      "id": "40000798:28434",
+                      "name": "Frame 1984077976",
+                      "type": "FRAME",
+                      "x": 9.96,
+                      "y": 0,
+                      "w": 51.07,
+                      "h": 130.48,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 4.36637020111084,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:28435",
+                          "name": "38",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "w": 51.07,
+                          "h": 19,
+                          "fill": [
+                            "#1e2776"
+                          ],
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "38",
+                            "family": "Helvetica",
+                            "style": "Bold",
+                            "size": 16.37388801574707,
+                            "lineHeight": "auto",
+                            "align": "center",
+                            "autoResize": "HEIGHT"
+                          }
+                        },
+                        {
+                          "id": "40000798:28436",
+                          "name": "Frame 1984077977",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 23.37,
+                          "w": 51.07,
+                          "h": 107.11,
+                          "fill": [
+                            "#008ffb"
+                          ],
+                          "radius": 8.73274040222168,
+                          "clip": true,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:28437",
+                      "name": "Answered - to Review",
+                      "type": "TEXT",
+                      "x": 5.5,
+                      "y": 141.4,
+                      "w": 60,
+                      "h": 28,
+                      "fill": [
+                        "#1e2776"
+                      ],
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "text": {
+                        "chars": "Answered\n- to Review",
+                        "family": "Helvetica",
+                        "style": "Regular",
+                        "size": 11.849969863891602,
+                        "lineHeight": "auto",
+                        "align": "center",
+                        "autoResize": "WIDTH_AND_HEIGHT"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "40000798:28438",
+              "name": "0",
+              "type": "TEXT",
+              "x": 41,
+              "y": 314,
+              "w": 7,
+              "h": 10.72,
+              "rotation": 0,
+              "fill": [
+                "#1e2776"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              },
+              "text": {
+                "chars": "0",
+                "family": "Helvetica",
+                "style": "Regular",
+                "size": 11.849969863891602,
+                "lineHeight": "auto",
+                "align": "center",
+                "autoResize": "NONE"
+              }
+            },
+            {
+              "id": "40000798:28439",
+              "name": "10",
+              "type": "TEXT",
+              "x": 35,
+              "y": 291,
+              "w": 14,
+              "h": 10.72,
+              "rotation": 0,
+              "fill": [
+                "#1e2776"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              },
+              "text": {
+                "chars": "10",
+                "family": "Helvetica",
+                "style": "Regular",
+                "size": 11.849969863891602,
+                "lineHeight": "auto",
+                "align": "center",
+                "autoResize": "NONE"
+              }
+            },
+            {
+              "id": "40000798:28440",
+              "name": "20",
+              "type": "TEXT",
+              "x": 35,
+              "y": 268,
+              "w": 14,
+              "h": 10.72,
+              "rotation": 0,
+              "fill": [
+                "#1e2776"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              },
+              "text": {
+                "chars": "20",
+                "family": "Helvetica",
+                "style": "Regular",
+                "size": 11.849969863891602,
+                "lineHeight": "auto",
+                "align": "center",
+                "autoResize": "NONE"
+              }
+            },
+            {
+              "id": "40000798:28441",
+              "name": "30",
+              "type": "TEXT",
+              "x": 35,
+              "y": 245,
+              "w": 14,
+              "h": 10.72,
+              "rotation": 0,
+              "fill": [
+                "#1e2776"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              },
+              "text": {
+                "chars": "30",
+                "family": "Helvetica",
+                "style": "Regular",
+                "size": 11.849969863891602,
+                "lineHeight": "auto",
+                "align": "center",
+                "autoResize": "NONE"
+              }
+            },
+            {
+              "id": "40000798:28442",
+              "name": "40",
+              "type": "TEXT",
+              "x": 35,
+              "y": 222,
+              "w": 14,
+              "h": 10.72,
+              "rotation": 0,
+              "fill": [
+                "#1e2776"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              },
+              "text": {
+                "chars": "40",
+                "family": "Helvetica",
+                "style": "Regular",
+                "size": 11.849969863891602,
+                "lineHeight": "auto",
+                "align": "center",
+                "autoResize": "NONE"
+              }
+            },
+            {
+              "id": "40000798:28443",
+              "name": "50",
+              "type": "TEXT",
+              "x": 35,
+              "y": 199,
+              "w": 14,
+              "h": 10.72,
+              "rotation": 0,
+              "fill": [
+                "#1e2776"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              },
+              "text": {
+                "chars": "50",
+                "family": "Helvetica",
+                "style": "Regular",
+                "size": 11.849969863891602,
+                "lineHeight": "auto",
+                "align": "center",
+                "autoResize": "NONE"
+              }
+            },
+            {
+              "id": "40000798:28444",
+              "name": "60",
+              "type": "TEXT",
+              "x": 35,
+              "y": 176,
+              "w": 14,
+              "h": 10.72,
+              "rotation": 0,
+              "fill": [
+                "#1e2776"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              },
+              "text": {
+                "chars": "60",
+                "family": "Helvetica",
+                "style": "Regular",
+                "size": 11.849969863891602,
+                "lineHeight": "auto",
+                "align": "center",
+                "autoResize": "NONE"
+              }
+            },
+            {
+              "id": "40000798:28445",
+              "name": "70",
+              "type": "TEXT",
+              "x": 35,
+              "y": 153,
+              "w": 14,
+              "h": 10.72,
+              "rotation": 0,
+              "fill": [
+                "#1e2776"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              },
+              "text": {
+                "chars": "70",
+                "family": "Helvetica",
+                "style": "Regular",
+                "size": 11.849969863891602,
+                "lineHeight": "auto",
+                "align": "center",
+                "autoResize": "NONE"
+              }
+            },
+            {
+              "id": "40000798:28446",
+              "name": "80",
+              "type": "TEXT",
+              "x": 35,
+              "y": 130,
+              "w": 14,
+              "h": 10.72,
+              "rotation": 0,
+              "fill": [
+                "#1e2776"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              },
+              "text": {
+                "chars": "80",
+                "family": "Helvetica",
+                "style": "Regular",
+                "size": 11.849969863891602,
+                "lineHeight": "auto",
+                "align": "center",
+                "autoResize": "NONE"
+              }
+            },
+            {
+              "id": "40000798:28447",
+              "name": "90",
+              "type": "TEXT",
+              "x": 35,
+              "y": 107,
+              "w": 14,
+              "h": 10.72,
+              "rotation": 0,
+              "fill": [
+                "#1e2776"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              },
+              "text": {
+                "chars": "90",
+                "family": "Helvetica",
+                "style": "Regular",
+                "size": 11.849969863891602,
+                "lineHeight": "auto",
+                "align": "center",
+                "autoResize": "NONE"
+              }
+            },
+            {
+              "id": "40000798:28448",
+              "name": "100",
+              "type": "TEXT",
+              "x": 27,
+              "y": 84.55,
+              "w": 20,
+              "h": 10.72,
+              "rotation": 0,
+              "fill": [
+                "#1e2776"
+              ],
+              "constraints": {
+                "h": "MIN",
+                "v": "CENTER"
+              },
+              "text": {
+                "chars": "100",
+                "family": "Helvetica",
+                "style": "Regular",
+                "size": 11.849969863891602,
+                "lineHeight": "auto",
+                "align": "center",
+                "autoResize": "NONE"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

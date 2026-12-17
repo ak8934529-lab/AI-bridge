@@ -1,0 +1,3771 @@
+{
+  "id": "40000798:16891",
+  "name": "List dialog",
+  "type": "FRAME",
+  "x": 13775,
+  "y": 12142,
+  "w": 636,
+  "h": 768,
+  "fill": [
+    "#fafbff"
+  ],
+  "radius": 8,
+  "clip": true,
+  "layout": {
+    "dir": "col",
+    "gap": 515,
+    "padding": [
+      18,
+      18,
+      18,
+      18
+    ],
+    "align": "SPACE_BETWEEN",
+    "cross": "CENTER",
+    "sizing": [
+      "FIXED",
+      "FIXED"
+    ]
+  },
+  "children": [
+    {
+      "id": "40000798:16892",
+      "name": "Frame 1984078033",
+      "type": "FRAME",
+      "x": 18,
+      "y": 18,
+      "w": 600,
+      "h": 362.65,
+      "layout": {
+        "dir": "col",
+        "gap": 19,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "align": "MIN",
+        "cross": "MAX",
+        "sizing": [
+          "AUTO",
+          "FIXED"
+        ]
+      },
+      "sizing": [
+        "FILL",
+        "HUG"
+      ],
+      "children": [
+        {
+          "id": "40000798:16893",
+          "name": "Group 2609910",
+          "type": "GROUP",
+          "x": 0,
+          "y": 0,
+          "w": 600,
+          "h": 24,
+          "sizing": [
+            "FILL",
+            "FIXED"
+          ],
+          "children": [
+            {
+              "id": "40000798:16894",
+              "name": "headline",
+              "type": "TEXT",
+              "x": 0,
+              "y": 2,
+              "w": 269,
+              "h": 20,
+              "fill": [
+                "#092c4c"
+              ],
+              "text": {
+                "chars": "Count of activities | <Lead Name>",
+                "segments": [
+                  {
+                    "chars": "Count of activities | <Lead Name>",
+                    "family": "Noto Sans",
+                    "style": "SemiBold",
+                    "size": 16,
+                    "color": "#092c4c"
+                  }
+                ],
+                "align": "left",
+                "autoResize": "WIDTH_AND_HEIGHT"
+              }
+            },
+            {
+              "id": "40000798:16895",
+              "name": "Auto-added frame",
+              "type": "FRAME",
+              "x": 568.35,
+              "y": 0,
+              "w": 31.65,
+              "h": 24,
+              "clip": true,
+              "layout": {
+                "dir": "row",
+                "gap": 10,
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "align": "MIN",
+                "cross": "MIN",
+                "sizing": [
+                  "FIXED",
+                  "FIXED"
+                ]
+              },
+              "children": [
+                {
+                  "id": "40000798:16896",
+                  "name": "close",
+                  "type": "GROUP",
+                  "x": 0,
+                  "y": 0,
+                  "w": 24,
+                  "h": 24,
+                  "sizing": [
+                    "FIXED",
+                    "FIXED"
+                  ],
+                  "absolute": true,
+                  "children": [
+                    {
+                      "id": "40000798:16897",
+                      "name": "Bounding box",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "w": 24,
+                      "h": 24,
+                      "fill": [
+                        "#d9d9d9"
+                      ]
+                    },
+                    {
+                      "id": "40000798:16898",
+                      "name": "close",
+                      "type": "VECTOR",
+                      "x": 6.65,
+                      "y": 5,
+                      "w": 14,
+                      "h": 14,
+                      "fill": [
+                        "#1c1b1f"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "40000798:16899",
+          "name": "Quiz",
+          "type": "FRAME",
+          "x": 0,
+          "y": 43,
+          "w": 600,
+          "h": 319.65,
+          "rotation": 0,
+          "fill": [
+            "#ffffff"
+          ],
+          "fillStyle": "Neutral/White",
+          "stroke": [
+            "#efeefc"
+          ],
+          "strokeWidth": 1.3640309572219849,
+          "radius": 21.824495315551758,
+          "effects": [
+            {
+              "type": "shadow",
+              "x": 5.4561238288879395,
+              "y": 5.4561238288879395,
+              "blur": 49.10511779785156,
+              "spread": 6.820154190063477,
+              "color": "#150e4914"
+            }
+          ],
+          "clip": true,
+          "layout": {
+            "dir": "col",
+            "gap": 20,
+            "padding": [
+              21.824495315551758,
+              21.824495315551758,
+              21.824495315551758,
+              21.824495315551758
+            ],
+            "align": "MIN",
+            "cross": "MIN",
+            "sizing": [
+              "AUTO",
+              "FIXED"
+            ]
+          },
+          "sizing": [
+            "FILL",
+            "HUG"
+          ],
+          "children": [
+            {
+              "id": "40000798:16900",
+              "name": "Stable Table",
+              "type": "FRAME",
+              "x": 21.82,
+              "y": 21.82,
+              "w": 556.35,
+              "h": 276,
+              "rotation": 0,
+              "fill": [
+                "#ffffff"
+              ],
+              "radius": 10,
+              "clip": true,
+              "layout": {
+                "dir": "row",
+                "gap": 20,
+                "padding": [
+                  0,
+                  10,
+                  0,
+                  10
+                ],
+                "align": "SPACE_BETWEEN",
+                "cross": "MIN",
+                "sizing": [
+                  "FIXED",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "FILL",
+                "HUG"
+              ],
+              "children": [
+                {
+                  "id": "40000798:16901",
+                  "name": "Grid Lines",
+                  "type": "FRAME",
+                  "x": 0.18,
+                  "y": 0.36,
+                  "w": 556,
+                  "h": 276,
+                  "clip": true,
+                  "sizing": [
+                    "FIXED",
+                    "FIXED"
+                  ],
+                  "absolute": true,
+                  "bind": {
+                    "itemSpacing": "table-row-height"
+                  },
+                  "children": [
+                    {
+                      "id": "40000798:16902",
+                      "name": "border",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 33,
+                      "w": 1104,
+                      "h": 1,
+                      "fill": [
+                        "#b6aeff"
+                      ],
+                      "constraints": {
+                        "h": "MIN",
+                        "v": "MIN"
+                      }
+                    },
+                    {
+                      "id": "40000798:16903",
+                      "name": "border",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 72,
+                      "w": 1104,
+                      "h": 1,
+                      "fill": [
+                        "#b6aeff"
+                      ],
+                      "constraints": {
+                        "h": "MIN",
+                        "v": "MIN"
+                      }
+                    },
+                    {
+                      "id": "40000798:16904",
+                      "name": "border",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 113,
+                      "w": 1104,
+                      "h": 1,
+                      "fill": [
+                        "#b6aeff"
+                      ],
+                      "constraints": {
+                        "h": "MIN",
+                        "v": "MIN"
+                      }
+                    },
+                    {
+                      "id": "40000798:16905",
+                      "name": "border",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 153,
+                      "w": 1104,
+                      "h": 1,
+                      "fill": [
+                        "#b6aeff"
+                      ],
+                      "constraints": {
+                        "h": "MIN",
+                        "v": "MIN"
+                      }
+                    },
+                    {
+                      "id": "40000798:16906",
+                      "name": "border",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 192,
+                      "w": 1104,
+                      "h": 1,
+                      "fill": [
+                        "#b6aeff"
+                      ],
+                      "constraints": {
+                        "h": "MIN",
+                        "v": "MIN"
+                      }
+                    },
+                    {
+                      "id": "40000798:16907",
+                      "name": "border",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 233,
+                      "w": 1104,
+                      "h": 1,
+                      "fill": [
+                        "#b6aeff"
+                      ],
+                      "constraints": {
+                        "h": "MIN",
+                        "v": "MIN"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:16908",
+                  "name": "Frame 1984077912",
+                  "type": "FRAME",
+                  "x": 10,
+                  "y": 0,
+                  "w": 87,
+                  "h": 276,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 11,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000798:16909",
+                      "name": "col 2",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 87,
+                      "h": 276,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 1,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16910",
+                          "name": "row 1",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 87,
+                          "h": 30,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "CENTER",
+                            "cross": "MIN",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "HUG",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16911",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 0,
+                              "y": 10.5,
+                              "w": 87,
+                              "h": 9,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 5,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16912",
+                                  "name": "Activity Name",
+                                  "type": "TEXT",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 87,
+                                  "h": 9,
+                                  "fill": [
+                                    "#302f2f"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "bind": {
+                                    "lineHeight": "table-head-height"
+                                  },
+                                  "text": {
+                                    "chars": "Activity Name",
+                                    "family": "Inter",
+                                    "style": "Medium",
+                                    "size": 13,
+                                    "lineHeight": 50,
+                                    "align": "left",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000798:16913",
+                          "name": "row 22",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 31,
+                          "w": 87,
+                          "h": 40,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16914",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 0,
+                              "y": 0,
+                              "w": 87,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16915",
+                                  "name": "Buzz Usborne",
+                                  "type": "TEXT",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 87,
+                                  "h": 40,
+                                  "fill": [
+                                    "#333333"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "bind": {
+                                    "lineHeight": "table-row-height"
+                                  },
+                                  "text": {
+                                    "chars": "Buzz Usborne",
+                                    "family": "Inter",
+                                    "style": "Medium",
+                                    "size": 13,
+                                    "lineHeight": 40,
+                                    "align": "left",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000798:16916",
+                          "name": "row 23",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 72,
+                          "w": 87,
+                          "h": 40,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16917",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 0,
+                              "y": 0,
+                              "w": 87,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16918",
+                                  "name": "Buzz Usborne",
+                                  "type": "TEXT",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 87,
+                                  "h": 40,
+                                  "fill": [
+                                    "#333333"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "bind": {
+                                    "lineHeight": "table-row-height"
+                                  },
+                                  "text": {
+                                    "chars": "Buzz Usborne",
+                                    "family": "Inter",
+                                    "style": "Medium",
+                                    "size": 13,
+                                    "lineHeight": 40,
+                                    "align": "left",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000798:16919",
+                          "name": "row 21",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 113,
+                          "w": 87,
+                          "h": 40,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16920",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 0,
+                              "y": 0,
+                              "w": 87,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16921",
+                                  "name": "Buzz Usborne",
+                                  "type": "TEXT",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 87,
+                                  "h": 40,
+                                  "fill": [
+                                    "#333333"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "bind": {
+                                    "lineHeight": "table-row-height"
+                                  },
+                                  "text": {
+                                    "chars": "Buzz Usborne",
+                                    "family": "Inter",
+                                    "style": "Medium",
+                                    "size": 13,
+                                    "lineHeight": 40,
+                                    "align": "left",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000798:16922",
+                          "name": "row 24",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 154,
+                          "w": 87,
+                          "h": 40,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16923",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 0,
+                              "y": 0,
+                              "w": 87,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16924",
+                                  "name": "Buzz Usborne",
+                                  "type": "TEXT",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 87,
+                                  "h": 40,
+                                  "fill": [
+                                    "#333333"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "bind": {
+                                    "lineHeight": "table-row-height"
+                                  },
+                                  "text": {
+                                    "chars": "Buzz Usborne",
+                                    "family": "Inter",
+                                    "style": "Medium",
+                                    "size": 13,
+                                    "lineHeight": 40,
+                                    "align": "left",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000798:16925",
+                          "name": "row 2",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 195,
+                          "w": 87,
+                          "h": 40,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16926",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 0,
+                              "y": 0,
+                              "w": 87,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16927",
+                                  "name": "Buzz Usborne",
+                                  "type": "TEXT",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 87,
+                                  "h": 40,
+                                  "fill": [
+                                    "#333333"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "bind": {
+                                    "lineHeight": "table-row-height"
+                                  },
+                                  "text": {
+                                    "chars": "Buzz Usborne",
+                                    "family": "Inter",
+                                    "style": "Medium",
+                                    "size": 13,
+                                    "lineHeight": 40,
+                                    "align": "left",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000798:16928",
+                          "name": "row 25",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 236,
+                          "w": 87,
+                          "h": 40,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16929",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 0,
+                              "y": 0,
+                              "w": 87,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16930",
+                                  "name": "Buzz Usborne",
+                                  "type": "TEXT",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 87,
+                                  "h": 40,
+                                  "fill": [
+                                    "#333333"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "bind": {
+                                    "lineHeight": "table-row-height"
+                                  },
+                                  "text": {
+                                    "chars": "Buzz Usborne",
+                                    "family": "Inter",
+                                    "style": "Medium",
+                                    "size": 13,
+                                    "lineHeight": 40,
+                                    "align": "left",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:16931",
+                  "name": "col 7",
+                  "type": "FRAME",
+                  "x": 234.68,
+                  "y": 0,
+                  "w": 87,
+                  "h": 276,
+                  "layout": {
+                    "dir": "col",
+                    "gap": 1,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "MIN",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000798:16932",
+                      "name": "row 1",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 71,
+                      "h": 30,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "MIN",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "FIXED"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16933",
+                          "name": "Stable Table Cell",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 10.5,
+                          "w": 71,
+                          "h": 9,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 5,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "AUTO",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16934",
+                              "name": "Test Status",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 0,
+                              "w": 71,
+                              "h": 9,
+                              "fill": [
+                                "#302f2f"
+                              ],
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "bind": {
+                                "lineHeight": "table-head-height"
+                              },
+                              "text": {
+                                "chars": "Test Status",
+                                "family": "Inter",
+                                "style": "Medium",
+                                "size": 13,
+                                "lineHeight": 50,
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:16935",
+                      "name": "row 22",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 31,
+                      "w": 87,
+                      "h": 40,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16936",
+                          "name": "Stable Table Cell",
+                          "type": "FRAME",
+                          "x": -28,
+                          "y": 0,
+                          "w": 143,
+                          "h": 40,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "CENTER",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16937",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 34.19,
+                              "y": 9.5,
+                              "w": 74.63,
+                              "h": 21,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16938",
+                                  "name": "Frame 1114",
+                                  "type": "FRAME",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 74.63,
+                                  "h": 21,
+                                  "fill": [
+                                    "#6a5ae038"
+                                  ],
+                                  "radius": 100,
+                                  "clip": true,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 4,
+                                    "padding": [
+                                      0,
+                                      10,
+                                      0,
+                                      10
+                                    ],
+                                    "align": "CENTER",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "FIXED"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000798:16939",
+                                      "name": "<Status>",
+                                      "type": "TEXT",
+                                      "x": 10,
+                                      "y": 0,
+                                      "w": 43,
+                                      "h": 21,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "<Status>",
+                                        "family": "Roboto",
+                                        "style": "Regular",
+                                        "size": 11,
+                                        "lineHeight": 20.41,
+                                        "align": "left",
+                                        "valign": "center",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    },
+                                    {
+                                      "id": "40000798:16940",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "x": 57,
+                                      "y": 8.59,
+                                      "w": 7.63,
+                                      "h": 3.81,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "FIXED",
+                                        "FIXED"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:16941",
+                      "name": "row 21",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 72,
+                      "w": 87,
+                      "h": 40,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16942",
+                          "name": "Stable Table Cell",
+                          "type": "FRAME",
+                          "x": -28,
+                          "y": 0,
+                          "w": 143,
+                          "h": 40,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "CENTER",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16943",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 34.19,
+                              "y": 9.5,
+                              "w": 74.63,
+                              "h": 21,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16944",
+                                  "name": "Frame 1114",
+                                  "type": "FRAME",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 74.63,
+                                  "h": 21,
+                                  "fill": [
+                                    "#6a5ae038"
+                                  ],
+                                  "radius": 100,
+                                  "clip": true,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 4,
+                                    "padding": [
+                                      0,
+                                      10,
+                                      0,
+                                      10
+                                    ],
+                                    "align": "CENTER",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "FIXED"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000798:16945",
+                                      "name": "<Status>",
+                                      "type": "TEXT",
+                                      "x": 10,
+                                      "y": 0,
+                                      "w": 43,
+                                      "h": 21,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "<Status>",
+                                        "family": "Roboto",
+                                        "style": "Regular",
+                                        "size": 11,
+                                        "lineHeight": 20.41,
+                                        "align": "left",
+                                        "valign": "center",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    },
+                                    {
+                                      "id": "40000798:16946",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "x": 57,
+                                      "y": 8.59,
+                                      "w": 7.63,
+                                      "h": 3.81,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "FIXED",
+                                        "FIXED"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:16947",
+                      "name": "row 15",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 113,
+                      "w": 87,
+                      "h": 40,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16948",
+                          "name": "Stable Table Cell",
+                          "type": "FRAME",
+                          "x": -28,
+                          "y": 0,
+                          "w": 143,
+                          "h": 40,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "CENTER",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16949",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 34.19,
+                              "y": 9.5,
+                              "w": 74.63,
+                              "h": 21,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16950",
+                                  "name": "Frame 1114",
+                                  "type": "FRAME",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 74.63,
+                                  "h": 21,
+                                  "fill": [
+                                    "#6a5ae038"
+                                  ],
+                                  "radius": 100,
+                                  "clip": true,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 4,
+                                    "padding": [
+                                      0,
+                                      10,
+                                      0,
+                                      10
+                                    ],
+                                    "align": "CENTER",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "FIXED"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000798:16951",
+                                      "name": "<Status>",
+                                      "type": "TEXT",
+                                      "x": 10,
+                                      "y": 0,
+                                      "w": 43,
+                                      "h": 21,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "<Status>",
+                                        "family": "Roboto",
+                                        "style": "Regular",
+                                        "size": 11,
+                                        "lineHeight": 20.41,
+                                        "align": "left",
+                                        "valign": "center",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    },
+                                    {
+                                      "id": "40000798:16952",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "x": 57,
+                                      "y": 8.59,
+                                      "w": 7.63,
+                                      "h": 3.81,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "FIXED",
+                                        "FIXED"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:16953",
+                      "name": "row 20",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 154,
+                      "w": 87,
+                      "h": 40,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16954",
+                          "name": "Stable Table Cell",
+                          "type": "FRAME",
+                          "x": -28,
+                          "y": 0,
+                          "w": 143,
+                          "h": 40,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "CENTER",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16955",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 34.19,
+                              "y": 9.5,
+                              "w": 74.63,
+                              "h": 21,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16956",
+                                  "name": "Frame 1114",
+                                  "type": "FRAME",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 74.63,
+                                  "h": 21,
+                                  "fill": [
+                                    "#6a5ae038"
+                                  ],
+                                  "radius": 100,
+                                  "clip": true,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 4,
+                                    "padding": [
+                                      0,
+                                      10,
+                                      0,
+                                      10
+                                    ],
+                                    "align": "CENTER",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "FIXED"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000798:16957",
+                                      "name": "<Status>",
+                                      "type": "TEXT",
+                                      "x": 10,
+                                      "y": 0,
+                                      "w": 43,
+                                      "h": 21,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "<Status>",
+                                        "family": "Roboto",
+                                        "style": "Regular",
+                                        "size": 11,
+                                        "lineHeight": 20.41,
+                                        "align": "left",
+                                        "valign": "center",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    },
+                                    {
+                                      "id": "40000798:16958",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "x": 57,
+                                      "y": 8.59,
+                                      "w": 7.63,
+                                      "h": 3.81,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "FIXED",
+                                        "FIXED"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:16959",
+                      "name": "row 19",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 195,
+                      "w": 87,
+                      "h": 40,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16960",
+                          "name": "Stable Table Cell",
+                          "type": "FRAME",
+                          "x": -28,
+                          "y": 0,
+                          "w": 143,
+                          "h": 40,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "CENTER",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16961",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 34.19,
+                              "y": 9.5,
+                              "w": 74.63,
+                              "h": 21,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16962",
+                                  "name": "Frame 1114",
+                                  "type": "FRAME",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 74.63,
+                                  "h": 21,
+                                  "fill": [
+                                    "#6a5ae038"
+                                  ],
+                                  "radius": 100,
+                                  "clip": true,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 4,
+                                    "padding": [
+                                      0,
+                                      10,
+                                      0,
+                                      10
+                                    ],
+                                    "align": "CENTER",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "FIXED"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000798:16963",
+                                      "name": "<Status>",
+                                      "type": "TEXT",
+                                      "x": 10,
+                                      "y": 0,
+                                      "w": 43,
+                                      "h": 21,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "<Status>",
+                                        "family": "Roboto",
+                                        "style": "Regular",
+                                        "size": 11,
+                                        "lineHeight": 20.41,
+                                        "align": "left",
+                                        "valign": "center",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    },
+                                    {
+                                      "id": "40000798:16964",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "x": 57,
+                                      "y": 8.59,
+                                      "w": 7.63,
+                                      "h": 3.81,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "FIXED",
+                                        "FIXED"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:16965",
+                      "name": "row 23",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 236,
+                      "w": 87,
+                      "h": 40,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16966",
+                          "name": "Stable Table Cell",
+                          "type": "FRAME",
+                          "x": -28,
+                          "y": 0,
+                          "w": 143,
+                          "h": 40,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "CENTER",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16967",
+                              "name": "Stable Table Cell",
+                              "type": "FRAME",
+                              "x": 34.19,
+                              "y": 9.5,
+                              "w": 74.63,
+                              "h": 21,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 10,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "AUTO",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16968",
+                                  "name": "Frame 1114",
+                                  "type": "FRAME",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 74.63,
+                                  "h": 21,
+                                  "fill": [
+                                    "#6a5ae038"
+                                  ],
+                                  "radius": 100,
+                                  "clip": true,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 4,
+                                    "padding": [
+                                      0,
+                                      10,
+                                      0,
+                                      10
+                                    ],
+                                    "align": "CENTER",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "FIXED"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000798:16969",
+                                      "name": "<Status>",
+                                      "type": "TEXT",
+                                      "x": 10,
+                                      "y": 0,
+                                      "w": 43,
+                                      "h": 21,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "<Status>",
+                                        "family": "Roboto",
+                                        "style": "Regular",
+                                        "size": 11,
+                                        "lineHeight": 20.41,
+                                        "align": "left",
+                                        "valign": "center",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    },
+                                    {
+                                      "id": "40000798:16970",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "x": 57,
+                                      "y": 8.59,
+                                      "w": 7.63,
+                                      "h": 3.81,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "sizing": [
+                                        "FIXED",
+                                        "FIXED"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "40000798:16971",
+                  "name": "col 3",
+                  "type": "FRAME",
+                  "x": 459.35,
+                  "y": 0,
+                  "w": 87,
+                  "h": 276,
+                  "layout": {
+                    "dir": "col",
+                    "gap": 1,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "FIXED",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "FIXED"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000798:16972",
+                      "name": "row 1",
+                      "type": "FRAME",
+                      "x": 23,
+                      "y": 0,
+                      "w": 41,
+                      "h": 33,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "MIN",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "FIXED"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16973",
+                          "name": "Stable Table Cell",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 12,
+                          "w": 41,
+                          "h": 9,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 5,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16974",
+                              "name": "Action",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 0,
+                              "w": 41,
+                              "h": 9,
+                              "fill": [
+                                "#302f2f"
+                              ],
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "bind": {
+                                "lineHeight": "table-head-height"
+                              },
+                              "text": {
+                                "chars": "Action",
+                                "family": "Inter",
+                                "style": "Medium",
+                                "size": 13,
+                                "lineHeight": 50,
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:16975",
+                      "name": "Frame 1984078270",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 34,
+                      "w": 87,
+                      "h": 38,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16976",
+                          "name": "Quiz",
+                          "type": "FRAME",
+                          "x": 2.9,
+                          "y": 3.67,
+                          "w": 81.2,
+                          "h": 30.67,
+                          "rotation": 0,
+                          "stroke": [
+                            "#6a5ae0"
+                          ],
+                          "strokeWidth": 0.7470277547836304,
+                          "radius": 6.571942329406738,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 13.143884658813477,
+                            "padding": [
+                              8.762589454650879,
+                              14.604315757751465,
+                              8.762589454650879,
+                              14.604315757751465
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16977",
+                              "name": "Download",
+                              "type": "FRAME",
+                              "x": 14.6,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16978",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 12.85,
+                                  "h": 12.85,
+                                  "fill": [
+                                    "#8758e7"
+                                  ],
+                                  "constraints": {
+                                    "h": "SCALE",
+                                    "v": "SCALE"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "40000798:16979",
+                              "name": "Line 102",
+                              "type": "LINE",
+                              "x": 40.6,
+                              "y": 8.76,
+                              "w": 13.14,
+                              "h": 0,
+                              "rotation": -90,
+                              "stroke": [
+                                "#8758e7"
+                              ],
+                              "strokeWidth": 0.7302157878875732,
+                              "strokeAlign": "CENTER",
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ]
+                            },
+                            {
+                              "id": "40000798:16980",
+                              "name": "View",
+                              "type": "FRAME",
+                              "x": 53.74,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16981",
+                                  "name": "View_1_",
+                                  "type": "GROUP",
+                                  "x": 0,
+                                  "y": 1.91,
+                                  "w": 12.85,
+                                  "h": 9.04,
+                                  "children": [
+                                    {
+                                      "id": "40000798:16982",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 0,
+                                      "y": 1.91,
+                                      "w": 12.85,
+                                      "h": 9.04,
+                                      "children": [
+                                        {
+                                          "id": "40000798:16983",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 0,
+                                          "y": 1.91,
+                                          "w": 12.85,
+                                          "h": 9.04,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "40000798:16984",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 3.92,
+                                      "y": 3.92,
+                                      "w": 5.02,
+                                      "h": 5.02,
+                                      "children": [
+                                        {
+                                          "id": "40000798:16985",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 3.92,
+                                          "y": 3.92,
+                                          "w": 5.02,
+                                          "h": 5.02,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:16986",
+                      "name": "Frame 1984078269",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 73,
+                      "w": 87,
+                      "h": 40,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16987",
+                          "name": "Quiz",
+                          "type": "FRAME",
+                          "x": 2.9,
+                          "y": 4.67,
+                          "w": 81.2,
+                          "h": 30.67,
+                          "rotation": 0,
+                          "stroke": [
+                            "#6a5ae0"
+                          ],
+                          "strokeWidth": 0.7470277547836304,
+                          "radius": 6.571942329406738,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 13.143884658813477,
+                            "padding": [
+                              8.762589454650879,
+                              14.604315757751465,
+                              8.762589454650879,
+                              14.604315757751465
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16988",
+                              "name": "Download",
+                              "type": "FRAME",
+                              "x": 14.6,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16989",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 12.85,
+                                  "h": 12.85,
+                                  "fill": [
+                                    "#8758e7"
+                                  ],
+                                  "constraints": {
+                                    "h": "SCALE",
+                                    "v": "SCALE"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "40000798:16990",
+                              "name": "Line 102",
+                              "type": "LINE",
+                              "x": 40.6,
+                              "y": 8.76,
+                              "w": 13.14,
+                              "h": 0,
+                              "rotation": -90,
+                              "stroke": [
+                                "#8758e7"
+                              ],
+                              "strokeWidth": 0.7302157878875732,
+                              "strokeAlign": "CENTER",
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ]
+                            },
+                            {
+                              "id": "40000798:16991",
+                              "name": "View",
+                              "type": "FRAME",
+                              "x": 53.74,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:16992",
+                                  "name": "View_1_",
+                                  "type": "GROUP",
+                                  "x": 0,
+                                  "y": 1.91,
+                                  "w": 12.85,
+                                  "h": 9.04,
+                                  "children": [
+                                    {
+                                      "id": "40000798:16993",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 0,
+                                      "y": 1.91,
+                                      "w": 12.85,
+                                      "h": 9.04,
+                                      "children": [
+                                        {
+                                          "id": "40000798:16994",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 0,
+                                          "y": 1.91,
+                                          "w": 12.85,
+                                          "h": 9.04,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "40000798:16995",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 3.92,
+                                      "y": 3.92,
+                                      "w": 5.02,
+                                      "h": 5.02,
+                                      "children": [
+                                        {
+                                          "id": "40000798:16996",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 3.92,
+                                          "y": 3.92,
+                                          "w": 5.02,
+                                          "h": 5.02,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:16997",
+                      "name": "Frame 1984078267",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 114,
+                      "w": 87,
+                      "h": 38,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:16998",
+                          "name": "Quiz",
+                          "type": "FRAME",
+                          "x": 2.9,
+                          "y": 3.67,
+                          "w": 81.2,
+                          "h": 30.67,
+                          "rotation": 0,
+                          "stroke": [
+                            "#6a5ae0"
+                          ],
+                          "strokeWidth": 0.7470277547836304,
+                          "radius": 6.571942329406738,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 13.143884658813477,
+                            "padding": [
+                              8.762589454650879,
+                              14.604315757751465,
+                              8.762589454650879,
+                              14.604315757751465
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:16999",
+                              "name": "Download",
+                              "type": "FRAME",
+                              "x": 14.6,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:17000",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 12.85,
+                                  "h": 12.85,
+                                  "fill": [
+                                    "#8758e7"
+                                  ],
+                                  "constraints": {
+                                    "h": "SCALE",
+                                    "v": "SCALE"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "40000798:17001",
+                              "name": "Line 102",
+                              "type": "LINE",
+                              "x": 40.6,
+                              "y": 8.76,
+                              "w": 13.14,
+                              "h": 0,
+                              "rotation": -90,
+                              "stroke": [
+                                "#8758e7"
+                              ],
+                              "strokeWidth": 0.7302157878875732,
+                              "strokeAlign": "CENTER",
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ]
+                            },
+                            {
+                              "id": "40000798:17002",
+                              "name": "View",
+                              "type": "FRAME",
+                              "x": 53.74,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:17003",
+                                  "name": "View_1_",
+                                  "type": "GROUP",
+                                  "x": 0,
+                                  "y": 1.91,
+                                  "w": 12.85,
+                                  "h": 9.04,
+                                  "children": [
+                                    {
+                                      "id": "40000798:17004",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 0,
+                                      "y": 1.91,
+                                      "w": 12.85,
+                                      "h": 9.04,
+                                      "children": [
+                                        {
+                                          "id": "40000798:17005",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 0,
+                                          "y": 1.91,
+                                          "w": 12.85,
+                                          "h": 9.04,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "40000798:17006",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 3.92,
+                                      "y": 3.92,
+                                      "w": 5.02,
+                                      "h": 5.02,
+                                      "children": [
+                                        {
+                                          "id": "40000798:17007",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 3.92,
+                                          "y": 3.92,
+                                          "w": 5.02,
+                                          "h": 5.02,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:17008",
+                      "name": "Frame 1984078266",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 153,
+                      "w": 87,
+                      "h": 40,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:17009",
+                          "name": "Quiz",
+                          "type": "FRAME",
+                          "x": 2.9,
+                          "y": 4.67,
+                          "w": 81.2,
+                          "h": 30.67,
+                          "rotation": 0,
+                          "stroke": [
+                            "#6a5ae0"
+                          ],
+                          "strokeWidth": 0.7470277547836304,
+                          "radius": 6.571942329406738,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 13.143884658813477,
+                            "padding": [
+                              8.762589454650879,
+                              14.604315757751465,
+                              8.762589454650879,
+                              14.604315757751465
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:17010",
+                              "name": "Download",
+                              "type": "FRAME",
+                              "x": 14.6,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:17011",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 12.85,
+                                  "h": 12.85,
+                                  "fill": [
+                                    "#8758e7"
+                                  ],
+                                  "constraints": {
+                                    "h": "SCALE",
+                                    "v": "SCALE"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "40000798:17012",
+                              "name": "Line 102",
+                              "type": "LINE",
+                              "x": 40.6,
+                              "y": 8.76,
+                              "w": 13.14,
+                              "h": 0,
+                              "rotation": -90,
+                              "stroke": [
+                                "#8758e7"
+                              ],
+                              "strokeWidth": 0.7302157878875732,
+                              "strokeAlign": "CENTER",
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ]
+                            },
+                            {
+                              "id": "40000798:17013",
+                              "name": "View",
+                              "type": "FRAME",
+                              "x": 53.74,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:17014",
+                                  "name": "View_1_",
+                                  "type": "GROUP",
+                                  "x": 0,
+                                  "y": 1.91,
+                                  "w": 12.85,
+                                  "h": 9.04,
+                                  "children": [
+                                    {
+                                      "id": "40000798:17015",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 0,
+                                      "y": 1.91,
+                                      "w": 12.85,
+                                      "h": 9.04,
+                                      "children": [
+                                        {
+                                          "id": "40000798:17016",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 0,
+                                          "y": 1.91,
+                                          "w": 12.85,
+                                          "h": 9.04,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "40000798:17017",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 3.92,
+                                      "y": 3.92,
+                                      "w": 5.02,
+                                      "h": 5.02,
+                                      "children": [
+                                        {
+                                          "id": "40000798:17018",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 3.92,
+                                          "y": 3.92,
+                                          "w": 5.02,
+                                          "h": 5.02,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:17019",
+                      "name": "Frame 1984078265",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 194,
+                      "w": 87,
+                      "h": 38,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:17020",
+                          "name": "Quiz",
+                          "type": "FRAME",
+                          "x": 2.9,
+                          "y": 3.67,
+                          "w": 81.2,
+                          "h": 30.67,
+                          "rotation": 0,
+                          "stroke": [
+                            "#6a5ae0"
+                          ],
+                          "strokeWidth": 0.7470277547836304,
+                          "radius": 6.571942329406738,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 13.143884658813477,
+                            "padding": [
+                              8.762589454650879,
+                              14.604315757751465,
+                              8.762589454650879,
+                              14.604315757751465
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:17021",
+                              "name": "Download",
+                              "type": "FRAME",
+                              "x": 14.6,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:17022",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 12.85,
+                                  "h": 12.85,
+                                  "fill": [
+                                    "#8758e7"
+                                  ],
+                                  "constraints": {
+                                    "h": "SCALE",
+                                    "v": "SCALE"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "40000798:17023",
+                              "name": "Line 102",
+                              "type": "LINE",
+                              "x": 40.6,
+                              "y": 8.76,
+                              "w": 13.14,
+                              "h": 0,
+                              "rotation": -90,
+                              "stroke": [
+                                "#8758e7"
+                              ],
+                              "strokeWidth": 0.7302157878875732,
+                              "strokeAlign": "CENTER",
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ]
+                            },
+                            {
+                              "id": "40000798:17024",
+                              "name": "View",
+                              "type": "FRAME",
+                              "x": 53.74,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:17025",
+                                  "name": "View_1_",
+                                  "type": "GROUP",
+                                  "x": 0,
+                                  "y": 1.91,
+                                  "w": 12.85,
+                                  "h": 9.04,
+                                  "children": [
+                                    {
+                                      "id": "40000798:17026",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 0,
+                                      "y": 1.91,
+                                      "w": 12.85,
+                                      "h": 9.04,
+                                      "children": [
+                                        {
+                                          "id": "40000798:17027",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 0,
+                                          "y": 1.91,
+                                          "w": 12.85,
+                                          "h": 9.04,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "40000798:17028",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 3.92,
+                                      "y": 3.92,
+                                      "w": 5.02,
+                                      "h": 5.02,
+                                      "children": [
+                                        {
+                                          "id": "40000798:17029",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 3.92,
+                                          "y": 3.92,
+                                          "w": 5.02,
+                                          "h": 5.02,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000798:17030",
+                      "name": "Frame 1984078268",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 233,
+                      "w": 87,
+                      "h": 40,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000798:17031",
+                          "name": "Quiz",
+                          "type": "FRAME",
+                          "x": 2.9,
+                          "y": 4.67,
+                          "w": 81.2,
+                          "h": 30.67,
+                          "rotation": 0,
+                          "stroke": [
+                            "#6a5ae0"
+                          ],
+                          "strokeWidth": 0.7470277547836304,
+                          "radius": 6.571942329406738,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 13.143884658813477,
+                            "padding": [
+                              8.762589454650879,
+                              14.604315757751465,
+                              8.762589454650879,
+                              14.604315757751465
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000798:17032",
+                              "name": "Download",
+                              "type": "FRAME",
+                              "x": 14.6,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:17033",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 12.85,
+                                  "h": 12.85,
+                                  "fill": [
+                                    "#8758e7"
+                                  ],
+                                  "constraints": {
+                                    "h": "SCALE",
+                                    "v": "SCALE"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "40000798:17034",
+                              "name": "Line 102",
+                              "type": "LINE",
+                              "x": 40.6,
+                              "y": 8.76,
+                              "w": 13.14,
+                              "h": 0,
+                              "rotation": -90,
+                              "stroke": [
+                                "#8758e7"
+                              ],
+                              "strokeWidth": 0.7302157878875732,
+                              "strokeAlign": "CENTER",
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ]
+                            },
+                            {
+                              "id": "40000798:17035",
+                              "name": "View",
+                              "type": "FRAME",
+                              "x": 53.74,
+                              "y": 8.91,
+                              "w": 12.85,
+                              "h": 12.85,
+                              "rotation": 0,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "clip": true,
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000798:17036",
+                                  "name": "View_1_",
+                                  "type": "GROUP",
+                                  "x": 0,
+                                  "y": 1.91,
+                                  "w": 12.85,
+                                  "h": 9.04,
+                                  "children": [
+                                    {
+                                      "id": "40000798:17037",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 0,
+                                      "y": 1.91,
+                                      "w": 12.85,
+                                      "h": 9.04,
+                                      "children": [
+                                        {
+                                          "id": "40000798:17038",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 0,
+                                          "y": 1.91,
+                                          "w": 12.85,
+                                          "h": 9.04,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "40000798:17039",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "x": 3.92,
+                                      "y": 3.92,
+                                      "w": 5.02,
+                                      "h": 5.02,
+                                      "children": [
+                                        {
+                                          "id": "40000798:17040",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 3.92,
+                                          "y": 3.92,
+                                          "w": 5.02,
+                                          "h": 5.02,
+                                          "fill": [
+                                            "#8758e7"
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40000798:17041",
+      "name": "Frame 1984078034",
+      "type": "FRAME",
+      "x": 245,
+      "y": 720,
+      "w": 146,
+      "h": 30,
+      "layout": {
+        "dir": "row",
+        "gap": 8,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "align": "MIN",
+        "cross": "CENTER",
+        "sizing": [
+          "AUTO",
+          "AUTO"
+        ]
+      },
+      "sizing": [
+        "HUG",
+        "HUG"
+      ],
+      "children": [
+        {
+          "id": "40000798:17042",
+          "name": "Filter",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 30,
+          "fill": [
+            "#ffffff"
+          ],
+          "stroke": [
+            "#6a5ae0"
+          ],
+          "strokeWidth": 1,
+          "radius": 4,
+          "clip": true,
+          "layout": {
+            "dir": "row",
+            "gap": 13,
+            "padding": [
+              10,
+              20,
+              10,
+              20
+            ],
+            "align": "CENTER",
+            "cross": "CENTER",
+            "sizing": [
+              "FIXED",
+              "FIXED"
+            ]
+          },
+          "sizing": [
+            "FIXED",
+            "FIXED"
+          ],
+          "children": [
+            {
+              "id": "40000798:17043",
+              "name": "Add Lead",
+              "type": "TEXT",
+              "x": 15.5,
+              "y": 0,
+              "w": 38,
+              "h": 30,
+              "fill": [
+                "#092c4c"
+              ],
+              "sizing": [
+                "HUG",
+                "HUG"
+              ],
+              "text": {
+                "chars": "Cancle",
+                "family": "Noto Sans",
+                "style": "Regular",
+                "size": 12,
+                "lineHeight": 30,
+                "align": "left",
+                "autoResize": "WIDTH_AND_HEIGHT"
+              }
+            },
+            {
+              "id": "40000798:17044",
+              "name": "icon",
+              "type": "INSTANCE",
+              "visible": false,
+              "x": 100,
+              "y": 8.5,
+              "w": 21,
+              "h": 21,
+              "sizing": [
+                "FIXED",
+                "FIXED"
+              ],
+              "component": "Icons/add_24px",
+              "componentId": "5:4679",
+              "childCount": 1
+            }
+          ]
+        },
+        {
+          "id": "40000798:17045",
+          "name": "Filter",
+          "type": "FRAME",
+          "x": 77,
+          "y": 0,
+          "w": 69,
+          "h": 30,
+          "fill": [
+            "#6a5ae0"
+          ],
+          "stroke": [
+            {
+              "visible": false,
+              "type": "SOLID"
+            }
+          ],
+          "strokeWidth": 1,
+          "radius": 4,
+          "clip": true,
+          "layout": {
+            "dir": "row",
+            "gap": 13,
+            "padding": [
+              10,
+              20,
+              10,
+              20
+            ],
+            "align": "CENTER",
+            "cross": "CENTER",
+            "sizing": [
+              "FIXED",
+              "FIXED"
+            ]
+          },
+          "sizing": [
+            "FIXED",
+            "FIXED"
+          ],
+          "children": [
+            {
+              "id": "40000798:17046",
+              "name": "Save",
+              "type": "TEXT",
+              "x": 21,
+              "y": 0,
+              "w": 27,
+              "h": 30,
+              "fill": [
+                "#ffffff"
+              ],
+              "sizing": [
+                "HUG",
+                "HUG"
+              ],
+              "text": {
+                "chars": "Save",
+                "family": "Noto Sans",
+                "style": "Regular",
+                "size": 12,
+                "lineHeight": 30,
+                "align": "left",
+                "autoResize": "WIDTH_AND_HEIGHT"
+              }
+            },
+            {
+              "id": "40000798:17047",
+              "name": "icon",
+              "type": "INSTANCE",
+              "visible": false,
+              "x": 100,
+              "y": 8.5,
+              "w": 21,
+              "h": 21,
+              "sizing": [
+                "FIXED",
+                "FIXED"
+              ],
+              "component": "Icons/add_24px",
+              "componentId": "5:4679",
+              "childCount": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

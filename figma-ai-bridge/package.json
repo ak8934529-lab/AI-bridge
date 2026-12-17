@@ -1,0 +1,17 @@
+{
+  "name": "figma-ai-bridge",
+  "version": "2.0.0",
+  "description": "Local bridge between Figma (plugin) and AI agents. MCP for Claude Code / Desktop / Cursor, REST for anything else. Works on the free Figma plan.",
+  "main": "server/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node test/run.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "express": "^4.18.2",
+    "ws": "^8.18.0",
+    "zod": "^3.22.4"
+  }
+}

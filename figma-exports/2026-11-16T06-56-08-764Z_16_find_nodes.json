@@ -1,0 +1,2732 @@
+{
+  "total": 303,
+  "nodes": [
+    {
+      "id": "52793:28863",
+      "name": "Group 2609962",
+      "type": "FRAME",
+      "w": 1224,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28864",
+      "name": "Group 2034",
+      "type": "FRAME",
+      "w": 1226.27,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28865",
+      "name": "Group 2015",
+      "type": "GROUP",
+      "w": 1226.45,
+      "h": 42,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28866",
+      "name": "Group 2610899",
+      "type": "GROUP",
+      "w": 284,
+      "h": 33,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28867",
+      "name": "Frame 2610904",
+      "type": "FRAME",
+      "w": 284,
+      "h": 33,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28868",
+      "name": "Dashboard",
+      "type": "TEXT",
+      "w": 99,
+      "h": 33,
+      "page": "Page 1",
+      "chars": "Settings"
+    },
+    {
+      "id": "52793:28869",
+      "name": "Frame 2610684",
+      "type": "FRAME",
+      "w": 184,
+      "h": 19,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28870",
+      "name": "| Communication summary",
+      "type": "TEXT",
+      "w": 109,
+      "h": 19,
+      "page": "Page 1",
+      "chars": "| Credit Manager"
+    },
+    {
+      "id": "52793:28872",
+      "name": "Group 2296",
+      "type": "GROUP",
+      "w": 426.45,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28873",
+      "name": "Group 2297",
+      "type": "GROUP",
+      "w": 426.45,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28874",
+      "name": "Group 2147",
+      "type": "GROUP",
+      "w": 426.45,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28875",
+      "name": "Group 2031",
+      "type": "GROUP",
+      "w": 426.45,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28876",
+      "name": "Group 2015",
+      "type": "GROUP",
+      "w": 426.45,
+      "h": 42,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28877",
+      "name": "Group 2014",
+      "type": "GROUP",
+      "w": 19.88,
+      "h": 18.72,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28879",
+      "name": "Group 2013",
+      "type": "GROUP",
+      "w": 11.83,
+      "h": 12.4,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28881",
+      "name": "2",
+      "type": "TEXT",
+      "w": 5.45,
+      "h": 11.88,
+      "page": "Page 1",
+      "chars": "2"
+    },
+    {
+      "id": "52793:28882",
+      "name": "Component 229",
+      "type": "FRAME",
+      "w": 142.45,
+      "h": 40.5,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28883",
+      "name": "Group 2610196",
+      "type": "FRAME",
+      "w": 217,
+      "h": 180,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28884",
+      "name": "Frame 2610235",
+      "type": "FRAME",
+      "w": 135.54,
+      "h": 40.5,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28885",
+      "name": "Group 2610193",
+      "type": "GROUP",
+      "w": 135.54,
+      "h": 40.5,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28887",
+      "name": "Clip path group",
+      "type": "GROUP",
+      "w": 35.22,
+      "h": 36,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28888",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 35.22,
+      "h": 36,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28889",
+      "name": "Mask group",
+      "type": "GROUP",
+      "w": 35.22,
+      "h": 36,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28891",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 36.33,
+      "h": 35.84,
+      "childCount": 11,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28898",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 10.06,
+      "h": 17.96,
+      "childCount": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28911",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 93.54,
+      "h": 40.5,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28912",
+      "name": "Hey Aditya",
+      "type": "TEXT",
+      "w": 93.54,
+      "h": 27.01,
+      "page": "Page 1",
+      "chars": "Hey Aditya"
+    },
+    {
+      "id": "52793:28913",
+      "name": "Admin",
+      "type": "TEXT",
+      "w": 67.44,
+      "h": 17.28,
+      "page": "Page 1",
+      "chars": "Admin"
+    },
+    {
+      "id": "52793:28914",
+      "name": "Frame 2610194",
+      "type": "FRAME",
+      "w": 217,
+      "h": 136,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28915",
+      "name": "Frame 36",
+      "type": "FRAME",
+      "w": 217,
+      "h": 43,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28916",
+      "name": "Frame 26",
+      "type": "FRAME",
+      "w": 194,
+      "h": 35,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28917",
+      "name": "Frame 33",
+      "type": "FRAME",
+      "w": 194,
+      "h": 36,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28918",
+      "name": "settings",
+      "type": "INSTANCE",
+      "w": 20,
+      "h": 20,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28919",
+      "name": "Profile Settings",
+      "type": "TEXT",
+      "w": 128,
+      "h": 25,
+      "page": "Page 1",
+      "chars": "Profile Settings"
+    },
+    {
+      "id": "52793:28920",
+      "name": "Frame 37",
+      "type": "FRAME",
+      "w": 217,
+      "h": 43,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28921",
+      "name": "Frame 26",
+      "type": "FRAME",
+      "w": 194,
+      "h": 35,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28922",
+      "name": "Frame 33",
+      "type": "FRAME",
+      "w": 194,
+      "h": 36,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28924",
+      "name": "Add user",
+      "type": "TEXT",
+      "w": 76,
+      "h": 25,
+      "page": "Page 1",
+      "chars": "Add user"
+    },
+    {
+      "id": "52793:28925",
+      "name": "Frame 35",
+      "type": "FRAME",
+      "w": 217,
+      "h": 50,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28926",
+      "name": "Frame 26",
+      "type": "FRAME",
+      "w": 178,
+      "h": 35,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28927",
+      "name": "Frame 33",
+      "type": "FRAME",
+      "w": 185,
+      "h": 34,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28928",
+      "name": "sign out",
+      "type": "INSTANCE",
+      "w": 20,
+      "h": 20,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28929",
+      "name": "Logout Out",
+      "type": "TEXT",
+      "w": 97,
+      "h": 25,
+      "page": "Page 1",
+      "chars": "Logout Out"
+    },
+    {
+      "id": "52793:28930",
+      "name": "Group 2317",
+      "type": "GROUP",
+      "w": 226,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28931",
+      "name": "Group 976",
+      "type": "INSTANCE",
+      "w": 226,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28931;640:5455",
+      "name": "Normal",
+      "type": "GROUP",
+      "w": 39.79,
+      "h": 35.25,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28931;640:5456",
+      "name": "Group 791",
+      "type": "GROUP",
+      "w": 39.79,
+      "h": 35.25,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28931;643:5850",
+      "name": "Group 2005",
+      "type": "GROUP",
+      "w": 39.79,
+      "h": 35.25,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28931;640:5459",
+      "name": "Search",
+      "type": "TEXT",
+      "w": 47,
+      "h": 24,
+      "page": "Page 1",
+      "chars": "Search"
+    },
+    {
+      "id": "52793:28932",
+      "name": "Component 280",
+      "type": "INSTANCE",
+      "w": 282,
+      "h": 768,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36694",
+      "name": "Component 265",
+      "type": "FRAME",
+      "w": 282,
+      "h": 768,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36695",
+      "name": "Side Menu",
+      "type": "GROUP",
+      "w": 282,
+      "h": 768,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36697",
+      "name": "Frame 2609918",
+      "type": "FRAME",
+      "w": 224.33,
+      "h": 615.91,
+      "childCount": 11,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36698",
+      "name": "Component 252",
+      "type": "INSTANCE",
+      "w": 150.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36698;1750:16852",
+      "name": "Component 121",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36698;1750:16852;801:8705",
+      "name": "Icon",
+      "type": "FRAME",
+      "w": 20,
+      "h": 20,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36698;1750:16852;801:8706",
+      "name": "vuesax/outline/element-4",
+      "type": "GROUP",
+      "w": 17.67,
+      "h": 17.92,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36698;1750:16852;801:8707",
+      "name": "element-4",
+      "type": "GROUP",
+      "w": 17.67,
+      "h": 17.92,
+      "childCount": 5,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36698;1750:16853",
+      "name": "Dashboard",
+      "type": "TEXT",
+      "w": 94,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Dashboard"
+    },
+    {
+      "id": "I52793:28932;1750:36699",
+      "name": "Component 253/Frame 2609703",
+      "type": "INSTANCE",
+      "w": 174.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36699;1750:17360",
+      "name": "Comminication",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36699;1750:17360;1750:15448",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 15.71,
+      "h": 20,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36699;1750:17361",
+      "name": "List Manager",
+      "type": "TEXT",
+      "w": 118,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "List Manager"
+    },
+    {
+      "id": "I52793:28932;1750:36700",
+      "name": "Component 254/Frame 2609693",
+      "type": "INSTANCE",
+      "w": 174.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36700;1750:17437",
+      "name": "Lead Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36700;1750:17437;1717:16673",
+      "name": "vuesax/outline/profile-2user",
+      "type": "FRAME",
+      "w": 20,
+      "h": 20,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36700;1750:17437;1717:16674",
+      "name": "vuesax/outline/profile-2user",
+      "type": "GROUP",
+      "w": 17.19,
+      "h": 17.75,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36700;1750:17438",
+      "name": "Lead Manager",
+      "type": "TEXT",
+      "w": 118,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Lead Manager"
+    },
+    {
+      "id": "I52793:28932;1750:36701",
+      "name": "Component 255/Frame 2609694",
+      "type": "INSTANCE",
+      "w": 224.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36701;1750:17489",
+      "name": "Component 130",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36701;1750:17490",
+      "name": "Application Manager",
+      "type": "TEXT",
+      "w": 168,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Application Manager"
+    },
+    {
+      "id": "I52793:28932;1750:36702",
+      "name": "Component 256/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 197.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36702;1750:17589",
+      "name": "Interview Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36702;1750:17589;1717:15432",
+      "name": "vuesax/linear/people",
+      "type": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36702;1750:17589;1717:15432;28:12104",
+      "name": "vuesax/linear/people",
+      "type": "GROUP",
+      "w": 24,
+      "h": 24,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36702;1750:17589;1717:15432;28:12105",
+      "name": "people",
+      "type": "GROUP",
+      "w": 24,
+      "h": 24,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36702;1750:17589;1717:15432;28:12106",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 6.64,
+      "h": 12.52,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36702;1750:17589;1717:15432;28:12109",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 6.64,
+      "h": 12.52,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36702;1750:17589;1717:15432;28:12112",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 7.93,
+      "h": 12.53,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36702;1750:17590",
+      "name": "Interview Module",
+      "type": "TEXT",
+      "w": 141,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Interview Module"
+    },
+    {
+      "id": "I52793:28932;1750:36703",
+      "name": "Component 257/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 214.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36703;1750:17718",
+      "name": "Channel Performance",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36703;1750:17718;1717:16815",
+      "name": "Group 2609700",
+      "type": "GROUP",
+      "w": 22,
+      "h": 17,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36703;1750:17719",
+      "name": "Campaign Manager",
+      "type": "TEXT",
+      "w": 158,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Campaign Manager"
+    },
+    {
+      "id": "I52793:28932;1750:36704",
+      "name": "Component 258/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 215.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36704;1750:17769",
+      "name": "User Access Control",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36704;1750:17769;1717:15464",
+      "name": "Group 2609699",
+      "type": "GROUP",
+      "w": 19,
+      "h": 18,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36704;1750:17770",
+      "name": "User Access Control",
+      "type": "TEXT",
+      "w": 159,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "User Access Control"
+    },
+    {
+      "id": "I52793:28932;1750:36705",
+      "name": "Component 259/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 212.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36705;1750:17817",
+      "name": "Reports & Analytics",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36705;1750:17818",
+      "name": "Reports & Analytics",
+      "type": "TEXT",
+      "w": 156,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Reports & Analytics"
+    },
+    {
+      "id": "I52793:28932;1750:36706",
+      "name": "Component 260/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 151.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36706;1750:17852",
+      "name": "Automation",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36706;1750:17853",
+      "name": "Automation",
+      "type": "TEXT",
+      "w": 95,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Automation"
+    },
+    {
+      "id": "I52793:28932;1750:36707",
+      "name": "Component 261/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 208.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36707;1750:17963",
+      "name": "Template Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36707;1750:17963;1740:20236",
+      "name": "Group 2609696",
+      "type": "GROUP",
+      "w": 25.27,
+      "h": 16.48,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36707;1750:17964",
+      "name": "Template Manager",
+      "type": "TEXT",
+      "w": 152,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Template Manager"
+    },
+    {
+      "id": "I52793:28932;1750:36708",
+      "name": "Component 262/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 162.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36708;1750:18025",
+      "name": "Offline Data",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36708;1750:18025;1717:15405",
+      "name": "Group 2609697",
+      "type": "GROUP",
+      "w": 19.94,
+      "h": 16,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36708;1750:18026",
+      "name": "Offline Data",
+      "type": "TEXT",
+      "w": 97,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Offline Data"
+    },
+    {
+      "id": "I52793:28932;1750:36710",
+      "name": "Component 264",
+      "type": "FRAME",
+      "w": 82,
+      "h": 768,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36711",
+      "name": "Side Menu",
+      "type": "GROUP",
+      "w": 82,
+      "h": 768,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36713",
+      "name": "Menu",
+      "type": "FRAME",
+      "w": 48.33,
+      "h": 673.72,
+      "childCount": 12,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36714",
+      "name": "Dashboard",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36714;1717:15329",
+      "name": "vuesax/outline/element-4",
+      "type": "GROUP",
+      "w": 20,
+      "h": 20.28,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36714;1717:15330",
+      "name": "element-4",
+      "type": "GROUP",
+      "w": 20,
+      "h": 20.28,
+      "childCount": 5,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;8201:119274",
+      "name": "Comminication",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;8201:119274;1750:15448",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 15.71,
+      "h": 20,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1793:57364",
+      "name": "Lead Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1793:57364;1717:16673",
+      "name": "vuesax/outline/profile-2user",
+      "type": "FRAME",
+      "w": 20,
+      "h": 20,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1793:57364;1717:16674",
+      "name": "vuesax/outline/profile-2user",
+      "type": "GROUP",
+      "w": 17.19,
+      "h": 17.75,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36717",
+      "name": "Application Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36718",
+      "name": "Interview Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36718;1717:15432",
+      "name": "vuesax/linear/people",
+      "type": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36718;1717:15432;28:12104",
+      "name": "vuesax/linear/people",
+      "type": "GROUP",
+      "w": 24,
+      "h": 24,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36718;1717:15432;28:12105",
+      "name": "people",
+      "type": "GROUP",
+      "w": 24,
+      "h": 24,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36718;1717:15432;28:12106",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 6.64,
+      "h": 12.52,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36718;1717:15432;28:12109",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 6.64,
+      "h": 12.52,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36718;1717:15432;28:12112",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 7.93,
+      "h": 12.53,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36719",
+      "name": "Channel Performance",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36719;1717:16815",
+      "name": "Group 2609700",
+      "type": "GROUP",
+      "w": 22,
+      "h": 17,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36720",
+      "name": "User Access Control",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36720;1717:15464",
+      "name": "Group 2609699",
+      "type": "GROUP",
+      "w": 19,
+      "h": 18,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36721",
+      "name": "Reports & Analytics",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;2742:53886",
+      "name": "Automation",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36723",
+      "name": "Template Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36723;1740:20236",
+      "name": "Group 2609696",
+      "type": "GROUP",
+      "w": 25.27,
+      "h": 16.48,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36724",
+      "name": "Offline Data",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1750:36724;1717:15405",
+      "name": "Group 2609697",
+      "type": "GROUP",
+      "w": 19.94,
+      "h": 16,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1991:55801",
+      "name": "Offline Data",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1991:55801;1991:50526",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 16,
+      "h": 16,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28932;1991:55801;1991:50527",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 16,
+      "h": 16,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28933",
+      "name": "Frame 1984078059",
+      "type": "FRAME",
+      "w": 1224,
+      "h": 589,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28934",
+      "name": "Frame 1984078058",
+      "type": "FRAME",
+      "w": 1224,
+      "h": 589,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28935",
+      "name": "Consumption chart",
+      "type": "FRAME",
+      "w": 800,
+      "h": 589,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28936",
+      "name": "Head",
+      "type": "FRAME",
+      "w": 748,
+      "h": 39,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28937",
+      "name": "Title",
+      "type": "FRAME",
+      "w": 194,
+      "h": 39,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28938",
+      "name": "Credit consumption",
+      "type": "TEXT",
+      "w": 155,
+      "h": 22,
+      "page": "Page 1",
+      "chars": "Credit consumption"
+    },
+    {
+      "id": "52793:28939",
+      "name": "1 Jan – 14 Jan 2026 · 3-day ",
+      "type": "TEXT",
+      "w": 194,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "1 Jan – 14 Jan 2026 · 3-day forecast"
+    },
+    {
+      "id": "52793:28940",
+      "name": "Tools",
+      "type": "FRAME",
+      "w": 321.39,
+      "h": 38,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28941",
+      "name": "Toggle",
+      "type": "GROUP",
+      "w": 225.39,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28942",
+      "name": "container",
+      "type": "FRAME",
+      "w": 120.21,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28943",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 120.21,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28944",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 33,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Daily"
+    },
+    {
+      "id": "52793:28945",
+      "name": "container",
+      "type": "FRAME",
+      "w": 105.18,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28946",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 105.18,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28947",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 47,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Weekly"
+    },
+    {
+      "id": "52793:28948",
+      "name": "Calendar",
+      "type": "INSTANCE",
+      "w": 38,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:28948;52790:74120",
+      "name": "Frame 2610700",
+      "type": "FRAME",
+      "w": 38,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28949",
+      "name": "Download",
+      "type": "INSTANCE",
+      "w": 38,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28950",
+      "name": "Chart",
+      "type": "FRAME",
+      "w": 748,
+      "h": 430,
+      "childCount": 46,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28952",
+      "name": "0",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "0"
+    },
+    {
+      "id": "52793:28954",
+      "name": "200",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "200"
+    },
+    {
+      "id": "52793:28956",
+      "name": "400",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "400"
+    },
+    {
+      "id": "52793:28958",
+      "name": "600",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "600"
+    },
+    {
+      "id": "52793:28960",
+      "name": "800",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "800"
+    },
+    {
+      "id": "52793:28961",
+      "name": "Day 1",
+      "type": "FRAME",
+      "w": 26,
+      "h": 315,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28968",
+      "name": "01",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "01"
+    },
+    {
+      "id": "52793:28969",
+      "name": "Day 2",
+      "type": "FRAME",
+      "w": 26,
+      "h": 135,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28976",
+      "name": "02",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "02"
+    },
+    {
+      "id": "52793:28977",
+      "name": "Day 3",
+      "type": "FRAME",
+      "w": 26,
+      "h": 360,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28984",
+      "name": "03",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "03"
+    },
+    {
+      "id": "52793:28985",
+      "name": "Day 4",
+      "type": "FRAME",
+      "w": 26,
+      "h": 180,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:28992",
+      "name": "04",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "04"
+    },
+    {
+      "id": "52793:28993",
+      "name": "Day 5",
+      "type": "FRAME",
+      "w": 26,
+      "h": 270,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29000",
+      "name": "05",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "05"
+    },
+    {
+      "id": "52793:29001",
+      "name": "Day 6",
+      "type": "FRAME",
+      "w": 26,
+      "h": 225,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29008",
+      "name": "06",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "06"
+    },
+    {
+      "id": "52793:29009",
+      "name": "Day 7",
+      "type": "FRAME",
+      "w": 26,
+      "h": 270,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29016",
+      "name": "07",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "07"
+    },
+    {
+      "id": "52793:29017",
+      "name": "Day 8",
+      "type": "FRAME",
+      "w": 26,
+      "h": 306,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29024",
+      "name": "08",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "08"
+    },
+    {
+      "id": "52793:29025",
+      "name": "Day 9",
+      "type": "FRAME",
+      "w": 26,
+      "h": 203,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29032",
+      "name": "09",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "09"
+    },
+    {
+      "id": "52793:29033",
+      "name": "Day 10",
+      "type": "FRAME",
+      "w": 26,
+      "h": 203,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29040",
+      "name": "10",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "10"
+    },
+    {
+      "id": "52793:29041",
+      "name": "Day 11",
+      "type": "FRAME",
+      "w": 26,
+      "h": 270,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29048",
+      "name": "11",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "11"
+    },
+    {
+      "id": "52793:29049",
+      "name": "Day 12",
+      "type": "FRAME",
+      "w": 26,
+      "h": 306,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29056",
+      "name": "12",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "12"
+    },
+    {
+      "id": "52793:29057",
+      "name": "Day 13",
+      "type": "FRAME",
+      "w": 26,
+      "h": 360,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29064",
+      "name": "13",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "13"
+    },
+    {
+      "id": "52793:29065",
+      "name": "Day 14",
+      "type": "FRAME",
+      "w": 26,
+      "h": 203,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29072",
+      "name": "14",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "14"
+    },
+    {
+      "id": "52793:29073",
+      "name": "Day 15",
+      "type": "FRAME",
+      "w": 26,
+      "h": 279,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29080",
+      "name": "15",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "15"
+    },
+    {
+      "id": "52793:29081",
+      "name": "Day 16",
+      "type": "FRAME",
+      "w": 26,
+      "h": 252,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29088",
+      "name": "16",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "16"
+    },
+    {
+      "id": "52793:29089",
+      "name": "Day 17",
+      "type": "FRAME",
+      "w": 26,
+      "h": 266,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29096",
+      "name": "17",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "17"
+    },
+    {
+      "id": "52793:29098",
+      "name": "Forecast chip",
+      "type": "FRAME",
+      "w": 65,
+      "h": 18,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29099",
+      "name": "Forecast",
+      "type": "TEXT",
+      "w": 45,
+      "h": 8,
+      "page": "Page 1",
+      "chars": "Forecast"
+    },
+    {
+      "id": "52793:29100",
+      "name": "Legend",
+      "type": "FRAME",
+      "w": 746,
+      "h": 17,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29101",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 39,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29103",
+      "name": "SMS",
+      "type": "TEXT",
+      "w": 25,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "SMS"
+    },
+    {
+      "id": "52793:29104",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 45,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29106",
+      "name": "Email",
+      "type": "TEXT",
+      "w": 31,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Email"
+    },
+    {
+      "id": "52793:29107",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 72,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29109",
+      "name": "WhatsApp",
+      "type": "TEXT",
+      "w": 58,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "WhatsApp"
+    },
+    {
+      "id": "52793:29110",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 86,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29112",
+      "name": "AI Utilisation",
+      "type": "TEXT",
+      "w": 72,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "AI Utilisation"
+    },
+    {
+      "id": "52793:29113",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 39,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29115",
+      "name": "OCR",
+      "type": "TEXT",
+      "w": 25,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "OCR"
+    },
+    {
+      "id": "52793:29116",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 75,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29118",
+      "name": "Voice Blast",
+      "type": "TEXT",
+      "w": 61,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Voice Blast"
+    },
+    {
+      "id": "52793:29119",
+      "name": "Frame 1984078057",
+      "type": "FRAME",
+      "w": 404,
+      "h": 589,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29120",
+      "name": "Runway",
+      "type": "FRAME",
+      "w": 404,
+      "h": 194,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29121",
+      "name": "Runway",
+      "type": "TEXT",
+      "w": 49,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Runway"
+    },
+    {
+      "id": "52793:29122",
+      "name": "Value",
+      "type": "FRAME",
+      "w": 156,
+      "h": 48,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29123",
+      "name": "21 days",
+      "type": "TEXT",
+      "w": 156,
+      "h": 48,
+      "page": "Page 1",
+      "chars": "21 days"
+    },
+    {
+      "id": "52793:29124",
+      "name": "Meter",
+      "type": "FRAME",
+      "w": 356,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29125",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 356,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29127",
+      "name": "Low-balance alert at 7 days ",
+      "type": "TEXT",
+      "w": 245,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Low-balance alert at 7 days · balance 2500K"
+    },
+    {
+      "id": "52793:29128",
+      "name": "Buttons",
+      "type": "FRAME",
+      "w": 324,
+      "h": 38,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29129",
+      "name": "Add credits",
+      "type": "FRAME",
+      "w": 143,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29133",
+      "name": "Frame 1984077950",
+      "type": "FRAME",
+      "w": 77,
+      "h": 10,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29134",
+      "name": "Add Credits",
+      "type": "TEXT",
+      "w": 77,
+      "h": 10,
+      "page": "Page 1",
+      "chars": "Add Credits"
+    },
+    {
+      "id": "52793:29135",
+      "name": "Withdraw",
+      "type": "INSTANCE",
+      "w": 109,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29135;52790:90265",
+      "name": "Filter",
+      "type": "TEXT",
+      "w": 64,
+      "h": 30,
+      "page": "Page 1",
+      "chars": "Withdraw"
+    },
+    {
+      "id": "52793:29136",
+      "name": "Set alert",
+      "type": "TEXT",
+      "w": 52,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Set alert"
+    },
+    {
+      "id": "52793:29137",
+      "name": "Chip",
+      "type": "FRAME",
+      "w": 112,
+      "h": 23,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29138",
+      "name": "icon/clock",
+      "type": "FRAME",
+      "w": 12,
+      "h": 12,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29141",
+      "name": "At 118K a day",
+      "type": "TEXT",
+      "w": 78,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "At 118K a day"
+    },
+    {
+      "id": "52793:29142",
+      "name": "Top consumers",
+      "type": "FRAME",
+      "w": 404,
+      "h": 246,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29143",
+      "name": "Head",
+      "type": "FRAME",
+      "w": 356,
+      "h": 22,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29144",
+      "name": "Top consumers",
+      "type": "TEXT",
+      "w": 118,
+      "h": 22,
+      "page": "Page 1",
+      "chars": "Top consumers"
+    },
+    {
+      "id": "52793:29145",
+      "name": "Credits used · 14 days",
+      "type": "TEXT",
+      "w": 113,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "Credits used · 14 days"
+    },
+    {
+      "id": "52793:29146",
+      "name": "Consumer",
+      "type": "FRAME",
+      "w": 356,
+      "h": 18,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29147",
+      "name": "Priya S.",
+      "type": "TEXT",
+      "w": 140,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Priya S."
+    },
+    {
+      "id": "52793:29148",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 140,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29150",
+      "name": "18,400",
+      "type": "TEXT",
+      "w": 56,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "18,400"
+    },
+    {
+      "id": "52793:29151",
+      "name": "Consumer",
+      "type": "FRAME",
+      "w": 356,
+      "h": 18,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29152",
+      "name": "Rohan M.",
+      "type": "TEXT",
+      "w": 140,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Rohan M."
+    },
+    {
+      "id": "52793:29153",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 140,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29155",
+      "name": "12,950",
+      "type": "TEXT",
+      "w": 56,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "12,950"
+    },
+    {
+      "id": "52793:29156",
+      "name": "Consumer",
+      "type": "FRAME",
+      "w": 356,
+      "h": 18,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29157",
+      "name": "Neha T.",
+      "type": "TEXT",
+      "w": 140,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Neha T."
+    },
+    {
+      "id": "52793:29158",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 140,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29160",
+      "name": "9,800",
+      "type": "TEXT",
+      "w": 56,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "9,800"
+    },
+    {
+      "id": "52793:29161",
+      "name": "Consumer",
+      "type": "FRAME",
+      "w": 356,
+      "h": 18,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29162",
+      "name": "Aditya K.",
+      "type": "TEXT",
+      "w": 140,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Aditya K."
+    },
+    {
+      "id": "52793:29163",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 140,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29165",
+      "name": "6,200",
+      "type": "TEXT",
+      "w": 56,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "6,200"
+    },
+    {
+      "id": "52793:29166",
+      "name": "Consumer",
+      "type": "FRAME",
+      "w": 356,
+      "h": 18,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29167",
+      "name": "Sameer P.",
+      "type": "TEXT",
+      "w": 140,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Sameer P."
+    },
+    {
+      "id": "52793:29168",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 140,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29170",
+      "name": "3,150",
+      "type": "TEXT",
+      "w": 56,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "3,150"
+    },
+    {
+      "id": "52793:29171",
+      "name": "Channel split",
+      "type": "FRAME",
+      "w": 404,
+      "h": 117,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29172",
+      "name": "Where credits sit",
+      "type": "TEXT",
+      "w": 115,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Where credits sit"
+    },
+    {
+      "id": "52793:29173",
+      "name": "Allocation",
+      "type": "FRAME",
+      "w": 360,
+      "h": 10,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29180",
+      "name": "Legend",
+      "type": "FRAME",
+      "w": 360,
+      "h": 36,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29181",
+      "name": "Legend row",
+      "type": "FRAME",
+      "w": 360,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29182",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29184",
+      "name": "Email",
+      "type": "TEXT",
+      "w": 29,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "Email"
+    },
+    {
+      "id": "52793:29185",
+      "name": "24%",
+      "type": "TEXT",
+      "w": 22,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "24%"
+    },
+    {
+      "id": "52793:29186",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29188",
+      "name": "SMS",
+      "type": "TEXT",
+      "w": 23,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "SMS"
+    },
+    {
+      "id": "52793:29189",
+      "name": "18%",
+      "type": "TEXT",
+      "w": 22,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "18%"
+    },
+    {
+      "id": "52793:29190",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29192",
+      "name": "WhatsApp",
+      "type": "TEXT",
+      "w": 53,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "WhatsApp"
+    },
+    {
+      "id": "52793:29193",
+      "name": "16%",
+      "type": "TEXT",
+      "w": 22,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "16%"
+    },
+    {
+      "id": "52793:29194",
+      "name": "Legend row",
+      "type": "FRAME",
+      "w": 360,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29195",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29197",
+      "name": "AI",
+      "type": "TEXT",
+      "w": 11,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "AI"
+    },
+    {
+      "id": "52793:29198",
+      "name": "20%",
+      "type": "TEXT",
+      "w": 22,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "20%"
+    },
+    {
+      "id": "52793:29199",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29201",
+      "name": "OCR",
+      "type": "TEXT",
+      "w": 23,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "OCR"
+    },
+    {
+      "id": "52793:29202",
+      "name": "5%",
+      "type": "TEXT",
+      "w": 16,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "5%"
+    },
+    {
+      "id": "52793:29203",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29205",
+      "name": "Voice Blast",
+      "type": "TEXT",
+      "w": 56,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "Voice Blast"
+    },
+    {
+      "id": "52793:29206",
+      "name": "17%",
+      "type": "TEXT",
+      "w": 22,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "17%"
+    },
+    {
+      "id": "52793:29207",
+      "name": "Tabs",
+      "type": "INSTANCE",
+      "w": 387,
+      "h": 50,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23620",
+      "name": "Building Blocks",
+      "type": "INSTANCE",
+      "w": 129.67,
+      "h": 48,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23620;52790:32344",
+      "name": "container",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23620;52790:32345",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23620;52790:32346",
+      "name": "Icons/02",
+      "type": "INSTANCE",
+      "w": 18,
+      "h": 18,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23620;52790:32347",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 64,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Overview"
+    },
+    {
+      "id": "I52793:29207;52790:23621",
+      "name": "Building Blocks",
+      "type": "INSTANCE",
+      "w": 129.67,
+      "h": 48,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23621;52790:32349",
+      "name": "container",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23621;52790:32350",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23621;52790:32351",
+      "name": "Icons/02",
+      "type": "INSTANCE",
+      "w": 18,
+      "h": 18,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23621;52790:32352",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 48,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Ledger"
+    },
+    {
+      "id": "I52793:29207;52790:23622",
+      "name": "Building Blocks",
+      "type": "INSTANCE",
+      "w": 129.67,
+      "h": 48,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23622;52790:32349",
+      "name": "container",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23622;52790:32350",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23622;52790:32351",
+      "name": "Icons/02",
+      "type": "INSTANCE",
+      "w": 18,
+      "h": 18,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23622;52790:32352",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 42,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Limits"
+    },
+    {
+      "id": "I52793:29207;52790:23623",
+      "name": "Building Blocks",
+      "type": "INSTANCE",
+      "w": 199.2,
+      "h": 48,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23623;52790:32349",
+      "name": "container",
+      "type": "FRAME",
+      "w": 199.2,
+      "h": 40,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23623;52790:32350",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 199.2,
+      "h": 40,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23623;52790:32351",
+      "name": "Icons/02",
+      "type": "INSTANCE",
+      "w": 18,
+      "h": 18,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29207;52790:23623;52790:32352",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 71,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Rate cards"
+    },
+    {
+      "id": "52793:29208",
+      "name": "Filter · Users",
+      "type": "GROUP",
+      "w": 146,
+      "h": 38,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29210",
+      "name": "All users",
+      "type": "TEXT",
+      "w": 100,
+      "h": 38,
+      "page": "Page 1",
+      "chars": "All users"
+    },
+    {
+      "id": "52793:29212",
+      "name": "Filter · Date range",
+      "type": "GROUP",
+      "w": 190,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29213",
+      "name": "Frame 2611179",
+      "type": "FRAME",
+      "w": 38,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29214",
+      "name": "Group 2474",
+      "type": "INSTANCE",
+      "w": 38,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:29214;52790:74120",
+      "name": "Frame 2610700",
+      "type": "FRAME",
+      "w": 38,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29215",
+      "name": "Frame 2611178",
+      "type": "FRAME",
+      "w": 146,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29216",
+      "name": "Group 2609179",
+      "type": "GROUP",
+      "w": 146,
+      "h": 38,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:29218",
+      "name": "1 Jan - 14 Jan 2026",
+      "type": "TEXT",
+      "w": 124,
+      "h": 38,
+      "page": "Page 1",
+      "chars": "1 Jan - 14 Jan 2026"
+    }
+  ]
+}

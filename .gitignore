@@ -1,0 +1,18 @@
+# secrets and credentials - never commit
+.env
+.env.*
+figma-ai-bridge/server/channels.json
+figma-comments/fetch-comments.js
+
+# archives that contain channels.json
+*.zip
+*.rar
+
+# dependencies and logs
+node_modules/
+*.log
+desktop.ini
+
+# local tool state
+.claude/
+.ignored_node_modules/

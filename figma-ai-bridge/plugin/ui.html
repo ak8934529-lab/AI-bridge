@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>AI Bridge</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg:#0e0e0e; --surface:#141414; --border:#2a2a2a; --accent:#7fff6e; --blue:#4af0de; --purple:#b59dff; --text:#fff; --muted:#a3a3a3; --error:#ff5f5f; --warn:#f5c542; --r:5px; }
+  html, body { width:100%; height:100%; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:12px; overflow:hidden; }
+  .mono, .inp, .btn, .pill, .channel-box, .entry, .label, .stat, .key-badge { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; }
+  .app { display:flex; flex-direction:column; height:100vh; padding:14px; gap:11px; }
+  .hdr { display:flex; align-items:center; justify-content:space-between; }
+  .brand { font-weight:600; font-size:13px; letter-spacing:.02em; }
+  .brand span { color:var(--accent); }
+  .pill { display:flex; align-items:center; gap:5px; padding:3px 9px; border-radius:20px; border:1px solid var(--border); font-size:10px; color:var(--muted); }
+  .pill.on { border-color:var(--accent); color:var(--accent); }
+  .pill.err { border-color:var(--error); color:var(--error); }
+  .dot { width:6px; height:6px; border-radius:50%; background:var(--muted); }
+  .pill.on .dot { background:var(--accent); }
+  .pill.err .dot { background:var(--error); }
+  .label { font-size:9px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-bottom:5px; }
+  .row { display:flex; gap:6px; align-items:center; }
+  .channel-box, .inp, .key-badge { flex:1; background:var(--surface); border:1px solid var(--border); border-radius:var(--r); padding:8px 10px; font-size:11px; color:var(--text); outline:none; min-width:0; }
+  .channel-box { color:var(--blue); letter-spacing:.06em; user-select:all; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .channel-box.empty { color:var(--muted); font-size:10px; }
+  .inp:focus { border-color:var(--blue); }
+  .key-badge { color:var(--warn); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .btn { border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:var(--r); padding:8px 12px; font-size:10px; cursor:pointer; white-space:nowrap; }
+  .btn:hover { border-color:var(--blue); color:var(--blue); }
+  .btn-primary { background:var(--accent); color:#0a0a0a; border-color:var(--accent); }
+  .btn-primary:hover { color:#0a0a0a; filter:brightness(1.1); }
+  .btn:disabled { opacity:.4; cursor:not-allowed; }
+  .hr { height:1px; background:var(--border); }
+  .panel { display:none; flex-direction:column; gap:11px; min-height:0; flex:1; }
+  .panel.show { display:flex; }
+  .log-wrap { flex:1; display:flex; flex-direction:column; min-height:0; }
+  .log-hdr { display:flex; align-items:center; justify-content:space-between; margin-bottom:5px; }
+  .log { flex:1; background:var(--surface); border:1px solid var(--border); border-radius:var(--r); overflow-y:auto; padding:8px; display:flex; flex-direction:column; gap:2px; min-height:0; }
+  .entry { display:flex; gap:7px; font-size:10px; line-height:1.5; }
+  .entry-time { color:var(--muted); flex-shrink:0; }
+  .entry-icon { flex-shrink:0; width:14px; text-align:center; }
+  .entry-msg { word-break:break-all; }
+  .entry.info .entry-icon { color:var(--blue); }
+  .entry.ok .entry-icon { color:var(--accent); }
+  .entry.err .entry-icon, .entry.err .entry-msg { color:var(--error); }
+  .entry.warn .entry-icon { color:var(--warn); }
+  .entry.cmd .entry-icon, .entry.cmd .entry-msg { color:var(--purple); }
+  .footer { display:flex; justify-content:space-between; }
+  .stat { font-size:9px; color:var(--muted); }
+  .stat b { color:var(--text); font-weight:500; }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="hdr">
+    <div class="brand">AI<span>Bridge</span> v2</div>
+    <div class="pill" id="pill"><div class="dot"></div><span id="pillTxt">idle</span></div>
+  </div>
+
+  <div class="panel show" id="pDisconnect">
+    <div>
+      <div class="label">Server URL</div>
+      <div class="row">
+        <input class="inp" id="inUrl" type="text" value="ws://localhost:3055"/>
+        <button class="btn btn-primary" id="btnConnect">Connect</button>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <div class="log-wrap">
+      <div class="log-hdr"><div class="label" style="margin:0">Log</div><button class="btn" id="btnClearA">Clear</button></div>
+      <div class="log" id="logA"></div>
+    </div>
+  </div>
+
+  <div class="panel" id="pConnect">
+    <div>
+      <div class="label">Channel ID</div>
+      <div class="row">
+        <div class="channel-box empty" id="channelBox">not joined</div>
+        <button class="btn" id="btnCopy">Copy</button>
+        <button class="btn" id="btnNewCh">New</button>
+      </div>
+    </div>
+    <div>
+      <div class="label">API key (REST only)</div>
+      <div class="row">
+        <div class="key-badge" id="keyVal">-</div>
+        <button class="btn" id="btnCopyKey">Copy</button>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <div class="log-wrap">
+      <div class="log-hdr">
+        <div class="label" style="margin:0">Live commands</div>
+        <div class="row"><button class="btn" id="btnClearB">Clear</button><button class="btn" id="btnDc">Disconnect</button></div>
+      </div>
+      <div class="log" id="logB"></div>
+    </div>
+    <div class="footer">
+      <div class="stat">cmds <b id="sCmds">0</b></div>
+      <div class="stat">ok <b id="sOk">0</b></div>
+      <div class="stat">errors <b id="sErr">0</b></div>
+      <div class="stat">up <b id="sUp">0s</b></div>
+    </div>
+  </div>
+</div>
+
+<script>
+let ws = null, channel = null, apiKey = null;
+let stats = { cmds: 0, ok: 0, err: 0 };
+let t0 = null, upInt = null, keepAliveInt = null, reconnectTimer = null;
+let manualClose = false, didAutoConnect = false, preferredChannel = null;
+
+const $ = (id) => document.getElementById(id);
+const pill = $('pill'), pillTxt = $('pillTxt');
+const pDis = $('pDisconnect'), pCon = $('pConnect');
+const inUrl = $('inUrl'), btnConnect = $('btnConnect');
+const channelBox = $('channelBox'), keyVal = $('keyVal');
+const logA = $('logA'), logB = $('logB');
+
+const ts = () => new Date().toTimeString().slice(0, 8);
+const genId = () => Math.random().toString(36).slice(2, 8).toUpperCase();
+
+function setPill(state, txt) { pill.className = 'pill ' + (state || ''); pillTxt.textContent = txt; }
+function showPanel(p) { pDis.classList.toggle('show', p === 'dis'); pCon.classList.toggle('show', p === 'con'); }
+
+function log(area, type, msg) {
+  const icons = { info: '.', ok: '+', err: 'x', warn: '!', cmd: '>' };
+  const el = document.createElement('div');
+  el.className = 'entry ' + type;
+  const t = document.createElement('span'); t.className = 'entry-time'; t.textContent = ts();
+  const i = document.createElement('span'); i.className = 'entry-icon'; i.textContent = icons[type] || '.';
+  const m = document.createElement('span'); m.className = 'entry-msg'; m.textContent = msg;
+  el.append(t, i, m);
+  area.appendChild(el);
+  while (area.childElementCount > 300) area.removeChild(area.firstChild);
+  area.scrollTop = area.scrollHeight;
+}
+
+function updateStats() { $('sCmds').textContent = stats.cmds; $('sOk').textContent = stats.ok; $('sErr').textContent = stats.err; }
+function startUp() {
+  t0 = Date.now();
+  upInt = setInterval(() => {
+    const s = Math.floor((Date.now() - t0) / 1000);
+    $('sUp').textContent = s < 60 ? s + 's' : s < 3600 ? Math.floor(s / 60) + 'm' + (s % 60) + 's' : Math.floor(s / 3600) + 'h' + Math.floor(s % 3600 / 60) + 'm';
+  }, 1000);
+}
+function stopUp() { clearInterval(upInt); $('sUp').textContent = '0s'; }
+
+function setChannel(id) { channel = id; channelBox.textContent = id; channelBox.classList.remove('empty'); }
+
+function copyText(txt) {
+  const ta = document.createElement('textarea');
+  ta.value = String(txt || '');
+  ta.style.cssText = 'position:fixed;left:-9999px';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); } catch (e) {}
+  document.body.removeChild(ta);
+}
+
+function wsSend(obj) { if (ws && ws.readyState === 1) ws.send(JSON.stringify(obj)); }
+
+function startKeepAlive() { stopKeepAlive(); keepAliveInt = setInterval(() => wsSend({ t: 'p' }), 15000); }
+function stopKeepAlive() { if (keepAliveInt) { clearInterval(keepAliveInt); keepAliveInt = null; } }
+function scheduleReconnect() {
+  if (manualClose || reconnectTimer) return;
+  setPill('', 'reconnecting');
+  reconnectTimer = setTimeout(() => { reconnectTimer = null; connect(); }, 2000);
+}
+
+function connect() {
+  const url = inUrl.value.trim() || 'ws://localhost:3055';
+  manualClose = false;
+  if (reconnectTimer) { clearTimeout(reconnectTimer); reconnectTimer = null; }
+  log(logA, 'info', 'Connecting to ' + url);
+  setPill('', 'connecting');
+  btnConnect.disabled = true;
+
+  ws = new WebSocket(url);
+  ws.onopen = () => {
+    setPill('on', 'connected');
+    showPanel('con');
+    startUp(); startKeepAlive();
+    joinChannel(preferredChannel || channel || genId());
+    log(logB, 'ok', 'Connected to ' + url);
+  };
+  ws.onmessage = (e) => { let d; try { d = JSON.parse(e.data); } catch (x) { return; } onMessage(d); };
+  ws.onerror = () => { log(logA, 'err', 'Could not reach the server. Is it running?'); setPill('err', 'error'); btnConnect.disabled = false; };
+  ws.onclose = () => {
+    stopKeepAlive(); stopUp();
+    btnConnect.disabled = false;
+    if (manualClose) {
+      setPill('', 'idle'); showPanel('dis');
+      channel = null; apiKey = null;
+      channelBox.textContent = 'not joined'; channelBox.classList.add('empty'); keyVal.textContent = '-';
+      return;
+    }
+    log(logB, 'warn', 'Connection lost, reconnecting');
+    scheduleReconnect();
+  };
+}
+
+function disconnect() {
+  manualClose = true; stopKeepAlive();
+  if (reconnectTimer) { clearTimeout(reconnectTimer); reconnectTimer = null; }
+  if (ws) ws.close();
+}
+
+function joinChannel(id) {
+  setChannel(id);
+  wsSend({ t: 'j', c: id, r: 'plugin' });
+  log(logB, 'info', 'Channel ' + id);
+  parent.postMessage({ pluginMessage: { type: 'save', channelId: id, url: inUrl.value.trim() } }, '*');
+}
+
+function onMessage(data) {
+  if (data.t === 'jd' && data.k) {
+    apiKey = data.k;
+    keyVal.textContent = apiKey;
+    return;
+  }
+  if (data.t === 'm' && data.m) {
+    const msg = data.m;
+    if (msg.i && msg.t) {
+      stats.cmds++; updateStats();
+      const preview = msg.p ? JSON.stringify(msg.p).slice(0, 60) : '';
+      log(logB, 'cmd', msg.t + (preview ? '  ' + preview : ''));
+      parent.postMessage({ pluginMessage: { type: 'execute', command: { id: msg.i, type: msg.t, params: msg.p || {} } } }, '*');
+    }
+  }
+}
+
+window.onmessage = (ev) => {
+  const msg = ev.data.pluginMessage;
+  if (!msg) return;
+  if (msg.type === 'result') {
+    if (msg.success) { stats.ok++; log(logB, 'ok', msg.commandType); }
+    else { stats.err++; log(logB, 'err', msg.commandType + ': ' + (msg.error || 'error')); }
+    updateStats();
+    wsSend({ t: 'm', c: channel, m: { i: msg.commandId, r: msg.result, e: msg.error || null } });
+  }
+  if (msg.type === 'ready') {
+    if (msg.savedChannel) preferredChannel = String(msg.savedChannel).toUpperCase().trim();
+    if (msg.savedUrl) inUrl.value = msg.savedUrl;
+    if (!didAutoConnect) {
+      didAutoConnect = true;
+      setTimeout(() => { if (!ws || ws.readyState !== 1) connect(); }, 150);
+    }
+  }
+};
+
+btnConnect.addEventListener('click', connect);
+$('btnDc').addEventListener('click', disconnect);
+$('btnNewCh').addEventListener('click', () => joinChannel(genId()));
+$('btnCopy').addEventListener('click', () => { if (channel) copyText(channel); });
+$('btnCopyKey').addEventListener('click', () => { if (apiKey) copyText(apiKey); });
+$('btnClearA').addEventListener('click', () => { logA.innerHTML = ''; });
+$('btnClearB').addEventListener('click', () => { logB.innerHTML = ''; });
+inUrl.addEventListener('keydown', (e) => { if (e.key === 'Enter') connect(); });
+
+parent.postMessage({ pluginMessage: { type: 'init' } }, '*');
+</script>
+</body>
+</html>

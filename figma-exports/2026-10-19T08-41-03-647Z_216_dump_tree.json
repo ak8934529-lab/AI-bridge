@@ -1,0 +1,3935 @@
+{
+  "id": "40000807:97386",
+  "name": "Step 2 – Test & evaluation (mixed test)",
+  "type": "FRAME",
+  "x": 1906,
+  "y": 1360,
+  "w": 1366,
+  "h": 1023,
+  "fill": [
+    "#ffffff"
+  ],
+  "clip": true,
+  "children": [
+    {
+      "id": "40000807:97387",
+      "name": "Content",
+      "type": "FRAME",
+      "x": 207,
+      "y": 99,
+      "w": 1131,
+      "h": 835.74,
+      "layout": {
+        "dir": "col",
+        "gap": 18,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "align": "MIN",
+        "cross": "MIN",
+        "sizing": [
+          "AUTO",
+          "FIXED"
+        ]
+      },
+      "constraints": {
+        "h": "MIN",
+        "v": "MIN"
+      },
+      "children": [
+        {
+          "id": "40000807:97388",
+          "name": "Stepper",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "w": 1131,
+          "h": 56.8,
+          "fill": [
+            "#ffffff"
+          ],
+          "stroke": [
+            "#efeefc"
+          ],
+          "strokeWidth": 1.399999976158142,
+          "radius": 21.799999237060547,
+          "effects": [
+            {
+              "type": "shadow",
+              "x": 5.4561238288879395,
+              "y": 5.4561238288879395,
+              "blur": 49.1051139831543,
+              "spread": 6.820154666900635,
+              "color": "#150e4914"
+            }
+          ],
+          "effectStyle": "shadow",
+          "layout": {
+            "dir": "col",
+            "gap": 0,
+            "padding": [
+              14,
+              22,
+              14,
+              22
+            ],
+            "align": "MIN",
+            "cross": "MIN",
+            "sizing": [
+              "AUTO",
+              "FIXED"
+            ]
+          },
+          "sizing": [
+            "FILL",
+            "HUG"
+          ],
+          "children": [
+            {
+              "id": "40000807:97389",
+              "name": "Steps",
+              "type": "FRAME",
+              "x": 23.4,
+              "y": 15.4,
+              "w": 1084.2,
+              "h": 26,
+              "layout": {
+                "dir": "row",
+                "gap": 10,
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "align": "MIN",
+                "cross": "CENTER",
+                "sizing": [
+                  "FIXED",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "FILL",
+                "HUG"
+              ],
+              "children": [
+                {
+                  "id": "40000807:97390",
+                  "name": "Step 1",
+                  "type": "INSTANCE",
+                  "x": 0,
+                  "y": 0,
+                  "w": 114,
+                  "h": 26,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 8,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "component": "Step tab",
+                  "componentId": "40000807:83023",
+                  "variant": {
+                    "State": "Done"
+                  },
+                  "props": {
+                    "State": "Done"
+                  },
+                  "childCount": 2
+                },
+                {
+                  "id": "40000807:97395",
+                  "name": "Connector",
+                  "type": "FRAME",
+                  "x": 124,
+                  "y": 12,
+                  "w": 1.74,
+                  "h": 2,
+                  "fill": [
+                    "#b6aeff"
+                  ],
+                  "radius": 1,
+                  "sizing": [
+                    "FILL",
+                    "FIXED"
+                  ]
+                },
+                {
+                  "id": "40000807:97396",
+                  "name": "Step 2",
+                  "type": "INSTANCE",
+                  "x": 135.74,
+                  "y": 0,
+                  "w": 130,
+                  "h": 26,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 8,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "component": "Step tab",
+                  "componentId": "40000807:83019",
+                  "variant": {
+                    "State": "Current"
+                  },
+                  "props": {
+                    "State": "Current"
+                  },
+                  "childCount": 2
+                },
+                {
+                  "id": "40000807:97400",
+                  "name": "Connector",
+                  "type": "FRAME",
+                  "x": 275.74,
+                  "y": 12,
+                  "w": 1.74,
+                  "h": 2,
+                  "fill": [
+                    "#efeefc"
+                  ],
+                  "radius": 1,
+                  "sizing": [
+                    "FILL",
+                    "FIXED"
+                  ]
+                },
+                {
+                  "id": "40000807:97401",
+                  "name": "Step 3",
+                  "type": "INSTANCE",
+                  "x": 287.49,
+                  "y": 0,
+                  "w": 123,
+                  "h": 26,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 8,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "component": "Step tab",
+                  "componentId": "40000807:83028",
+                  "variant": {
+                    "State": "Upcoming"
+                  },
+                  "props": {
+                    "State": "Upcoming"
+                  },
+                  "childCount": 2
+                },
+                {
+                  "id": "40000807:97405",
+                  "name": "Connector",
+                  "type": "FRAME",
+                  "x": 420.49,
+                  "y": 12,
+                  "w": 1.74,
+                  "h": 2,
+                  "fill": [
+                    "#efeefc"
+                  ],
+                  "radius": 1,
+                  "sizing": [
+                    "FILL",
+                    "FIXED"
+                  ]
+                },
+                {
+                  "id": "40000807:97406",
+                  "name": "Step 4",
+                  "type": "INSTANCE",
+                  "x": 432.23,
+                  "y": 0,
+                  "w": 85,
+                  "h": 26,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 8,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "component": "Step tab",
+                  "componentId": "40000807:83028",
+                  "variant": {
+                    "State": "Upcoming"
+                  },
+                  "props": {
+                    "State": "Upcoming"
+                  },
+                  "childCount": 2
+                },
+                {
+                  "id": "40000807:97410",
+                  "name": "Connector",
+                  "type": "FRAME",
+                  "x": 527.23,
+                  "y": 12,
+                  "w": 1.74,
+                  "h": 2,
+                  "fill": [
+                    "#efeefc"
+                  ],
+                  "radius": 1,
+                  "sizing": [
+                    "FILL",
+                    "FIXED"
+                  ]
+                },
+                {
+                  "id": "40000807:97411",
+                  "name": "Step 5",
+                  "type": "INSTANCE",
+                  "x": 538.97,
+                  "y": 0,
+                  "w": 79,
+                  "h": 26,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 8,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "component": "Step tab",
+                  "componentId": "40000807:83028",
+                  "variant": {
+                    "State": "Upcoming"
+                  },
+                  "props": {
+                    "State": "Upcoming"
+                  },
+                  "childCount": 2
+                },
+                {
+                  "id": "40000807:97415",
+                  "name": "Connector",
+                  "type": "FRAME",
+                  "x": 627.97,
+                  "y": 12,
+                  "w": 1.74,
+                  "h": 2,
+                  "fill": [
+                    "#efeefc"
+                  ],
+                  "radius": 1,
+                  "sizing": [
+                    "FILL",
+                    "FIXED"
+                  ]
+                },
+                {
+                  "id": "40000807:97416",
+                  "name": "Step 6",
+                  "type": "INSTANCE",
+                  "x": 639.71,
+                  "y": 0,
+                  "w": 127,
+                  "h": 26,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 8,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "component": "Step tab",
+                  "componentId": "40000807:83028",
+                  "variant": {
+                    "State": "Upcoming"
+                  },
+                  "props": {
+                    "State": "Upcoming"
+                  },
+                  "childCount": 2
+                },
+                {
+                  "id": "40000807:97420",
+                  "name": "Connector",
+                  "type": "FRAME",
+                  "x": 776.71,
+                  "y": 12,
+                  "w": 1.74,
+                  "h": 2,
+                  "fill": [
+                    "#efeefc"
+                  ],
+                  "radius": 1,
+                  "sizing": [
+                    "FILL",
+                    "FIXED"
+                  ]
+                },
+                {
+                  "id": "40000807:97421",
+                  "name": "Step 7",
+                  "type": "INSTANCE",
+                  "x": 788.46,
+                  "y": 0,
+                  "w": 147,
+                  "h": 26,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 8,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "component": "Step tab",
+                  "componentId": "40000807:83028",
+                  "variant": {
+                    "State": "Upcoming"
+                  },
+                  "props": {
+                    "State": "Upcoming"
+                  },
+                  "childCount": 2
+                },
+                {
+                  "id": "40000807:97425",
+                  "name": "Connector",
+                  "type": "FRAME",
+                  "x": 945.46,
+                  "y": 12,
+                  "w": 1.74,
+                  "h": 2,
+                  "fill": [
+                    "#efeefc"
+                  ],
+                  "radius": 1,
+                  "sizing": [
+                    "FILL",
+                    "FIXED"
+                  ]
+                },
+                {
+                  "id": "40000807:97426",
+                  "name": "Step 8",
+                  "type": "INSTANCE",
+                  "x": 957.2,
+                  "y": 0,
+                  "w": 127,
+                  "h": 26,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 8,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "component": "Step tab",
+                  "componentId": "40000807:83028",
+                  "variant": {
+                    "State": "Upcoming"
+                  },
+                  "props": {
+                    "State": "Upcoming"
+                  },
+                  "childCount": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "40000807:97430",
+          "name": "Body",
+          "type": "FRAME",
+          "x": 0,
+          "y": 74.8,
+          "w": 1131,
+          "h": 760.94,
+          "layout": {
+            "dir": "row",
+            "gap": 16,
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align": "MIN",
+            "cross": "MIN",
+            "sizing": [
+              "FIXED",
+              "AUTO"
+            ]
+          },
+          "sizing": [
+            "FILL",
+            "HUG"
+          ],
+          "children": [
+            {
+              "id": "40000807:97431",
+              "name": "Main",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "w": 811,
+              "h": 760.94,
+              "layout": {
+                "dir": "col",
+                "gap": 16,
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "align": "MIN",
+                "cross": "MIN",
+                "sizing": [
+                  "AUTO",
+                  "FIXED"
+                ]
+              },
+              "sizing": [
+                "FIXED",
+                "HUG"
+              ],
+              "children": [
+                {
+                  "id": "40000807:97432",
+                  "name": "Step helper",
+                  "type": "TEXT",
+                  "x": 0,
+                  "y": 0,
+                  "w": 811,
+                  "h": 18,
+                  "fill": [
+                    "#6b6a7e"
+                  ],
+                  "sizing": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "text": {
+                    "chars": "Pick a published test. Evaluation options adapt to its question types.",
+                    "family": "Rubik",
+                    "style": "Regular",
+                    "size": 12.5,
+                    "lineHeight": 18,
+                    "align": "left",
+                    "autoResize": "HEIGHT"
+                  }
+                },
+                {
+                  "id": "40000807:97433",
+                  "name": "Test",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 34,
+                  "w": 811,
+                  "h": 270.14,
+                  "fill": [
+                    "#ffffff"
+                  ],
+                  "stroke": [
+                    "#efeefc"
+                  ],
+                  "strokeWidth": 1.399999976158142,
+                  "radius": 21.799999237060547,
+                  "effects": [
+                    {
+                      "type": "shadow",
+                      "x": 5.4561238288879395,
+                      "y": 5.4561238288879395,
+                      "blur": 49.1051139831543,
+                      "spread": 6.820154666900635,
+                      "color": "#150e4914"
+                    }
+                  ],
+                  "effectStyle": "shadow",
+                  "layout": {
+                    "dir": "col",
+                    "gap": 14,
+                    "padding": [
+                      20,
+                      20,
+                      20,
+                      20
+                    ],
+                    "align": "MIN",
+                    "cross": "MIN",
+                    "sizing": [
+                      "AUTO",
+                      "FIXED"
+                    ]
+                  },
+                  "sizing": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000807:97434",
+                      "name": "Label",
+                      "type": "FRAME",
+                      "x": 21.4,
+                      "y": 21.4,
+                      "w": 72,
+                      "h": 14,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 3,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000807:97435",
+                          "name": "Label",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "w": 63,
+                          "h": 14,
+                          "fill": [
+                            "#302f2f"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Select test",
+                            "family": "Rubik",
+                            "style": "Medium",
+                            "size": 12,
+                            "lineHeight": "auto",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        },
+                        {
+                          "id": "40000807:97436",
+                          "name": "Required",
+                          "type": "TEXT",
+                          "x": 66,
+                          "y": 0,
+                          "w": 6,
+                          "h": 14,
+                          "fill": [
+                            "#cb282d"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "*",
+                            "family": "Rubik",
+                            "style": "Regular",
+                            "size": 12,
+                            "lineHeight": "auto",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000807:97437",
+                      "name": "Test picker",
+                      "type": "FRAME",
+                      "x": 21.4,
+                      "y": 49.4,
+                      "w": 768.2,
+                      "h": 199.34,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 20,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000807:97438",
+                          "name": "Tests",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 448.2,
+                          "h": 199.34,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000807:97439",
+                              "name": "Input",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 0,
+                              "w": 448.2,
+                              "h": 36,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#b6aeff"
+                              ],
+                              "strokeWidth": 1,
+                              "radius": 8,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  7,
+                                  11,
+                                  7,
+                                  11
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "FIXED"
+                              ],
+                              "component": "Input",
+                              "componentId": "40000805:74526",
+                              "variant": {
+                                "Style": "Placeholder"
+                              },
+                              "props": {
+                                "Style": "Placeholder"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000807:97441",
+                              "name": "List",
+                              "type": "FRAME",
+                              "x": 0,
+                              "y": 46,
+                              "w": 448.2,
+                              "h": 153.34,
+                              "layout": {
+                                "dir": "col",
+                                "gap": 8,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "MIN",
+                                "sizing": [
+                                  "AUTO",
+                                  "FIXED"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000807:97442",
+                                  "name": "Test / B Tech Entrance Test",
+                                  "type": "INSTANCE",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 448.2,
+                                  "h": 45.78,
+                                  "fill": [
+                                    "#ffffff"
+                                  ],
+                                  "stroke": [
+                                    "#dcdaf3"
+                                  ],
+                                  "strokeWidth": 1.5,
+                                  "radius": 10,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 12,
+                                    "padding": [
+                                      12,
+                                      14,
+                                      12,
+                                      14
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "FIXED",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "FILL",
+                                    "HUG"
+                                  ],
+                                  "component": "Radio card",
+                                  "componentId": "40000805:74589",
+                                  "variant": {
+                                    "State": "Default",
+                                    "Layout": "Row"
+                                  },
+                                  "props": {
+                                    "State": "Default",
+                                    "Layout": "Row"
+                                  },
+                                  "childCount": 3
+                                },
+                                {
+                                  "id": "40000807:97447",
+                                  "name": "Test / MSC(non-sec)",
+                                  "type": "INSTANCE",
+                                  "x": 0,
+                                  "y": 53.78,
+                                  "w": 448.2,
+                                  "h": 45.78,
+                                  "fill": [
+                                    "#efeefc"
+                                  ],
+                                  "stroke": [
+                                    "#6a5ae0"
+                                  ],
+                                  "strokeWidth": 1.5,
+                                  "radius": 10,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 12,
+                                    "padding": [
+                                      12,
+                                      14,
+                                      12,
+                                      14
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "FIXED",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "FILL",
+                                    "HUG"
+                                  ],
+                                  "component": "Radio card",
+                                  "componentId": "40000805:74583",
+                                  "variant": {
+                                    "State": "Selected",
+                                    "Layout": "Row"
+                                  },
+                                  "props": {
+                                    "State": "Selected",
+                                    "Layout": "Row"
+                                  },
+                                  "childCount": 3
+                                },
+                                {
+                                  "id": "40000807:97453",
+                                  "name": "Test / Common Entrance Test",
+                                  "type": "INSTANCE",
+                                  "x": 0,
+                                  "y": 107.56,
+                                  "w": 448.2,
+                                  "h": 45.78,
+                                  "fill": [
+                                    "#ffffff"
+                                  ],
+                                  "stroke": [
+                                    "#dcdaf3"
+                                  ],
+                                  "strokeWidth": 1.5,
+                                  "radius": 10,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 12,
+                                    "padding": [
+                                      12,
+                                      14,
+                                      12,
+                                      14
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "FIXED",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "FILL",
+                                    "HUG"
+                                  ],
+                                  "component": "Radio card",
+                                  "componentId": "40000805:74589",
+                                  "variant": {
+                                    "State": "Default",
+                                    "Layout": "Row"
+                                  },
+                                  "props": {
+                                    "State": "Default",
+                                    "Layout": "Row"
+                                  },
+                                  "childCount": 3
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000807:97458",
+                          "name": "Mix",
+                          "type": "FRAME",
+                          "x": 468.2,
+                          "y": 0,
+                          "w": 300,
+                          "h": 109,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 0,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FIXED",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000807:97459",
+                              "name": "Question mix",
+                              "type": "FRAME",
+                              "x": 0,
+                              "y": 0,
+                              "w": 300,
+                              "h": 109,
+                              "fill": [
+                                "#fafbff"
+                              ],
+                              "stroke": [
+                                "#efeefc"
+                              ],
+                              "strokeWidth": 1,
+                              "radius": 10,
+                              "layout": {
+                                "dir": "col",
+                                "gap": 10,
+                                "padding": [
+                                  14,
+                                  14,
+                                  14,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "MIN",
+                                "sizing": [
+                                  "AUTO",
+                                  "FIXED"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000807:97460",
+                                  "name": "Heading",
+                                  "type": "FRAME",
+                                  "x": 15,
+                                  "y": 15,
+                                  "w": 270,
+                                  "h": 15,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 0,
+                                    "padding": [
+                                      0,
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "align": "SPACE_BETWEEN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "FIXED",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "FILL",
+                                    "HUG"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000807:97461",
+                                      "name": "Question mix",
+                                      "type": "TEXT",
+                                      "x": 0,
+                                      "y": 0,
+                                      "w": 79,
+                                      "h": 15,
+                                      "fill": [
+                                        "#0c092a"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "Question mix",
+                                        "family": "Rubik",
+                                        "style": "Medium",
+                                        "size": 12.5,
+                                        "lineHeight": "auto",
+                                        "align": "left",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    },
+                                    {
+                                      "id": "40000807:97462",
+                                      "name": "Total",
+                                      "type": "FRAME",
+                                      "x": 182,
+                                      "y": 0,
+                                      "w": 88,
+                                      "h": 15,
+                                      "layout": {
+                                        "dir": "row",
+                                        "gap": 4,
+                                        "padding": [
+                                          0,
+                                          0,
+                                          0,
+                                          0
+                                        ],
+                                        "align": "MIN",
+                                        "cross": "CENTER",
+                                        "sizing": [
+                                          "AUTO",
+                                          "AUTO"
+                                        ]
+                                      },
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "40000807:97463",
+                                          "name": "Total marks",
+                                          "type": "TEXT",
+                                          "x": 0,
+                                          "y": 0.5,
+                                          "w": 64,
+                                          "h": 14,
+                                          "fill": [
+                                            "#6b6a7e"
+                                          ],
+                                          "sizing": [
+                                            "HUG",
+                                            "HUG"
+                                          ],
+                                          "text": {
+                                            "chars": "Total marks",
+                                            "family": "Rubik",
+                                            "style": "Regular",
+                                            "size": 12,
+                                            "lineHeight": "auto",
+                                            "align": "left",
+                                            "autoResize": "WIDTH_AND_HEIGHT"
+                                          }
+                                        },
+                                        {
+                                          "id": "40000807:97464",
+                                          "name": "115",
+                                          "type": "TEXT",
+                                          "x": 68,
+                                          "y": 0,
+                                          "w": 20,
+                                          "h": 15,
+                                          "fill": [
+                                            "#0c092a"
+                                          ],
+                                          "sizing": [
+                                            "HUG",
+                                            "HUG"
+                                          ],
+                                          "text": {
+                                            "chars": "115",
+                                            "family": "Rubik",
+                                            "style": "Medium",
+                                            "size": 12.5,
+                                            "lineHeight": "auto",
+                                            "align": "left",
+                                            "autoResize": "WIDTH_AND_HEIGHT"
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "40000807:97465",
+                                  "name": "Bar",
+                                  "type": "FRAME",
+                                  "x": 15,
+                                  "y": 40,
+                                  "w": 270,
+                                  "h": 10,
+                                  "fill": [
+                                    "#c4d0fb"
+                                  ],
+                                  "radius": 5,
+                                  "clip": true,
+                                  "sizing": [
+                                    "FILL",
+                                    "FIXED"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000807:97466",
+                                      "name": "Objective",
+                                      "type": "RECTANGLE",
+                                      "x": 0,
+                                      "y": 0,
+                                      "w": 216,
+                                      "h": 10,
+                                      "fill": [
+                                        "#6a5ae0"
+                                      ],
+                                      "constraints": {
+                                        "h": "MIN",
+                                        "v": "MIN"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "40000807:97467",
+                                  "name": "Legend",
+                                  "type": "FRAME",
+                                  "x": 15,
+                                  "y": 60,
+                                  "w": 270,
+                                  "h": 34,
+                                  "layout": {
+                                    "dir": "col",
+                                    "gap": 6,
+                                    "padding": [
+                                      0,
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "MIN",
+                                    "sizing": [
+                                      "AUTO",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "FILL",
+                                    "HUG"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000807:97468",
+                                      "name": "Objective",
+                                      "type": "FRAME",
+                                      "x": 0,
+                                      "y": 0,
+                                      "w": 96,
+                                      "h": 14,
+                                      "layout": {
+                                        "dir": "row",
+                                        "gap": 6,
+                                        "padding": [
+                                          0,
+                                          0,
+                                          0,
+                                          0
+                                        ],
+                                        "align": "MIN",
+                                        "cross": "CENTER",
+                                        "sizing": [
+                                          "AUTO",
+                                          "AUTO"
+                                        ]
+                                      },
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "40000807:97469",
+                                          "name": "Swatch",
+                                          "type": "RECTANGLE",
+                                          "x": 0,
+                                          "y": 2,
+                                          "w": 10,
+                                          "h": 10,
+                                          "fill": [
+                                            "#6a5ae0"
+                                          ],
+                                          "radius": 2,
+                                          "sizing": [
+                                            "FIXED",
+                                            "FIXED"
+                                          ]
+                                        },
+                                        {
+                                          "id": "40000807:97470",
+                                          "name": "Objective 80%",
+                                          "type": "TEXT",
+                                          "x": 16,
+                                          "y": 0,
+                                          "w": 80,
+                                          "h": 14,
+                                          "fill": [
+                                            "#0c092a"
+                                          ],
+                                          "sizing": [
+                                            "HUG",
+                                            "HUG"
+                                          ],
+                                          "text": {
+                                            "chars": "Objective 80%",
+                                            "family": "Rubik",
+                                            "style": "Regular",
+                                            "size": 12,
+                                            "lineHeight": "auto",
+                                            "align": "left",
+                                            "autoResize": "WIDTH_AND_HEIGHT"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "40000807:97471",
+                                      "name": "Subjective",
+                                      "type": "FRAME",
+                                      "x": 0,
+                                      "y": 20,
+                                      "w": 102,
+                                      "h": 14,
+                                      "layout": {
+                                        "dir": "row",
+                                        "gap": 6,
+                                        "padding": [
+                                          0,
+                                          0,
+                                          0,
+                                          0
+                                        ],
+                                        "align": "MIN",
+                                        "cross": "CENTER",
+                                        "sizing": [
+                                          "AUTO",
+                                          "AUTO"
+                                        ]
+                                      },
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "40000807:97472",
+                                          "name": "Swatch",
+                                          "type": "RECTANGLE",
+                                          "x": 0,
+                                          "y": 2,
+                                          "w": 10,
+                                          "h": 10,
+                                          "fill": [
+                                            "#c4d0fb"
+                                          ],
+                                          "radius": 2,
+                                          "sizing": [
+                                            "FIXED",
+                                            "FIXED"
+                                          ]
+                                        },
+                                        {
+                                          "id": "40000807:97473",
+                                          "name": "Subjective 20%",
+                                          "type": "TEXT",
+                                          "x": 16,
+                                          "y": 0,
+                                          "w": 86,
+                                          "h": 14,
+                                          "fill": [
+                                            "#0c092a"
+                                          ],
+                                          "sizing": [
+                                            "HUG",
+                                            "HUG"
+                                          ],
+                                          "text": {
+                                            "chars": "Subjective 20%",
+                                            "family": "Rubik",
+                                            "style": "Regular",
+                                            "size": 12,
+                                            "lineHeight": "auto",
+                                            "align": "left",
+                                            "autoResize": "WIDTH_AND_HEIGHT"
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "40000807:97474",
+                  "name": "Evaluation",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 320.14,
+                  "w": 811,
+                  "h": 440.8,
+                  "fill": [
+                    "#ffffff"
+                  ],
+                  "stroke": [
+                    "#efeefc"
+                  ],
+                  "strokeWidth": 1.399999976158142,
+                  "radius": 21.799999237060547,
+                  "effects": [
+                    {
+                      "type": "shadow",
+                      "x": 5.4561238288879395,
+                      "y": 5.4561238288879395,
+                      "blur": 49.1051139831543,
+                      "spread": 6.820154666900635,
+                      "color": "#150e4914"
+                    }
+                  ],
+                  "effectStyle": "shadow",
+                  "layout": {
+                    "dir": "col",
+                    "gap": 14,
+                    "padding": [
+                      20,
+                      20,
+                      20,
+                      20
+                    ],
+                    "align": "MIN",
+                    "cross": "MIN",
+                    "sizing": [
+                      "AUTO",
+                      "FIXED"
+                    ]
+                  },
+                  "sizing": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000807:97475",
+                      "name": "Title row",
+                      "type": "FRAME",
+                      "x": 21.4,
+                      "y": 21.4,
+                      "w": 67,
+                      "h": 15,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 6,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000807:97476",
+                          "name": "Title",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "w": 67,
+                          "h": 15,
+                          "fill": [
+                            "#0c092a"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Evaluation",
+                            "family": "Rubik",
+                            "style": "Medium",
+                            "size": 13,
+                            "lineHeight": "auto",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000807:97477",
+                      "name": "Notice",
+                      "type": "INSTANCE",
+                      "x": 21.4,
+                      "y": 50.4,
+                      "w": 768.2,
+                      "h": 37,
+                      "fill": [
+                        "#efeefc"
+                      ],
+                      "radius": 8,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 10,
+                        "padding": [
+                          10,
+                          12,
+                          10,
+                          12
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "component": "Notice",
+                      "componentId": "40000805:74680",
+                      "variant": {
+                        "Type": "Info"
+                      },
+                      "props": {
+                        "Type": "Info"
+                      },
+                      "childCount": 1
+                    },
+                    {
+                      "id": "40000807:97479",
+                      "name": "Two columns",
+                      "type": "FRAME",
+                      "x": 21.4,
+                      "y": 101.4,
+                      "w": 768.2,
+                      "h": 125,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 16,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000807:97480",
+                          "name": "Upload time",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 376.1,
+                          "h": 125,
+                          "fill": [
+                            "#fafbff"
+                          ],
+                          "stroke": [
+                            "#e9e6ff"
+                          ],
+                          "strokeWidth": 1,
+                          "radius": 12,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 12,
+                            "padding": [
+                              14,
+                              14,
+                              14,
+                              14
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "FIXED",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FILL",
+                            "FILL"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000807:97481",
+                              "name": "Heading",
+                              "type": "FRAME",
+                              "x": 15,
+                              "y": 15,
+                              "w": 346.1,
+                              "h": 47,
+                              "layout": {
+                                "dir": "col",
+                                "gap": 2,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "MIN",
+                                "sizing": [
+                                  "AUTO",
+                                  "FIXED"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000807:97482",
+                                  "name": "Title row",
+                                  "type": "FRAME",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 107,
+                                  "h": 15,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 6,
+                                    "padding": [
+                                      0,
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000807:97483",
+                                      "name": "Title",
+                                      "type": "TEXT",
+                                      "x": 0,
+                                      "y": 0,
+                                      "w": 75,
+                                      "h": 15,
+                                      "fill": [
+                                        "#0c092a"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "Upload time",
+                                        "family": "Rubik",
+                                        "style": "Medium",
+                                        "size": 13,
+                                        "lineHeight": "auto",
+                                        "align": "left",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    },
+                                    {
+                                      "id": "40000807:97484",
+                                      "name": "Required",
+                                      "type": "TEXT",
+                                      "x": 81,
+                                      "y": 0,
+                                      "w": 6,
+                                      "h": 15,
+                                      "fill": [
+                                        "#cb282d"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "*",
+                                        "family": "Rubik",
+                                        "style": "Regular",
+                                        "size": 13,
+                                        "lineHeight": "auto",
+                                        "align": "left",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    },
+                                    {
+                                      "id": "40000807:97485",
+                                      "name": "Info icon",
+                                      "type": "INSTANCE",
+                                      "x": 93,
+                                      "y": 0.5,
+                                      "w": 14,
+                                      "h": 14,
+                                      "fill": [
+                                        "#ffffff"
+                                      ],
+                                      "stroke": [
+                                        "#858494"
+                                      ],
+                                      "strokeWidth": 1.2000000476837158,
+                                      "radius": 100,
+                                      "layout": {
+                                        "dir": "row",
+                                        "gap": 0,
+                                        "padding": [
+                                          0,
+                                          0,
+                                          0,
+                                          0
+                                        ],
+                                        "align": "CENTER",
+                                        "cross": "CENTER",
+                                        "sizing": [
+                                          "FIXED",
+                                          "FIXED"
+                                        ]
+                                      },
+                                      "sizing": [
+                                        "FIXED",
+                                        "FIXED"
+                                      ],
+                                      "component": "Info icon",
+                                      "componentId": "40000805:74524",
+                                      "childCount": 1
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "40000807:97487",
+                                  "name": "Time students get after finish",
+                                  "type": "TEXT",
+                                  "x": 0,
+                                  "y": 17,
+                                  "w": 346.1,
+                                  "h": 30,
+                                  "fill": [
+                                    "#6b6a7e"
+                                  ],
+                                  "sizing": [
+                                    "FILL",
+                                    "HUG"
+                                  ],
+                                  "text": {
+                                    "chars": "Time students get after finishing the test to upload answer sheets or documents.",
+                                    "family": "Rubik",
+                                    "style": "Regular",
+                                    "size": 11.5,
+                                    "lineHeight": 15,
+                                    "align": "left",
+                                    "autoResize": "HEIGHT"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "40000807:97488",
+                              "name": "Value",
+                              "type": "FRAME",
+                              "x": 15,
+                              "y": 74,
+                              "w": 346.1,
+                              "h": 36,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 8,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000807:97489",
+                                  "name": "Input",
+                                  "type": "INSTANCE",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 90,
+                                  "h": 36,
+                                  "fill": [
+                                    "#ffffff"
+                                  ],
+                                  "stroke": [
+                                    "#b6aeff"
+                                  ],
+                                  "strokeWidth": 1,
+                                  "radius": 8,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 0,
+                                    "padding": [
+                                      7,
+                                      11,
+                                      7,
+                                      11
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "FIXED",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "FIXED",
+                                    "FIXED"
+                                  ],
+                                  "component": "Input",
+                                  "componentId": "40000805:74526",
+                                  "variant": {
+                                    "Style": "Placeholder"
+                                  },
+                                  "props": {
+                                    "Style": "Placeholder"
+                                  },
+                                  "childCount": 1
+                                },
+                                {
+                                  "id": "40000807:97491",
+                                  "name": "Select field",
+                                  "type": "INSTANCE",
+                                  "x": 98,
+                                  "y": 0,
+                                  "w": 120,
+                                  "h": 36,
+                                  "fill": [
+                                    "#ffffff"
+                                  ],
+                                  "stroke": [
+                                    "#b6aeff"
+                                  ],
+                                  "strokeWidth": 1,
+                                  "radius": 8,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 0,
+                                    "padding": [
+                                      7,
+                                      11,
+                                      7,
+                                      11
+                                    ],
+                                    "align": "SPACE_BETWEEN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "FIXED",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "FIXED",
+                                    "FIXED"
+                                  ],
+                                  "component": "Select field",
+                                  "componentId": "40000805:74539",
+                                  "variant": {
+                                    "Style": "Value"
+                                  },
+                                  "props": {
+                                    "Style": "Value"
+                                  },
+                                  "childCount": 2
+                                },
+                                {
+                                  "id": "40000807:97495",
+                                  "name": "after the test ends",
+                                  "type": "TEXT",
+                                  "x": 226,
+                                  "y": 11,
+                                  "w": 104,
+                                  "h": 14,
+                                  "fill": [
+                                    "#6b6a7e"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "text": {
+                                    "chars": "after the test ends",
+                                    "family": "Rubik",
+                                    "style": "Regular",
+                                    "size": 12,
+                                    "lineHeight": "auto",
+                                    "align": "left",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000807:97496",
+                          "name": "Cut-off",
+                          "type": "FRAME",
+                          "x": 392.1,
+                          "y": 0,
+                          "w": 376.1,
+                          "h": 125,
+                          "fill": [
+                            "#fafbff"
+                          ],
+                          "stroke": [
+                            "#e9e6ff"
+                          ],
+                          "strokeWidth": 1,
+                          "radius": 12,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 12,
+                            "padding": [
+                              14,
+                              14,
+                              14,
+                              14
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "FIXED",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FILL",
+                            "FILL"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000807:97497",
+                              "name": "Field",
+                              "type": "FRAME",
+                              "x": 15,
+                              "y": 15,
+                              "w": 346.1,
+                              "h": 77,
+                              "layout": {
+                                "dir": "col",
+                                "gap": 6,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "MIN",
+                                "sizing": [
+                                  "AUTO",
+                                  "FIXED"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000807:97498",
+                                  "name": "Label",
+                                  "type": "FRAME",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 134,
+                                  "h": 14,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 3,
+                                    "padding": [
+                                      0,
+                                      0,
+                                      0,
+                                      0
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000807:97499",
+                                      "name": "Label",
+                                      "type": "TEXT",
+                                      "x": 0,
+                                      "y": 0,
+                                      "w": 117,
+                                      "h": 14,
+                                      "fill": [
+                                        "#302f2f"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "Qualification cut-off",
+                                        "family": "Rubik",
+                                        "style": "Medium",
+                                        "size": 12,
+                                        "lineHeight": "auto",
+                                        "align": "left",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    },
+                                    {
+                                      "id": "40000807:97500",
+                                      "name": "Info icon",
+                                      "type": "INSTANCE",
+                                      "x": 120,
+                                      "y": 0,
+                                      "w": 14,
+                                      "h": 14,
+                                      "fill": [
+                                        "#ffffff"
+                                      ],
+                                      "stroke": [
+                                        "#858494"
+                                      ],
+                                      "strokeWidth": 1.2000000476837158,
+                                      "radius": 100,
+                                      "layout": {
+                                        "dir": "row",
+                                        "gap": 0,
+                                        "padding": [
+                                          0,
+                                          0,
+                                          0,
+                                          0
+                                        ],
+                                        "align": "CENTER",
+                                        "cross": "CENTER",
+                                        "sizing": [
+                                          "FIXED",
+                                          "FIXED"
+                                        ]
+                                      },
+                                      "sizing": [
+                                        "FIXED",
+                                        "FIXED"
+                                      ],
+                                      "component": "Info icon",
+                                      "componentId": "40000805:74524",
+                                      "childCount": 1
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "40000807:97502",
+                                  "name": "Input",
+                                  "type": "INSTANCE",
+                                  "x": 0,
+                                  "y": 20,
+                                  "w": 346.1,
+                                  "h": 36,
+                                  "fill": [
+                                    "#ffffff"
+                                  ],
+                                  "stroke": [
+                                    "#b6aeff"
+                                  ],
+                                  "strokeWidth": 1,
+                                  "radius": 8,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 0,
+                                    "padding": [
+                                      7,
+                                      11,
+                                      7,
+                                      11
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "FIXED",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "FILL",
+                                    "FIXED"
+                                  ],
+                                  "component": "Input",
+                                  "componentId": "40000805:74526",
+                                  "variant": {
+                                    "Style": "Placeholder"
+                                  },
+                                  "props": {
+                                    "Style": "Placeholder"
+                                  },
+                                  "childCount": 1
+                                },
+                                {
+                                  "id": "40000807:97504",
+                                  "name": "Hint",
+                                  "type": "TEXT",
+                                  "x": 0,
+                                  "y": 62,
+                                  "w": 346.1,
+                                  "h": 15,
+                                  "fill": [
+                                    "#6b6a7e"
+                                  ],
+                                  "sizing": [
+                                    "FILL",
+                                    "HUG"
+                                  ],
+                                  "text": {
+                                    "chars": "Leave blank if there’s no threshold.",
+                                    "family": "Rubik",
+                                    "style": "Regular",
+                                    "size": 11,
+                                    "lineHeight": 15,
+                                    "align": "left",
+                                    "autoResize": "HEIGHT"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000807:97505",
+                      "name": "Divider",
+                      "type": "FRAME",
+                      "x": 21.4,
+                      "y": 240.4,
+                      "w": 768.2,
+                      "h": 1,
+                      "fill": [
+                        "#efeefc"
+                      ],
+                      "sizing": [
+                        "FILL",
+                        "FIXED"
+                      ]
+                    },
+                    {
+                      "id": "40000807:97506",
+                      "name": "Evaluators",
+                      "type": "FRAME",
+                      "x": 21.4,
+                      "y": 255.4,
+                      "w": 768.2,
+                      "h": 164,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 8,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "AUTO",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000807:97507",
+                          "name": "Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 189,
+                          "h": 14,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 3,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "AUTO",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000807:97508",
+                              "name": "Label",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 0,
+                              "w": 163,
+                              "h": 14,
+                              "fill": [
+                                "#302f2f"
+                              ],
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "text": {
+                                "chars": "Evaluators, in rotation order",
+                                "family": "Rubik",
+                                "style": "Medium",
+                                "size": 12,
+                                "lineHeight": "auto",
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "40000807:97509",
+                              "name": "Required",
+                              "type": "TEXT",
+                              "x": 166,
+                              "y": 0,
+                              "w": 6,
+                              "h": 14,
+                              "fill": [
+                                "#cb282d"
+                              ],
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "text": {
+                                "chars": "*",
+                                "family": "Rubik",
+                                "style": "Regular",
+                                "size": 12,
+                                "lineHeight": "auto",
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "40000807:97510",
+                              "name": "Info icon",
+                              "type": "INSTANCE",
+                              "x": 175,
+                              "y": 0,
+                              "w": 14,
+                              "h": 14,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#858494"
+                              ],
+                              "strokeWidth": 1.2000000476837158,
+                              "radius": 100,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "component": "Info icon",
+                              "componentId": "40000805:74524",
+                              "childCount": 1
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000807:97512",
+                          "name": "Evaluator / SRM Evaluator",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 22,
+                          "w": 768.2,
+                          "h": 47,
+                          "fill": [
+                            "#ffffff"
+                          ],
+                          "stroke": [
+                            "#dcdaf3"
+                          ],
+                          "strokeWidth": 1,
+                          "radius": 10,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 12,
+                            "padding": [
+                              8,
+                              8,
+                              8,
+                              14
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "component": "Evaluator row",
+                          "componentId": "40000805:74694",
+                          "childCount": 5
+                        },
+                        {
+                          "id": "40000807:97524",
+                          "name": "Evaluator / Evaluator Test",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 77,
+                          "w": 768.2,
+                          "h": 47,
+                          "fill": [
+                            "#ffffff"
+                          ],
+                          "stroke": [
+                            "#dcdaf3"
+                          ],
+                          "strokeWidth": 1,
+                          "radius": 10,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 12,
+                            "padding": [
+                              8,
+                              8,
+                              8,
+                              14
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "component": "Evaluator row",
+                          "componentId": "40000805:74694",
+                          "childCount": 5
+                        },
+                        {
+                          "id": "40000807:97536",
+                          "name": "Button / + Add evaluator",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 132,
+                          "w": 121,
+                          "h": 32,
+                          "fill": [
+                            "#ffffff"
+                          ],
+                          "stroke": [
+                            "#6a5ae0"
+                          ],
+                          "strokeWidth": 1,
+                          "dash": [
+                            4,
+                            3
+                          ],
+                          "radius": 8,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 0,
+                            "padding": [
+                              8,
+                              14,
+                              8,
+                              14
+                            ],
+                            "align": "CENTER",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "AUTO",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "component": "Button dashed",
+                          "componentId": "40000805:74692",
+                          "childCount": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "40000807:97538",
+              "name": "Summary column",
+              "type": "FRAME",
+              "x": 827,
+              "y": 0,
+              "w": 304,
+              "h": 546.6,
+              "layout": {
+                "dir": "col",
+                "gap": 16,
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "align": "MIN",
+                "cross": "MIN",
+                "sizing": [
+                  "AUTO",
+                  "FIXED"
+                ]
+              },
+              "sizing": [
+                "FIXED",
+                "HUG"
+              ],
+              "children": [
+                {
+                  "id": "40000807:97539",
+                  "name": "Runtime preview",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 304,
+                  "h": 403.8,
+                  "fill": [
+                    "#ffffff"
+                  ],
+                  "stroke": [
+                    "#efeefc"
+                  ],
+                  "strokeWidth": 1.399999976158142,
+                  "radius": 21.799999237060547,
+                  "effects": [
+                    {
+                      "type": "shadow",
+                      "x": 5.4561238288879395,
+                      "y": 5.4561238288879395,
+                      "blur": 49.1051139831543,
+                      "spread": 6.820154666900635,
+                      "color": "#150e4914"
+                    }
+                  ],
+                  "effectStyle": "shadow",
+                  "clip": true,
+                  "layout": {
+                    "dir": "col",
+                    "gap": 0,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "MIN",
+                    "sizing": [
+                      "AUTO",
+                      "FIXED"
+                    ]
+                  },
+                  "sizing": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000807:97540",
+                      "name": "Header",
+                      "type": "FRAME",
+                      "x": 1.4,
+                      "y": 1.4,
+                      "w": 301.2,
+                      "h": 44,
+                      "stroke": [
+                        "#efeefc"
+                      ],
+                      "strokeWidth": {
+                        "top": 0,
+                        "right": 0,
+                        "bottom": 1,
+                        "left": 0
+                      },
+                      "layout": {
+                        "dir": "row",
+                        "gap": 0,
+                        "padding": [
+                          14,
+                          18,
+                          14,
+                          18
+                        ],
+                        "align": "SPACE_BETWEEN",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000807:97541",
+                          "name": "Runtime preview",
+                          "type": "TEXT",
+                          "x": 18,
+                          "y": 14,
+                          "w": 106,
+                          "h": 15,
+                          "fill": [
+                            "#0c092a"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Runtime preview",
+                            "family": "Rubik",
+                            "style": "Medium",
+                            "size": 13,
+                            "lineHeight": "auto",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        },
+                        {
+                          "id": "40000807:97542",
+                          "name": "Student view",
+                          "type": "TEXT",
+                          "x": 215.2,
+                          "y": 15,
+                          "w": 68,
+                          "h": 13,
+                          "fill": [
+                            "#6b6a7e"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "Student view",
+                            "family": "Rubik",
+                            "style": "Regular",
+                            "size": 11,
+                            "lineHeight": "auto",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000807:97543",
+                      "name": "Body",
+                      "type": "FRAME",
+                      "x": 1.4,
+                      "y": 45.4,
+                      "w": 301.2,
+                      "h": 357,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 12,
+                        "padding": [
+                          14,
+                          18,
+                          8,
+                          18
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "AUTO",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000807:97544",
+                          "name": "Preview hero",
+                          "type": "FRAME",
+                          "x": 18,
+                          "y": 14,
+                          "w": 265.2,
+                          "h": 92,
+                          "fill": [
+                            "#3b3d90"
+                          ],
+                          "radius": 10,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 4,
+                            "padding": [
+                              16,
+                              16,
+                              16,
+                              16
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000807:97545",
+                              "name": "Category",
+                              "type": "TEXT",
+                              "x": 16,
+                              "y": 16,
+                              "w": 104,
+                              "h": 13,
+                              "fill": [
+                                "#c4d0fb"
+                              ],
+                              "sizing": [
+                                "HUG",
+                                "HUG"
+                              ],
+                              "text": {
+                                "chars": "Regular assessment",
+                                "family": "Rubik",
+                                "style": "Regular",
+                                "size": 11,
+                                "lineHeight": "auto",
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "40000807:97546",
+                              "name": "Test",
+                              "type": "TEXT",
+                              "x": 16,
+                              "y": 33,
+                              "w": 233.2,
+                              "h": 18,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "text": {
+                                "chars": "MSC(non-sec)",
+                                "family": "Rubik",
+                                "style": "Medium",
+                                "size": 15,
+                                "lineHeight": "auto",
+                                "align": "left",
+                                "autoResize": "HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "40000807:97547",
+                              "name": "Pills",
+                              "type": "FRAME",
+                              "x": 16,
+                              "y": 55,
+                              "w": 233.2,
+                              "h": 21,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 6,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "MIN",
+                                "cross": "MIN",
+                                "wrap": true,
+                                "rowGap": 6,
+                                "sizing": [
+                                  "FIXED",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "children": [
+                                {
+                                  "id": "40000807:97548",
+                                  "name": "Pill",
+                                  "type": "FRAME",
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 69,
+                                  "h": 21,
+                                  "fill": [
+                                    "#ffffff24"
+                                  ],
+                                  "radius": 999,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 0,
+                                    "padding": [
+                                      4,
+                                      10,
+                                      4,
+                                      10
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "MIN",
+                                    "sizing": [
+                                      "AUTO",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000807:97549",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "x": 10,
+                                      "y": 4,
+                                      "w": 49,
+                                      "h": 13,
+                                      "fill": [
+                                        "#ffffff"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "1 attempt",
+                                        "family": "Rubik",
+                                        "style": "Regular",
+                                        "size": 11,
+                                        "lineHeight": "auto",
+                                        "align": "left",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "40000807:97550",
+                                  "name": "Pill",
+                                  "type": "FRAME",
+                                  "x": 75,
+                                  "y": 0,
+                                  "w": 70,
+                                  "h": 21,
+                                  "fill": [
+                                    "#ffffff24"
+                                  ],
+                                  "radius": 999,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 0,
+                                    "padding": [
+                                      4,
+                                      10,
+                                      4,
+                                      10
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "MIN",
+                                    "sizing": [
+                                      "AUTO",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000807:97551",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "x": 10,
+                                      "y": 4,
+                                      "w": 50,
+                                      "h": 13,
+                                      "fill": [
+                                        "#ffffff"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "115 marks",
+                                        "family": "Rubik",
+                                        "style": "Regular",
+                                        "size": 11,
+                                        "lineHeight": "auto",
+                                        "align": "left",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "40000807:97552",
+                                  "name": "Pill",
+                                  "type": "FRAME",
+                                  "x": 151,
+                                  "y": 0,
+                                  "w": 71,
+                                  "h": 21,
+                                  "fill": [
+                                    "#ffffff24"
+                                  ],
+                                  "radius": 999,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 0,
+                                    "padding": [
+                                      4,
+                                      10,
+                                      4,
+                                      10
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "MIN",
+                                    "sizing": [
+                                      "AUTO",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "40000807:97553",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "x": 10,
+                                      "y": 4,
+                                      "w": 51,
+                                      "h": 13,
+                                      "fill": [
+                                        "#ffffff"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "Proctored",
+                                        "family": "Rubik",
+                                        "style": "Regular",
+                                        "size": 11,
+                                        "lineHeight": "auto",
+                                        "align": "left",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000807:97554",
+                          "name": "Rows",
+                          "type": "FRAME",
+                          "x": 18,
+                          "y": 118,
+                          "w": 265.2,
+                          "h": 231,
+                          "layout": {
+                            "dir": "col",
+                            "gap": 0,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "FIXED"
+                            ]
+                          },
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000807:97555",
+                              "name": "Preview / Window",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 0,
+                              "w": 265.2,
+                              "h": 33,
+                              "stroke": [
+                                "#efeefc"
+                              ],
+                              "strokeWidth": {
+                                "top": 1,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 12,
+                                "padding": [
+                                  9,
+                                  0,
+                                  9,
+                                  0
+                                ],
+                                "align": "SPACE_BETWEEN",
+                                "cross": "MIN",
+                                "sizing": [
+                                  "FIXED",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "component": "Preview row",
+                              "componentId": "40000805:74706",
+                              "childCount": 2
+                            },
+                            {
+                              "id": "40000807:97558",
+                              "name": "Preview / Audience",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 33,
+                              "w": 265.2,
+                              "h": 33,
+                              "stroke": [
+                                "#efeefc"
+                              ],
+                              "strokeWidth": {
+                                "top": 1,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 12,
+                                "padding": [
+                                  9,
+                                  0,
+                                  9,
+                                  0
+                                ],
+                                "align": "SPACE_BETWEEN",
+                                "cross": "MIN",
+                                "sizing": [
+                                  "FIXED",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "component": "Preview row",
+                              "componentId": "40000805:74706",
+                              "childCount": 2
+                            },
+                            {
+                              "id": "40000807:97561",
+                              "name": "Preview / Evaluation",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 66,
+                              "w": 265.2,
+                              "h": 33,
+                              "stroke": [
+                                "#efeefc"
+                              ],
+                              "strokeWidth": {
+                                "top": 1,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 12,
+                                "padding": [
+                                  9,
+                                  0,
+                                  9,
+                                  0
+                                ],
+                                "align": "SPACE_BETWEEN",
+                                "cross": "MIN",
+                                "sizing": [
+                                  "FIXED",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "component": "Preview row",
+                              "componentId": "40000805:74706",
+                              "childCount": 2
+                            },
+                            {
+                              "id": "40000807:97564",
+                              "name": "Preview / Devices",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 99,
+                              "w": 265.2,
+                              "h": 33,
+                              "stroke": [
+                                "#efeefc"
+                              ],
+                              "strokeWidth": {
+                                "top": 1,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 12,
+                                "padding": [
+                                  9,
+                                  0,
+                                  9,
+                                  0
+                                ],
+                                "align": "SPACE_BETWEEN",
+                                "cross": "MIN",
+                                "sizing": [
+                                  "FIXED",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "component": "Preview row",
+                              "componentId": "40000805:74706",
+                              "childCount": 2
+                            },
+                            {
+                              "id": "40000807:97567",
+                              "name": "Preview / Relogin",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 132,
+                              "w": 265.2,
+                              "h": 33,
+                              "stroke": [
+                                "#efeefc"
+                              ],
+                              "strokeWidth": {
+                                "top": 1,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 12,
+                                "padding": [
+                                  9,
+                                  0,
+                                  9,
+                                  0
+                                ],
+                                "align": "SPACE_BETWEEN",
+                                "cross": "MIN",
+                                "sizing": [
+                                  "FIXED",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "component": "Preview row",
+                              "componentId": "40000805:74706",
+                              "childCount": 2
+                            },
+                            {
+                              "id": "40000807:97570",
+                              "name": "Preview / Resume",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 165,
+                              "w": 265.2,
+                              "h": 33,
+                              "stroke": [
+                                "#efeefc"
+                              ],
+                              "strokeWidth": {
+                                "top": 1,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 12,
+                                "padding": [
+                                  9,
+                                  0,
+                                  9,
+                                  0
+                                ],
+                                "align": "SPACE_BETWEEN",
+                                "cross": "MIN",
+                                "sizing": [
+                                  "FIXED",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "component": "Preview row",
+                              "componentId": "40000805:74706",
+                              "childCount": 2
+                            },
+                            {
+                              "id": "40000807:97573",
+                              "name": "Preview / After submit",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 198,
+                              "w": 265.2,
+                              "h": 33,
+                              "stroke": [
+                                "#efeefc"
+                              ],
+                              "strokeWidth": {
+                                "top": 1,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 12,
+                                "padding": [
+                                  9,
+                                  0,
+                                  9,
+                                  0
+                                ],
+                                "align": "SPACE_BETWEEN",
+                                "cross": "MIN",
+                                "sizing": [
+                                  "FIXED",
+                                  "AUTO"
+                                ]
+                              },
+                              "sizing": [
+                                "FILL",
+                                "HUG"
+                              ],
+                              "component": "Preview row",
+                              "componentId": "40000805:74706",
+                              "childCount": 2
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "40000807:97576",
+                  "name": "Approval status",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 419.8,
+                  "w": 304,
+                  "h": 126.8,
+                  "fill": [
+                    "#ffffff"
+                  ],
+                  "stroke": [
+                    "#efeefc"
+                  ],
+                  "strokeWidth": 1.399999976158142,
+                  "radius": 21.799999237060547,
+                  "effects": [
+                    {
+                      "type": "shadow",
+                      "x": 5.4561238288879395,
+                      "y": 5.4561238288879395,
+                      "blur": 49.1051139831543,
+                      "spread": 6.820154666900635,
+                      "color": "#150e4914"
+                    }
+                  ],
+                  "effectStyle": "shadow",
+                  "layout": {
+                    "dir": "col",
+                    "gap": 12,
+                    "padding": [
+                      16,
+                      18,
+                      16,
+                      18
+                    ],
+                    "align": "MIN",
+                    "cross": "MIN",
+                    "sizing": [
+                      "AUTO",
+                      "FIXED"
+                    ]
+                  },
+                  "sizing": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000807:97577",
+                      "name": "Approval status",
+                      "type": "TEXT",
+                      "x": 19.4,
+                      "y": 17.4,
+                      "w": 100,
+                      "h": 15,
+                      "fill": [
+                        "#0c092a"
+                      ],
+                      "sizing": [
+                        "HUG",
+                        "HUG"
+                      ],
+                      "text": {
+                        "chars": "Approval status",
+                        "family": "Rubik",
+                        "style": "Medium",
+                        "size": 13,
+                        "lineHeight": "auto",
+                        "align": "left",
+                        "autoResize": "WIDTH_AND_HEIGHT"
+                      }
+                    },
+                    {
+                      "id": "40000807:97578",
+                      "name": "Items",
+                      "type": "FRAME",
+                      "x": 19.4,
+                      "y": 44.4,
+                      "w": 265.2,
+                      "h": 65,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "AUTO",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "HUG"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000807:97579",
+                          "name": "Draft",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 0,
+                          "w": 265.2,
+                          "h": 15,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "component": "Approval item",
+                          "componentId": "40000805:74709",
+                          "variant": {
+                            "Status": "Current"
+                          },
+                          "props": {
+                            "Status": "Current"
+                          },
+                          "childCount": 3
+                        },
+                        {
+                          "id": "40000807:97583",
+                          "name": "HOD review",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 25,
+                          "w": 265.2,
+                          "h": 15,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "component": "Approval item",
+                          "componentId": "40000805:74713",
+                          "variant": {
+                            "Status": "Pending"
+                          },
+                          "props": {
+                            "Status": "Pending"
+                          },
+                          "childCount": 3
+                        },
+                        {
+                          "id": "40000807:97587",
+                          "name": "Published",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 50,
+                          "w": 265.2,
+                          "h": 15,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 10,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "align": "MIN",
+                            "cross": "CENTER",
+                            "sizing": [
+                              "FIXED",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "FILL",
+                            "HUG"
+                          ],
+                          "component": "Approval item",
+                          "componentId": "40000805:74713",
+                          "variant": {
+                            "Status": "Pending"
+                          },
+                          "props": {
+                            "Status": "Pending"
+                          },
+                          "childCount": 3
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40000807:97591",
+      "name": "Sidebar",
+      "type": "INSTANCE",
+      "x": 0,
+      "y": -7,
+      "w": 180.05,
+      "h": 1037,
+      "fill": [
+        "#3b3d90"
+      ],
+      "clip": true,
+      "layout": {
+        "dir": "col",
+        "gap": 131.6289825439453,
+        "padding": [
+          27.280616760253906,
+          16.36837387084961,
+          27.280616760253906,
+          16.36837387084961
+        ],
+        "align": "SPACE_BETWEEN",
+        "cross": "CENTER",
+        "sizing": [
+          "FIXED",
+          "FIXED"
+        ]
+      },
+      "constraints": {
+        "h": "MIN",
+        "v": "MIN"
+      },
+      "component": "Sidebar",
+      "componentId": "40000798:21216",
+      "variant": {
+        "Property 1": "4"
+      },
+      "props": {
+        "Property 1": "4"
+      },
+      "childCount": 4
+    },
+    {
+      "id": "40000807:97723",
+      "name": "Action bar",
+      "type": "FRAME",
+      "x": 180,
+      "y": 959,
+      "w": 1186,
+      "h": 64,
+      "fill": [
+        "#ffffff"
+      ],
+      "effects": [
+        {
+          "type": "shadow",
+          "x": 0,
+          "y": -4,
+          "blur": 24,
+          "spread": 0,
+          "color": "#150e4914"
+        }
+      ],
+      "layout": {
+        "dir": "row",
+        "gap": 0,
+        "padding": [
+          0,
+          27,
+          0,
+          27
+        ],
+        "align": "SPACE_BETWEEN",
+        "cross": "CENTER",
+        "sizing": [
+          "FIXED",
+          "FIXED"
+        ]
+      },
+      "constraints": {
+        "h": "MIN",
+        "v": "MIN"
+      },
+      "children": [
+        {
+          "id": "40000807:97724",
+          "name": "Button / Back",
+          "type": "INSTANCE",
+          "x": 27,
+          "y": 14,
+          "w": 70,
+          "h": 36,
+          "stroke": [
+            "#6a5ae0"
+          ],
+          "strokeWidth": 1,
+          "radius": 8,
+          "layout": {
+            "dir": "row",
+            "gap": 0,
+            "padding": [
+              10,
+              20,
+              10,
+              20
+            ],
+            "align": "CENTER",
+            "cross": "CENTER",
+            "sizing": [
+              "AUTO",
+              "AUTO"
+            ]
+          },
+          "sizing": [
+            "HUG",
+            "HUG"
+          ],
+          "component": "Button",
+          "componentId": "40000803:59723",
+          "variant": {
+            "Type": "Outline"
+          },
+          "props": {
+            "Type": "Outline"
+          },
+          "childCount": 1
+        },
+        {
+          "id": "40000807:97726",
+          "name": "Actions",
+          "type": "FRAME",
+          "x": 844,
+          "y": 14,
+          "w": 315,
+          "h": 36,
+          "layout": {
+            "dir": "row",
+            "gap": 10,
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align": "MIN",
+            "cross": "CENTER",
+            "sizing": [
+              "AUTO",
+              "AUTO"
+            ]
+          },
+          "sizing": [
+            "HUG",
+            "HUG"
+          ],
+          "children": [
+            {
+              "id": "40000807:97727",
+              "name": "Cancel",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "w": 64,
+              "h": 36,
+              "layout": {
+                "dir": "row",
+                "gap": 0,
+                "padding": [
+                  0,
+                  12,
+                  0,
+                  12
+                ],
+                "align": "CENTER",
+                "cross": "CENTER",
+                "sizing": [
+                  "AUTO",
+                  "FIXED"
+                ]
+              },
+              "sizing": [
+                "HUG",
+                "FIXED"
+              ],
+              "children": [
+                {
+                  "id": "40000807:97728",
+                  "name": "Cancel",
+                  "type": "TEXT",
+                  "x": 12,
+                  "y": 11,
+                  "w": 40,
+                  "h": 14,
+                  "fill": [
+                    "#3b3d90"
+                  ],
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "text": {
+                    "chars": "Cancel",
+                    "family": "Rubik",
+                    "style": "Medium",
+                    "size": 12,
+                    "lineHeight": "auto",
+                    "align": "left",
+                    "autoResize": "WIDTH_AND_HEIGHT"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "40000807:97729",
+              "name": "Button / Save draft",
+              "type": "INSTANCE",
+              "x": 74,
+              "y": 0,
+              "w": 100,
+              "h": 36,
+              "stroke": [
+                "#6a5ae0"
+              ],
+              "strokeWidth": 1,
+              "radius": 8,
+              "layout": {
+                "dir": "row",
+                "gap": 0,
+                "padding": [
+                  10,
+                  20,
+                  10,
+                  20
+                ],
+                "align": "CENTER",
+                "cross": "CENTER",
+                "sizing": [
+                  "AUTO",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "HUG",
+                "HUG"
+              ],
+              "component": "Button",
+              "componentId": "40000803:59723",
+              "variant": {
+                "Type": "Outline"
+              },
+              "props": {
+                "Type": "Outline"
+              },
+              "childCount": 1
+            },
+            {
+              "id": "40000807:97731",
+              "name": "Button / Save & continue",
+              "type": "INSTANCE",
+              "x": 184,
+              "y": 1,
+              "w": 131,
+              "h": 34,
+              "fill": [
+                "#6a5ae0"
+              ],
+              "radius": 8,
+              "layout": {
+                "dir": "row",
+                "gap": 0,
+                "padding": [
+                  10,
+                  20,
+                  10,
+                  20
+                ],
+                "align": "CENTER",
+                "cross": "CENTER",
+                "sizing": [
+                  "AUTO",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "HUG",
+                "HUG"
+              ],
+              "component": "Button",
+              "componentId": "40000803:59721",
+              "variant": {
+                "Type": "Primary"
+              },
+              "props": {
+                "Type": "Primary"
+              },
+              "childCount": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40000807:97733",
+      "name": "Navbar",
+      "type": "INSTANCE",
+      "x": 180,
+      "y": 0,
+      "w": 1186,
+      "h": 71,
+      "fill": [
+        "#ffffff"
+      ],
+      "effects": [
+        {
+          "type": "shadow",
+          "x": 5.4561238288879395,
+          "y": 5.4561238288879395,
+          "blur": 49.1051139831543,
+          "spread": 6.820154666900635,
+          "color": "#150e4914"
+        }
+      ],
+      "effectStyle": "shadow",
+      "layout": {
+        "dir": "row",
+        "gap": 16.399999618530273,
+        "padding": [
+          16.399999618530273,
+          27.299999237060547,
+          16.399999618530273,
+          27.299999237060547
+        ],
+        "align": "MIN",
+        "cross": "CENTER",
+        "sizing": [
+          "FIXED",
+          "FIXED"
+        ]
+      },
+      "constraints": {
+        "h": "MIN",
+        "v": "MIN"
+      },
+      "component": "Navbar",
+      "componentId": "40000803:63358",
+      "variant": {
+        "Depth": "2"
+      },
+      "props": {
+        "Depth": "2"
+      },
+      "childCount": 2
+    }
+  ]
+}

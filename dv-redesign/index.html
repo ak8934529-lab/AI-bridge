@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document Verification</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fafbff; --card:#fff; --border:#e6e8f0; --muted:#7e92a2; --fg:#1f2937;
+    --primary:#0583d2; --primary-dark:#046db3; --pill:#cce6ff; --accent:#08a5a5; --danger:#e06259; --navy:#0b3aa8;
+    --radius-card:20px; --radius-ctl:8px;
+    --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s6:24px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{font-family:'Inter',sans-serif;font-size:13px;line-height:1.4;color:var(--fg);background:var(--bg)}
+  button{font:inherit;color:inherit}
+  .app{display:grid;grid-template-columns:64px 1fr;height:100vh}
+
+  /* sidebar */
+  .sidebar{background:var(--card);border-right:1px solid var(--border);display:flex;flex-direction:column;align-items:center;padding:var(--s3) 0;gap:var(--s1);overflow:auto}
+  .logo{font-weight:600;font-size:11px;line-height:1;letter-spacing:.02em;margin-bottom:var(--s3);text-align:center}
+  .logo b{color:var(--primary)}
+  .nav{width:40px;height:40px;border-radius:var(--radius-ctl);display:grid;place-items:center;color:#5b6b79;border:0;background:none;cursor:pointer}
+  .nav:hover{background:#f0f6fb}
+  .nav.active{background:var(--primary);color:#fff}
+  .nav svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+  /* main */
+  .main{overflow:auto;padding:0 var(--s4) var(--s4)}
+  .header{display:flex;align-items:center;justify-content:space-between;height:56px}
+  .title{font-size:20px;font-weight:600;letter-spacing:-.02em;margin:0}
+  .header-right{display:flex;align-items:center;gap:var(--s3)}
+  .icon-btn{width:32px;height:32px;border-radius:var(--radius-ctl);border:1px solid var(--primary);background:#fff;color:var(--primary);display:grid;place-items:center;cursor:pointer;position:relative}
+  .icon-btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .badge{position:absolute;top:-4px;right:-4px;background:var(--danger);color:#fff;border-radius:9999px;font-size:9px;min-width:14px;height:14px;display:grid;place-items:center}
+  .user{display:flex;align-items:center;gap:var(--s2)}
+  .avatar{width:32px;height:32px;border-radius:9999px;background:#cfe8fb;display:grid;place-items:center;color:var(--primary);font-weight:600;font-size:12px}
+  .user b{display:block;font-size:13px;font-weight:500;line-height:1.2}
+  .user small{display:block;font-size:11px;font-weight:600;line-height:1.2}
+
+  /* summary */
+  .summary{background:var(--card);border:1px solid var(--primary);border-radius:var(--radius-card);padding:var(--s3) var(--s4);display:flex;align-items:stretch;gap:0}
+  .stat{flex:1;padding:0 var(--s4);border-left:1px solid var(--border)}
+  .stat:first-child{padding-left:0;border-left:0}
+  .stat label{display:block;font-size:13px;color:var(--muted);line-height:18px;min-height:36px}
+  .stat strong{display:block;font-size:24px;line-height:32px;font-weight:600}
+  .summary-actions{display:flex;gap:var(--s2);align-items:flex-start}
+
+  /* table card */
+  .card{background:var(--card);border-radius:var(--radius-card);box-shadow:0 10px 60px #e2ecf980;padding:var(--s4);margin-top:var(--s3)}
+  .toolbar{display:flex;align-items:center;gap:var(--s2)}
+  .btn{height:32px;padding:0 var(--s3);border-radius:var(--radius-ctl);border:1px solid var(--primary);background:#fff;color:var(--primary);display:inline-flex;align-items:center;gap:var(--s2);cursor:pointer;font-weight:500}
+  .btn:hover{background:#f0f8ff}
+  .btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .btn.square{width:32px;padding:0;justify-content:center}
+  .select{height:32px;min-width:160px;border:1px solid var(--primary);border-radius:var(--radius-ctl);padding:0 var(--s3);background:#fff;color:var(--primary);display:flex;align-items:center;justify-content:space-between;gap:var(--s2)}
+  .search{margin-left:auto;display:flex;align-items:center;border:1px solid var(--primary);border-radius:var(--radius-ctl);height:32px;padding:0 var(--s2);gap:var(--s2);width:240px}
+  .search input{border:0;outline:0;flex:1;font:inherit;background:none}
+  .search svg{width:16px;height:16px;stroke:var(--primary);fill:none;stroke-width:1.8}
+
+  .meta{display:flex;justify-content:space-between;align-items:center;margin:var(--s3) 0 var(--s2);font-size:13px}
+  .meta a{color:var(--primary);font-size:11px;margin-left:var(--s2);text-decoration:underline;cursor:pointer}
+
+  .table-wrap{overflow:auto;max-height:calc(100vh - 340px);border-top:1px solid var(--border)}
+  table{border-collapse:separate;border-spacing:0;width:100%;min-width:1500px}
+  th{position:sticky;top:0;background:var(--card);text-align:left;font-weight:500;color:var(--muted);padding:var(--s2) var(--s3);white-space:nowrap;z-index:2;border-bottom:1px solid var(--border)}
+  td{padding:var(--s2) var(--s3);border-bottom:1px solid var(--border);vertical-align:middle}
+  tr:hover td{background:#f7fafd}
+  th.chk,td.chk{width:40px;position:sticky;left:0;background:var(--card);z-index:1}
+  th.chk{z-index:3}
+  th.name,td.name{position:sticky;left:40px;background:var(--card);min-width:200px;z-index:1}
+  th.name{z-index:3}
+  tr:hover td.chk,tr:hover td.name{background:#f7fafd}
+  input[type=checkbox]{width:16px;height:16px;accent-color:var(--accent);margin:0}
+
+  .tags{display:flex;gap:var(--s1);margin-bottom:var(--s1)}
+  .tag{font-size:10px;line-height:1;padding:3px 6px;border-radius:2px;color:#fff;background:var(--primary)}
+  .tag.live{background:var(--accent)} .tag.dnd{background:var(--danger)} .tag.query{background:var(--navy)}
+  .sname{color:var(--fg);text-decoration:underline;font-weight:500}
+  .sid{color:#5b6b79;font-size:12px}
+  .contact div{display:flex;align-items:center;gap:6px;line-height:18px}
+  .contact svg{width:14px;height:14px;stroke:var(--primary);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+  .pill{display:inline-flex;align-items:center;gap:2px;height:22px;padding:0 var(--s2);border-radius:9999px;background:var(--pill);color:var(--primary);font-size:12px;white-space:nowrap;cursor:pointer}
+  .pill svg{width:14px;height:14px;fill:currentColor}
+  .rm{max-width:220px;color:var(--fg)}
+  .link{color:var(--primary);text-decoration:underline;white-space:nowrap}
+  .upd b{display:block;font-weight:500}
+  .upd span{color:#5b6b79}
+
+  /* pagination */
+  .pager{display:flex;justify-content:flex-end;align-items:center;gap:var(--s2);margin-top:var(--s3)}
+  .pg{min-width:24px;height:24px;border-radius:4px;border:0;background:#f0f3f6;font-size:12px;cursor:pointer}
+  .pg.on{background:var(--primary);color:#fff}
+  .rows{display:flex;align-items:center;gap:var(--s1);font-size:11px;color:var(--muted)}
+  .rows .select{min-width:56px;height:24px;font-size:12px;padding:0 var(--s2)}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo">HE<b>A</b>D<br>ST<b>A</b>RT</div>
+    <button class="nav" title="Dashboard"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></button>
+    <button class="nav" title="Tasks"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/></svg></button>
+    <button class="nav active" title="Leads"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.500 6.500 6"/><circle cx="17" cy="9" r="2.500"/><path d="M17 14c2.500 0 4.500 1.800 4.500 4.500"/></svg></button>
+    <button class="nav" title="Applications"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/></svg></button>
+    <button class="nav" title="Admissions"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/></svg></button>
+    <button class="nav" title="Campaigns"><svg viewBox="0 0 24 24"><path d="M3 11v3l12 5V6L3 11z"/><path d="M19 8v8"/></svg></button>
+    <button class="nav" title="Interviews"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
+    <button class="nav" title="Access"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6"/><rect x="15" y="15" width="6" height="6"/><path d="M9 6h4v12h2"/></svg></button>
+    <button class="nav" title="Reports"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></button>
+    <button class="nav" title="Automation"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M21 21l-5-5"/></svg></button>
+    <button class="nav" title="Templates"><svg viewBox="0 0 24 24"><path d="M8 4c-3 0-3 3-3 4s0 3-2 4c2 1 2 3 2 4s0 4 3 4M16 4c3 0 3 3 3 4s0 3 2 4c-2 1-2 3-2 4s0 4-3 4"/></svg></button>
+    <button class="nav" title="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1.200l2-1.500-2-3.400-2.300 1a7 7 0 0 0-2-1.200L14 3h-4l-.6 2.700a7 7 0 0 0-2 1.200l-2.300-1-2 3.400 2 1.500A7 7 0 0 0 5 12c0 .4 0 .8.1 1.200l-2 1.500 2 3.400 2.300-1a7 7 0 0 0 2 1.200L10 21h4l.6-2.700a7 7 0 0 0 2-1.200l2.300 1 2-3.400-2-1.500c.1-.4.100-.8.100-1.200z"/></svg></button>
+  </aside>
+
+  <main class="main">
+    <header class="header">
+      <h1 class="title">Document Verification</h1>
+      <div class="header-right">
+        <button class="icon-btn" title="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></button>
+        <button class="icon-btn" title="Notifications"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"/></svg><span class="badge">2</span></button>
+        <div class="user"><div class="avatar">AK</div><div><b>Aditya Kumar</b><small>Admin</small></div></div>
+      </div>
+    </header>
+
+    <section class="summary">
+      <div class="stat"><label>Total<br>Application</label><strong>1200</strong></div>
+      <div class="stat"><label>DV<br>Accepted</label><strong>1000</strong></div>
+      <div class="stat"><label>DV<br>Rejected</label><strong>400</strong></div>
+      <div class="stat"><label>Partially<br>Accepted</label><strong>20</strong></div>
+      <div class="stat"><label>To be<br>Verified</label><strong>60</strong></div>
+      <div class="stat"><label>Re-verification<br>Pending</label><strong>60</strong></div>
+      <div class="summary-actions">
+        <button class="icon-btn" title="Date range"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button>
+        <button class="icon-btn" title="Chart"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="toolbar">
+        <button class="btn">Filter <svg viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4-2v-4L3 5z"/></svg></button>
+        <button class="btn square" title="Columns"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg></button>
+        <button class="btn square" title="Shuffle"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></button>
+        <div class="select">Saved Filter <span>▾</span></div>
+        <div class="search"><input placeholder="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></div>
+      </div>
+
+      <div class="meta"><div>Showing <b>23</b> of <b>56</b> results <a>Select all 56 leads</a></div><div>‹ 6 ›</div></div>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr>
+            <th class="chk"><input type="checkbox" aria-label="Select all"></th>
+            <th class="name">Students Name</th><th>Form Name ▾</th><th>Contact Details</th><th>Moderator Name ▾</th><th>DV Status ▾</th>
+            <th>Last Update</th><th>Auditor 1 Remark</th><th>Auditor 2 Remark</th><th>Current Application Stage</th><th>Reupload Status</th><th>Action</th>
+          </tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+
+      <div class="pager">
+        <button class="pg">‹</button><button class="pg on">1</button><button class="pg">2</button><button class="pg">3</button><button class="pg">4</button><span>…</span><button class="pg">40</button><button class="pg">›</button>
+        <div class="rows">Row <div class="select">6 ▾</div></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+  const mail = '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>';
+  const phone = '<svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>';
+  const caret = '<svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>';
+  const data = [
+    { n: 'Deanna Annis', tags: [['query', 'Query Raised']], s: 'To be Verified' },
+    { n: 'Deanna Annis', tags: [['live', 'Live'], ['dnd', 'DND']], s: 'Accepted' },
+    { n: 'Deanna Annis', tags: [['', 'Prospect'], ['live', 'Live']], s: 'Rejected' },
+    { n: 'Deanna Annis', tags: [['', 'Prospect'], ['live', 'Live']], s: 'Partially Accepted' },
+    { n: 'Deanna Annis', tags: [['', 'Prospect'], ['live', 'Live']], s: 'Re-verification Pending' },
+    { n: 'Deanna Annis', tags: [['', 'Prospect'], ['live', 'Live']], s: 'Rejected' },
+    { n: 'Deanna Annis', tags: [['', 'Prospect'], ['live', 'Live']], s: 'Rejected' },
+  ];
+  document.getElementById('rows').innerHTML = data.map(r => `
+    <tr>
+      <td class="chk"><input type="checkbox"></td>
+      <td class="name"><div class="tags">${r.tags.map(t => `<span class="tag ${t[0]}">${t[1]}</span>`).join('')}</div>
+        <div class="sname">${r.n}</div><div class="sid">TAU/2023/BScGMB/0001</div></td>
+      <td>B.Sc. in Medical Laboratory Technology</td>
+      <td class="contact"><div>${mail}rahiv61204@v2ssr.com</div><div>${phone}1215454565</div></td>
+      <td>&lt;Moderator Name&gt;</td>
+      <td><span class="pill">${r.s}${caret}</span></td>
+      <td class="upd"><b>&lt;Profile Name&gt;</b><span>12:56:23, 22 Aug 2024</span></td>
+      <td class="rm">Vorem ipsum dolor sit amet, consectetur adipiscing elit.</td>
+      <td class="rm">Vorem ipsum dolor sit amet, consectetur adipiscing elit.</td>
+      <td>Captured</td>
+      <td>True</td>
+      <td><a class="link">Go to Education Details</a></td>
+    </tr>`).join('');
+</script>
+</body>
+</html>

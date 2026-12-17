@@ -1,0 +1,5418 @@
+{
+  "total": 632,
+  "nodes": [
+    {
+      "id": "52793:33171",
+      "name": "Group 2609962",
+      "type": "FRAME",
+      "w": 1224,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33172",
+      "name": "Group 2034",
+      "type": "FRAME",
+      "w": 1226.27,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33173",
+      "name": "Group 2015",
+      "type": "GROUP",
+      "w": 1226.45,
+      "h": 42,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33174",
+      "name": "Group 2610899",
+      "type": "GROUP",
+      "w": 284,
+      "h": 33,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33175",
+      "name": "Frame 2610904",
+      "type": "FRAME",
+      "w": 284,
+      "h": 33,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33176",
+      "name": "Dashboard",
+      "type": "TEXT",
+      "w": 99,
+      "h": 33,
+      "page": "Page 1",
+      "chars": "Settings"
+    },
+    {
+      "id": "52793:33177",
+      "name": "Frame 2610684",
+      "type": "FRAME",
+      "w": 184,
+      "h": 19,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33178",
+      "name": "| Communication summary",
+      "type": "TEXT",
+      "w": 109,
+      "h": 19,
+      "page": "Page 1",
+      "chars": "| Credit Manager"
+    },
+    {
+      "id": "52793:33179",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 4,
+      "h": 6.58,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33180",
+      "name": "Group 2296",
+      "type": "GROUP",
+      "w": 426.45,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33181",
+      "name": "Group 2297",
+      "type": "GROUP",
+      "w": 426.45,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33182",
+      "name": "Group 2147",
+      "type": "GROUP",
+      "w": 426.45,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33183",
+      "name": "Group 2031",
+      "type": "GROUP",
+      "w": 426.45,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33184",
+      "name": "Group 2015",
+      "type": "GROUP",
+      "w": 426.45,
+      "h": 42,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33185",
+      "name": "Group 2014",
+      "type": "GROUP",
+      "w": 19.88,
+      "h": 18.72,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33186",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 15.13,
+      "h": 18.72,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33187",
+      "name": "Group 2013",
+      "type": "GROUP",
+      "w": 11.83,
+      "h": 12.4,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33188",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 11.83,
+      "h": 11.73,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33189",
+      "name": "2",
+      "type": "TEXT",
+      "w": 5.45,
+      "h": 11.88,
+      "page": "Page 1",
+      "chars": "2"
+    },
+    {
+      "id": "52793:33190",
+      "name": "Component 229",
+      "type": "FRAME",
+      "w": 142.45,
+      "h": 40.5,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33191",
+      "name": "Group 2610196",
+      "type": "FRAME",
+      "w": 217,
+      "h": 180,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33192",
+      "name": "Frame 2610235",
+      "type": "FRAME",
+      "w": 135.54,
+      "h": 40.5,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33193",
+      "name": "Group 2610193",
+      "type": "GROUP",
+      "w": 135.54,
+      "h": 40.5,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33194",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 35.22,
+      "h": 36,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33195",
+      "name": "Clip path group",
+      "type": "GROUP",
+      "w": 35.22,
+      "h": 36,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33196",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 35.22,
+      "h": 36,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33197",
+      "name": "Mask group",
+      "type": "GROUP",
+      "w": 35.22,
+      "h": 36,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33198",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 35.22,
+      "h": 36,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33199",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 36.33,
+      "h": 35.84,
+      "childCount": 11,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33200",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 9.82,
+      "h": 11.3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33201",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 6.46,
+      "h": 11.24,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33202",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 11.32,
+      "h": 2.88,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33203",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 36.04,
+      "h": 18.59,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33204",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 8.58,
+      "h": 14.17,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33205",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 12.8,
+      "h": 18.18,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33206",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 10.06,
+      "h": 17.96,
+      "childCount": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33207",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 6.74,
+      "h": 12.26,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33208",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 2.22,
+      "h": 4.06,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33209",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 7.59,
+      "h": 10.19,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33210",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 3.34,
+      "h": 1.74,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33211",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 1.84,
+      "h": 3.17,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33212",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 1.19,
+      "h": 0.79,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33213",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 1.15,
+      "h": 0.63,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33214",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 1.38,
+      "h": 0.52,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33215",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 0.33,
+      "h": 0.57,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33216",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 0.33,
+      "h": 0.57,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33217",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 5.74,
+      "h": 16.99,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33218",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 6.34,
+      "h": 4.01,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33219",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 93.54,
+      "h": 40.5,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33220",
+      "name": "Hey Aditya",
+      "type": "TEXT",
+      "w": 93.54,
+      "h": 27.01,
+      "page": "Page 1",
+      "chars": "Hey Aditya"
+    },
+    {
+      "id": "52793:33221",
+      "name": "Admin",
+      "type": "TEXT",
+      "w": 67.44,
+      "h": 17.28,
+      "page": "Page 1",
+      "chars": "Admin"
+    },
+    {
+      "id": "52793:33222",
+      "name": "Frame 2610194",
+      "type": "FRAME",
+      "w": 217,
+      "h": 136,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33223",
+      "name": "Frame 36",
+      "type": "FRAME",
+      "w": 217,
+      "h": 43,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33224",
+      "name": "Frame 26",
+      "type": "FRAME",
+      "w": 194,
+      "h": 35,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33225",
+      "name": "Frame 33",
+      "type": "FRAME",
+      "w": 194,
+      "h": 36,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33226",
+      "name": "settings",
+      "type": "INSTANCE",
+      "w": 20,
+      "h": 20,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33226;3:62",
+      "name": "Rectangle 227",
+      "type": "RECTANGLE",
+      "w": 8,
+      "h": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33226;3:66",
+      "name": "Rectangle 228",
+      "type": "RECTANGLE",
+      "w": 8,
+      "h": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33227",
+      "name": "Profile Settings",
+      "type": "TEXT",
+      "w": 128,
+      "h": 25,
+      "page": "Page 1",
+      "chars": "Profile Settings"
+    },
+    {
+      "id": "52793:33228",
+      "name": "Frame 37",
+      "type": "FRAME",
+      "w": 217,
+      "h": 43,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33229",
+      "name": "Frame 26",
+      "type": "FRAME",
+      "w": 194,
+      "h": 35,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33230",
+      "name": "Frame 33",
+      "type": "FRAME",
+      "w": 194,
+      "h": 36,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33231",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 17.5,
+      "h": 17.5,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33232",
+      "name": "Add user",
+      "type": "TEXT",
+      "w": 76,
+      "h": 25,
+      "page": "Page 1",
+      "chars": "Add user"
+    },
+    {
+      "id": "52793:33233",
+      "name": "Frame 35",
+      "type": "FRAME",
+      "w": 217,
+      "h": 50,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33234",
+      "name": "Frame 26",
+      "type": "FRAME",
+      "w": 178,
+      "h": 35,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33235",
+      "name": "Frame 33",
+      "type": "FRAME",
+      "w": 185,
+      "h": 34,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33236",
+      "name": "sign out",
+      "type": "INSTANCE",
+      "w": 20,
+      "h": 20,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33236;3:70",
+      "name": "Vector 74",
+      "type": "VECTOR",
+      "w": 0,
+      "h": 10,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33236;3:71",
+      "name": "Vector 76",
+      "type": "VECTOR",
+      "w": 7,
+      "h": 14,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33237",
+      "name": "Logout Out",
+      "type": "TEXT",
+      "w": 97,
+      "h": 25,
+      "page": "Page 1",
+      "chars": "Logout Out"
+    },
+    {
+      "id": "52793:33238",
+      "name": "Group 2317",
+      "type": "GROUP",
+      "w": 226,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33239",
+      "name": "Group 976",
+      "type": "INSTANCE",
+      "w": 226,
+      "h": 42,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33239;640:5455",
+      "name": "Normal",
+      "type": "GROUP",
+      "w": 39.79,
+      "h": 35.25,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33239;640:5456",
+      "name": "Group 791",
+      "type": "GROUP",
+      "w": 39.79,
+      "h": 35.25,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33239;640:5457",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 16.33,
+      "h": 16.32,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33239;643:5850",
+      "name": "Group 2005",
+      "type": "GROUP",
+      "w": 39.79,
+      "h": 35.25,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33239;643:5852",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 39.79,
+      "h": 35.25,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33239;640:5458",
+      "name": "Rectangle",
+      "type": "RECTANGLE",
+      "w": 226,
+      "h": 42,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33239;640:5459",
+      "name": "Search",
+      "type": "TEXT",
+      "w": 47,
+      "h": 24,
+      "page": "Page 1",
+      "chars": "Search"
+    },
+    {
+      "id": "52793:33240",
+      "name": "Component 280",
+      "type": "INSTANCE",
+      "w": 282,
+      "h": 768,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36694",
+      "name": "Component 265",
+      "type": "FRAME",
+      "w": 282,
+      "h": 768,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36695",
+      "name": "Side Menu",
+      "type": "GROUP",
+      "w": 282,
+      "h": 768,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36696",
+      "name": "Rectangle 14",
+      "type": "RECTANGLE",
+      "w": 282,
+      "h": 768,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36697",
+      "name": "Frame 2609918",
+      "type": "FRAME",
+      "w": 224.33,
+      "h": 615.91,
+      "childCount": 11,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698",
+      "name": "Component 252",
+      "type": "INSTANCE",
+      "w": 150.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698;1750:16852",
+      "name": "Component 121",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698;1750:16852;801:8704",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698;1750:16852;801:8705",
+      "name": "Icon",
+      "type": "FRAME",
+      "w": 20,
+      "h": 20,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698;1750:16852;801:8706",
+      "name": "vuesax/outline/element-4",
+      "type": "GROUP",
+      "w": 17.67,
+      "h": 17.92,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698;1750:16852;801:8707",
+      "name": "element-4",
+      "type": "GROUP",
+      "w": 17.67,
+      "h": 17.92,
+      "childCount": 5,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698;1750:16852;801:8708",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 8.33,
+      "h": 10.42,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698;1750:16852;801:8709",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 8.33,
+      "h": 6.25,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698;1750:16852;801:8710",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 8.33,
+      "h": 10.42,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698;1750:16852;801:8711",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 8.33,
+      "h": 6.25,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698;1750:16852;801:8712",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 20,
+      "h": 20,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36698;1750:16853",
+      "name": "Dashboard",
+      "type": "TEXT",
+      "w": 94,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Dashboard"
+    },
+    {
+      "id": "I52793:33240;1750:36699",
+      "name": "Component 253/Frame 2609703",
+      "type": "INSTANCE",
+      "w": 174.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36699;1750:17360",
+      "name": "Comminication",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36699;1750:17360;1717:16650",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36699;1750:17360;1750:15448",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 15.71,
+      "h": 20,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36699;1750:17360;8081:78221",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 15.71,
+      "h": 20,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36699;1750:17361",
+      "name": "List Manager",
+      "type": "TEXT",
+      "w": 118,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "List Manager"
+    },
+    {
+      "id": "I52793:33240;1750:36700",
+      "name": "Component 254/Frame 2609693",
+      "type": "INSTANCE",
+      "w": 174.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36700;1750:17437",
+      "name": "Lead Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36700;1750:17437;1717:16672",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36700;1750:17437;1717:16673",
+      "name": "vuesax/outline/profile-2user",
+      "type": "FRAME",
+      "w": 20,
+      "h": 20,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36700;1750:17437;1717:16674",
+      "name": "vuesax/outline/profile-2user",
+      "type": "GROUP",
+      "w": 17.19,
+      "h": 17.75,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36700;1750:17437;1717:16675",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 12.62,
+      "h": 17.75,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36700;1750:17437;1717:16676",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 3.86,
+      "h": 6.26,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36700;1750:17437;1717:16677",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 4.24,
+      "h": 7.08,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36700;1750:17438",
+      "name": "Lead Manager",
+      "type": "TEXT",
+      "w": 118,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Lead Manager"
+    },
+    {
+      "id": "I52793:33240;1750:36701",
+      "name": "Component 255/Frame 2609694",
+      "type": "INSTANCE",
+      "w": 224.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36701;1750:17489",
+      "name": "Component 130",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36701;1750:17489;801:8590",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36701;1750:17489;801:8602",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 15.86,
+      "h": 15.86,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36701;1750:17490",
+      "name": "Application Manager",
+      "type": "TEXT",
+      "w": 168,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Application Manager"
+    },
+    {
+      "id": "I52793:33240;1750:36702",
+      "name": "Component 256/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 197.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589",
+      "name": "Interview Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15431",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432",
+      "name": "vuesax/linear/people",
+      "type": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12104",
+      "name": "vuesax/linear/people",
+      "type": "GROUP",
+      "w": 24,
+      "h": 24,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12105",
+      "name": "people",
+      "type": "GROUP",
+      "w": 24,
+      "h": 24,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12106",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 6.64,
+      "h": 12.52,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12107",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 5.16,
+      "h": 5.16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12108",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 5.03,
+      "h": 5.02,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12109",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 6.64,
+      "h": 12.52,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12110",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 5.16,
+      "h": 5.16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12111",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 5.03,
+      "h": 5.02,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12112",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 7.93,
+      "h": 12.53,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12113",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 5.16,
+      "h": 5.16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12114",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 7.93,
+      "h": 5.02,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17589;1717:15432;28:12115",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 24,
+      "h": 24,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36702;1750:17590",
+      "name": "Interview Module",
+      "type": "TEXT",
+      "w": 141,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Interview Module"
+    },
+    {
+      "id": "I52793:33240;1750:36703",
+      "name": "Component 257/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 214.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36703;1750:17718",
+      "name": "Channel Performance",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36703;1750:17718;1717:16814",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36703;1750:17718;1717:16815",
+      "name": "Group 2609700",
+      "type": "GROUP",
+      "w": 22,
+      "h": 17,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36703;1750:17718;1717:16816",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 14.86,
+      "h": 13.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36703;1750:17718;1717:16817",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 4.84,
+      "h": 4.25,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36703;1750:17718;1717:16818",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 4.4,
+      "h": 2.13,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36703;1750:17718;1717:16819",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 4.84,
+      "h": 4.25,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36703;1750:17719",
+      "name": "Campaign Manager",
+      "type": "TEXT",
+      "w": 158,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Campaign Manager"
+    },
+    {
+      "id": "I52793:33240;1750:36704",
+      "name": "Component 258/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 215.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36704;1750:17769",
+      "name": "User Access Control",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36704;1750:17769;1717:15463",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36704;1750:17769;1717:15464",
+      "name": "Group 2609699",
+      "type": "GROUP",
+      "w": 19,
+      "h": 18,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36704;1750:17769;1717:15465",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 19,
+      "h": 18,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36704;1750:17769;1717:15466",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 11,
+      "h": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36704;1750:17770",
+      "name": "User Access Control",
+      "type": "TEXT",
+      "w": 159,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "User Access Control"
+    },
+    {
+      "id": "I52793:33240;1750:36705",
+      "name": "Component 259/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 212.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36705;1750:17817",
+      "name": "Reports & Analytics",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36705;1750:17817;1717:15444",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36705;1750:17817;1717:15445",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 16,
+      "h": 15,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36705;1750:17818",
+      "name": "Reports & Analytics",
+      "type": "TEXT",
+      "w": 156,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Reports & Analytics"
+    },
+    {
+      "id": "I52793:33240;1750:36706",
+      "name": "Component 260/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 151.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36706;1750:17852",
+      "name": "Automation",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36706;1750:17852;1717:15458",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36706;1750:17852;4148:50711",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 14.39,
+      "h": 14.39,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36706;1750:17853",
+      "name": "Automation",
+      "type": "TEXT",
+      "w": 95,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Automation"
+    },
+    {
+      "id": "I52793:33240;1750:36707",
+      "name": "Component 261/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 208.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36707;1750:17963",
+      "name": "Template Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36707;1750:17963;1740:20235",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36707;1750:17963;1740:20236",
+      "name": "Group 2609696",
+      "type": "GROUP",
+      "w": 25.27,
+      "h": 16.48,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36707;1750:17963;1740:20237",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 15.93,
+      "h": 16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36707;1750:17963;1740:20238",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 12.26,
+      "h": 2.46,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36707;1750:17963;1740:20239",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 6.13,
+      "h": 2.46,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36707;1750:17963;1740:20240",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 6.13,
+      "h": 2.46,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36707;1750:17964",
+      "name": "Template Manager",
+      "type": "TEXT",
+      "w": 152,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Template Manager"
+    },
+    {
+      "id": "I52793:33240;1750:36708",
+      "name": "Component 262/Frame 2609892",
+      "type": "INSTANCE",
+      "w": 162.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36708;1750:18025",
+      "name": "Offline Data",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36708;1750:18025;1717:15404",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36708;1750:18025;1717:15405",
+      "name": "Group 2609697",
+      "type": "GROUP",
+      "w": 19.94,
+      "h": 16,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36708;1750:18025;1717:15406",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 7.99,
+      "h": 16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36708;1750:18025;1717:15407",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 7.99,
+      "h": 16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36708;1750:18026",
+      "name": "Offline Data",
+      "type": "TEXT",
+      "w": 97,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Offline Data"
+    },
+    {
+      "id": "I52793:33240;1750:36709",
+      "name": "Asset 7 2",
+      "type": "RECTANGLE",
+      "w": 57,
+      "h": 44,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36710",
+      "name": "Component 264",
+      "type": "FRAME",
+      "w": 82,
+      "h": 768,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36711",
+      "name": "Side Menu",
+      "type": "GROUP",
+      "w": 82,
+      "h": 768,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36712",
+      "name": "Rectangle 14",
+      "type": "RECTANGLE",
+      "w": 82,
+      "h": 768,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36713",
+      "name": "Menu",
+      "type": "FRAME",
+      "w": 48.33,
+      "h": 673.72,
+      "childCount": 12,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36714",
+      "name": "Dashboard",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36714;1717:15328",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36714;1717:15329",
+      "name": "vuesax/outline/element-4",
+      "type": "GROUP",
+      "w": 20,
+      "h": 20.28,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36714;1717:15330",
+      "name": "element-4",
+      "type": "GROUP",
+      "w": 20,
+      "h": 20.28,
+      "childCount": 5,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36714;1717:15331",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 9.43,
+      "h": 11.79,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36714;1717:15332",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 9.43,
+      "h": 7.08,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36714;1717:15333",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 9.43,
+      "h": 11.79,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36714;1717:15334",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 9.43,
+      "h": 7.08,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36714;1717:15335",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 22.64,
+      "h": 22.64,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;8201:119274",
+      "name": "Comminication",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;8201:119274;1717:16650",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;8201:119274;1750:15448",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 15.71,
+      "h": 20,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;8201:119274;8081:78221",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 15.71,
+      "h": 20,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1793:57364",
+      "name": "Lead Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1793:57364;1717:16672",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1793:57364;1717:16673",
+      "name": "vuesax/outline/profile-2user",
+      "type": "FRAME",
+      "w": 20,
+      "h": 20,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1793:57364;1717:16674",
+      "name": "vuesax/outline/profile-2user",
+      "type": "GROUP",
+      "w": 17.19,
+      "h": 17.75,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1793:57364;1717:16675",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 12.62,
+      "h": 17.75,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1793:57364;1717:16676",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 3.86,
+      "h": 6.26,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1793:57364;1717:16677",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 4.24,
+      "h": 7.08,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36717",
+      "name": "Application Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36717;1717:16547",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36717;1717:16548",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 15.86,
+      "h": 15.86,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718",
+      "name": "Interview Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15431",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432",
+      "name": "vuesax/linear/people",
+      "type": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12104",
+      "name": "vuesax/linear/people",
+      "type": "GROUP",
+      "w": 24,
+      "h": 24,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12105",
+      "name": "people",
+      "type": "GROUP",
+      "w": 24,
+      "h": 24,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12106",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 6.64,
+      "h": 12.52,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12107",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 5.16,
+      "h": 5.16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12108",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 5.03,
+      "h": 5.02,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12109",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 6.64,
+      "h": 12.52,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12110",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 5.16,
+      "h": 5.16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12111",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 5.03,
+      "h": 5.02,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12112",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 7.93,
+      "h": 12.53,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12113",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 5.16,
+      "h": 5.16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12114",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 7.93,
+      "h": 5.02,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36718;1717:15432;28:12115",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 24,
+      "h": 24,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36719",
+      "name": "Channel Performance",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36719;1717:16814",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36719;1717:16815",
+      "name": "Group 2609700",
+      "type": "GROUP",
+      "w": 22,
+      "h": 17,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36719;1717:16816",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 14.86,
+      "h": 13.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36719;1717:16817",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 4.84,
+      "h": 4.25,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36719;1717:16818",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 4.4,
+      "h": 2.13,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36719;1717:16819",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 4.84,
+      "h": 4.25,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36720",
+      "name": "User Access Control",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36720;1717:15463",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36720;1717:15464",
+      "name": "Group 2609699",
+      "type": "GROUP",
+      "w": 19,
+      "h": 18,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36720;1717:15465",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 19,
+      "h": 18,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36720;1717:15466",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 11,
+      "h": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36721",
+      "name": "Reports & Analytics",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36721;1717:15444",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36721;1717:15445",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 16,
+      "h": 15,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;2742:53886",
+      "name": "Automation",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;2742:53886;1717:15458",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;2742:53886;4148:50711",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 14.39,
+      "h": 14.39,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36723",
+      "name": "Template Manager",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36723;1740:20235",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36723;1740:20236",
+      "name": "Group 2609696",
+      "type": "GROUP",
+      "w": 25.27,
+      "h": 16.48,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36723;1740:20237",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 15.93,
+      "h": 16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36723;1740:20238",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 12.26,
+      "h": 2.46,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36723;1740:20239",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 6.13,
+      "h": 2.46,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36723;1740:20240",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 6.13,
+      "h": 2.46,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36724",
+      "name": "Offline Data",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36724;1717:15404",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36724;1717:15405",
+      "name": "Group 2609697",
+      "type": "GROUP",
+      "w": 19.94,
+      "h": 16,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36724;1717:15406",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 7.99,
+      "h": 16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36724;1717:15407",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 7.99,
+      "h": 16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1991:55801",
+      "name": "Offline Data",
+      "type": "INSTANCE",
+      "w": 48.33,
+      "h": 37.81,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1991:55801;1991:50495",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 48.33,
+      "h": 37.81,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1991:55801;1991:50526",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 16,
+      "h": 16,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1991:55801;1991:50527",
+      "name": "Group",
+      "type": "GROUP",
+      "w": 16,
+      "h": 16,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1991:55801;1991:50528",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 16,
+      "h": 16,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33240;1750:36725",
+      "name": "Asset 7 1",
+      "type": "RECTANGLE",
+      "w": 57,
+      "h": 44,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33241",
+      "name": "Frame 1984078059",
+      "type": "FRAME",
+      "w": 1224,
+      "h": 589,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33242",
+      "name": "Frame 1984078058",
+      "type": "FRAME",
+      "w": 1224,
+      "h": 589,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33243",
+      "name": "Consumption chart",
+      "type": "FRAME",
+      "w": 800,
+      "h": 589,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33244",
+      "name": "Head",
+      "type": "FRAME",
+      "w": 748,
+      "h": 39,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33245",
+      "name": "Title",
+      "type": "FRAME",
+      "w": 194,
+      "h": 39,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33246",
+      "name": "Credit consumption",
+      "type": "TEXT",
+      "w": 155,
+      "h": 22,
+      "page": "Page 1",
+      "chars": "Credit consumption"
+    },
+    {
+      "id": "52793:33247",
+      "name": "1 Jan – 14 Jan 2026 · 3-day ",
+      "type": "TEXT",
+      "w": 194,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "1 Jan – 14 Jan 2026 · 3-day forecast"
+    },
+    {
+      "id": "52793:33248",
+      "name": "Tools",
+      "type": "FRAME",
+      "w": 321.39,
+      "h": 38,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33249",
+      "name": "Toggle",
+      "type": "GROUP",
+      "w": 225.39,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33250",
+      "name": "container",
+      "type": "FRAME",
+      "w": 120.21,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33251",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 120.21,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33252",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 33,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Daily"
+    },
+    {
+      "id": "52793:33253",
+      "name": "container",
+      "type": "FRAME",
+      "w": 105.18,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33254",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 105.18,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33255",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 47,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Weekly"
+    },
+    {
+      "id": "52793:33256",
+      "name": "Calendar",
+      "type": "INSTANCE",
+      "w": 38,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33256;52790:74120",
+      "name": "Frame 2610700",
+      "type": "FRAME",
+      "w": 38,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33256;52790:74121",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 15.41,
+      "h": 16.43,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33256;52790:74122",
+      "name": "Rectangle 847",
+      "type": "RECTANGLE",
+      "w": 38,
+      "h": 38,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33257",
+      "name": "Download",
+      "type": "INSTANCE",
+      "w": 38,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33257;52790:74072",
+      "name": "Rectangle 847",
+      "type": "RECTANGLE",
+      "w": 38,
+      "h": 38,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33257;52790:74073",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 16.43,
+      "h": 15.41,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33258",
+      "name": "Chart",
+      "type": "FRAME",
+      "w": 748,
+      "h": 430,
+      "childCount": 46,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33259",
+      "name": "Gridline",
+      "type": "RECTANGLE",
+      "w": 700,
+      "h": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33260",
+      "name": "0",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "0"
+    },
+    {
+      "id": "52793:33261",
+      "name": "Gridline",
+      "type": "RECTANGLE",
+      "w": 700,
+      "h": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33262",
+      "name": "200",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "200"
+    },
+    {
+      "id": "52793:33263",
+      "name": "Gridline",
+      "type": "RECTANGLE",
+      "w": 700,
+      "h": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33264",
+      "name": "400",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "400"
+    },
+    {
+      "id": "52793:33265",
+      "name": "Gridline",
+      "type": "RECTANGLE",
+      "w": 700,
+      "h": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33266",
+      "name": "600",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "600"
+    },
+    {
+      "id": "52793:33267",
+      "name": "Gridline",
+      "type": "RECTANGLE",
+      "w": 700,
+      "h": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33268",
+      "name": "800",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "800"
+    },
+    {
+      "id": "52793:33269",
+      "name": "Day 1",
+      "type": "FRAME",
+      "w": 26,
+      "h": 315,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33270",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 80,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33271",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 57,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33272",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 60,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33273",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 40,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33274",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 29,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33275",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 49,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33276",
+      "name": "01",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "01"
+    },
+    {
+      "id": "52793:33277",
+      "name": "Day 2",
+      "type": "FRAME",
+      "w": 26,
+      "h": 135,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33278",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 31,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33279",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 14,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33280",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 29,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33281",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 27,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33282",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 12,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33283",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 22,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33284",
+      "name": "02",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "02"
+    },
+    {
+      "id": "52793:33285",
+      "name": "Day 3",
+      "type": "FRAME",
+      "w": 26,
+      "h": 360,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33286",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 60,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33287",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 65,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33288",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 65,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33289",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 69,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33290",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 42,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33291",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 59,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33292",
+      "name": "03",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "03"
+    },
+    {
+      "id": "52793:33293",
+      "name": "Day 4",
+      "type": "FRAME",
+      "w": 26,
+      "h": 180,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33294",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 28,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33295",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 29,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33296",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 43,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33297",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 23,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33298",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 27,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33299",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 30,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33300",
+      "name": "04",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "04"
+    },
+    {
+      "id": "52793:33301",
+      "name": "Day 5",
+      "type": "FRAME",
+      "w": 26,
+      "h": 270,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33302",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 58,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33303",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 31,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33304",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 43,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33305",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 52,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33306",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 42,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33307",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 44,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33308",
+      "name": "05",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "05"
+    },
+    {
+      "id": "52793:33309",
+      "name": "Day 6",
+      "type": "FRAME",
+      "w": 26,
+      "h": 225,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33310",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 48,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33311",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 36,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33312",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 47,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33313",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 38,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33314",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 25,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33315",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 31,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33316",
+      "name": "06",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "06"
+    },
+    {
+      "id": "52793:33317",
+      "name": "Day 7",
+      "type": "FRAME",
+      "w": 26,
+      "h": 270,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33318",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 66,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33319",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 41,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33320",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 45,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33321",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 38,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33322",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 31,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33323",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 49,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33324",
+      "name": "07",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "07"
+    },
+    {
+      "id": "52793:33325",
+      "name": "Day 8",
+      "type": "FRAME",
+      "w": 26,
+      "h": 306,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33326",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 49,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33327",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 42,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33328",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 80,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33329",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 56,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33330",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 27,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33331",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 52,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33332",
+      "name": "08",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "08"
+    },
+    {
+      "id": "52793:33333",
+      "name": "Day 9",
+      "type": "FRAME",
+      "w": 26,
+      "h": 203,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33334",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 33,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33335",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 40,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33336",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 30,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33337",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 44,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33338",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 21,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33339",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 35,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33340",
+      "name": "09",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "09"
+    },
+    {
+      "id": "52793:33341",
+      "name": "Day 10",
+      "type": "FRAME",
+      "w": 26,
+      "h": 203,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33342",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 44,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33343",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 23,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33344",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 51,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33345",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 26,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33346",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 26,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33347",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 33,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33348",
+      "name": "10",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "10"
+    },
+    {
+      "id": "52793:33349",
+      "name": "Day 11",
+      "type": "FRAME",
+      "w": 26,
+      "h": 270,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33350",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 66,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33351",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 41,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33352",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 38,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33353",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 42,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33354",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 40,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33355",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 43,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33356",
+      "name": "11",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "11"
+    },
+    {
+      "id": "52793:33357",
+      "name": "Day 12",
+      "type": "FRAME",
+      "w": 26,
+      "h": 306,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33358",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 54,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33359",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 46,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33360",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 67,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33361",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 57,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33362",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 38,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33363",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 44,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33364",
+      "name": "12",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "12"
+    },
+    {
+      "id": "52793:33365",
+      "name": "Day 13",
+      "type": "FRAME",
+      "w": 26,
+      "h": 360,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33366",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 64,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33367",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 47,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33368",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 65,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33369",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 61,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33370",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 49,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33371",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 74,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33372",
+      "name": "13",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "13"
+    },
+    {
+      "id": "52793:33373",
+      "name": "Day 14",
+      "type": "FRAME",
+      "w": 26,
+      "h": 203,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33374",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 34,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33375",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 37,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33376",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 50,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33377",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 30,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33378",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 18,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33379",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 34,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33380",
+      "name": "14",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "14"
+    },
+    {
+      "id": "52793:33381",
+      "name": "Day 15",
+      "type": "FRAME",
+      "w": 26,
+      "h": 279,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33382",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 63,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33383",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 41,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33384",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 44,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33385",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 59,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33386",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 25,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33387",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 47,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33388",
+      "name": "15",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "15"
+    },
+    {
+      "id": "52793:33389",
+      "name": "Day 16",
+      "type": "FRAME",
+      "w": 26,
+      "h": 252,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33390",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 61,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33391",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 28,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33392",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 56,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33393",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 37,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33394",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 29,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33395",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 41,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33396",
+      "name": "16",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "16"
+    },
+    {
+      "id": "52793:33397",
+      "name": "Day 17",
+      "type": "FRAME",
+      "w": 26,
+      "h": 266,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33398",
+      "name": "Seg SMS",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 51,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33399",
+      "name": "Seg Email",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 50,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33400",
+      "name": "Seg WhatsApp",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 46,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33401",
+      "name": "Seg AI Utilisation",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 35,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33402",
+      "name": "Seg OCR",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 39,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33403",
+      "name": "Seg Voice Blast",
+      "type": "RECTANGLE",
+      "w": 26,
+      "h": 45,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33404",
+      "name": "17",
+      "type": "TEXT",
+      "w": 30,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "17"
+    },
+    {
+      "id": "52793:33405",
+      "name": "Today marker",
+      "type": "RECTANGLE",
+      "w": 2,
+      "h": 384,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33406",
+      "name": "Forecast chip",
+      "type": "FRAME",
+      "w": 65,
+      "h": 18,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33407",
+      "name": "Forecast",
+      "type": "TEXT",
+      "w": 45,
+      "h": 8,
+      "page": "Page 1",
+      "chars": "Forecast"
+    },
+    {
+      "id": "52793:33408",
+      "name": "Legend",
+      "type": "FRAME",
+      "w": 746,
+      "h": 17,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33409",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 39,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33411",
+      "name": "SMS",
+      "type": "TEXT",
+      "w": 25,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "SMS"
+    },
+    {
+      "id": "52793:33412",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 45,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33414",
+      "name": "Email",
+      "type": "TEXT",
+      "w": 31,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Email"
+    },
+    {
+      "id": "52793:33415",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 72,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33417",
+      "name": "WhatsApp",
+      "type": "TEXT",
+      "w": 58,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "WhatsApp"
+    },
+    {
+      "id": "52793:33418",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 86,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33420",
+      "name": "AI Utilisation",
+      "type": "TEXT",
+      "w": 72,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "AI Utilisation"
+    },
+    {
+      "id": "52793:33421",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 39,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33423",
+      "name": "OCR",
+      "type": "TEXT",
+      "w": 25,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "OCR"
+    },
+    {
+      "id": "52793:33424",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 75,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33426",
+      "name": "Voice Blast",
+      "type": "TEXT",
+      "w": 61,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Voice Blast"
+    },
+    {
+      "id": "52793:33427",
+      "name": "Frame 1984078057",
+      "type": "FRAME",
+      "w": 404,
+      "h": 589,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33428",
+      "name": "Runway",
+      "type": "FRAME",
+      "w": 404,
+      "h": 194,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33429",
+      "name": "Runway",
+      "type": "TEXT",
+      "w": 49,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Runway"
+    },
+    {
+      "id": "52793:33430",
+      "name": "Value",
+      "type": "FRAME",
+      "w": 156,
+      "h": 48,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33431",
+      "name": "21 days",
+      "type": "TEXT",
+      "w": 156,
+      "h": 48,
+      "page": "Page 1",
+      "chars": "21 days"
+    },
+    {
+      "id": "52793:33432",
+      "name": "Meter",
+      "type": "FRAME",
+      "w": 356,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33433",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 356,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33434",
+      "name": "Fill",
+      "type": "RECTANGLE",
+      "w": 249,
+      "h": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33435",
+      "name": "Low-balance alert at 7 days ",
+      "type": "TEXT",
+      "w": 245,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Low-balance alert at 7 days · balance 2500K"
+    },
+    {
+      "id": "52793:33436",
+      "name": "Buttons",
+      "type": "FRAME",
+      "w": 253,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33437",
+      "name": "Add credits",
+      "type": "FRAME",
+      "w": 143,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33439",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 14.44,
+      "h": 11.94,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33440",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 1.39,
+      "h": 0.83,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33441",
+      "name": "Frame 1984077950",
+      "type": "FRAME",
+      "w": 77,
+      "h": 10,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33442",
+      "name": "Add Credits",
+      "type": "TEXT",
+      "w": 77,
+      "h": 10,
+      "page": "Page 1",
+      "chars": "Add Credits"
+    },
+    {
+      "id": "52793:33443",
+      "name": "Set alert",
+      "type": "INSTANCE",
+      "w": 100,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33443;52790:90265",
+      "name": "Filter",
+      "type": "TEXT",
+      "w": 55,
+      "h": 30,
+      "page": "Page 1",
+      "chars": "Set alert"
+    },
+    {
+      "id": "I52793:33443;52790:90266",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 17,
+      "h": 17,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33444",
+      "name": "Chip",
+      "type": "FRAME",
+      "w": 112,
+      "h": 23,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33445",
+      "name": "icon/clock",
+      "type": "FRAME",
+      "w": 12,
+      "h": 12,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33446",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 9,
+      "h": 9,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33447",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 1.5,
+      "h": 3.5,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33448",
+      "name": "At 118K a day",
+      "type": "TEXT",
+      "w": 78,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "At 118K a day"
+    },
+    {
+      "id": "52793:33449",
+      "name": "Top consumers",
+      "type": "FRAME",
+      "w": 404,
+      "h": 246,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33450",
+      "name": "Head",
+      "type": "FRAME",
+      "w": 356,
+      "h": 22,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33451",
+      "name": "Top consumers",
+      "type": "TEXT",
+      "w": 118,
+      "h": 22,
+      "page": "Page 1",
+      "chars": "Top consumers"
+    },
+    {
+      "id": "52793:33452",
+      "name": "Credits used · 14 days",
+      "type": "TEXT",
+      "w": 113,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "Credits used · 14 days"
+    },
+    {
+      "id": "52793:33453",
+      "name": "Consumer",
+      "type": "FRAME",
+      "w": 356,
+      "h": 18,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33454",
+      "name": "Priya S.",
+      "type": "TEXT",
+      "w": 140,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Priya S."
+    },
+    {
+      "id": "52793:33455",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 140,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33456",
+      "name": "Fill",
+      "type": "RECTANGLE",
+      "w": 140,
+      "h": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33457",
+      "name": "18,400",
+      "type": "TEXT",
+      "w": 56,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "18,400"
+    },
+    {
+      "id": "52793:33458",
+      "name": "Consumer",
+      "type": "FRAME",
+      "w": 356,
+      "h": 18,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33459",
+      "name": "Rohan M.",
+      "type": "TEXT",
+      "w": 140,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Rohan M."
+    },
+    {
+      "id": "52793:33460",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 140,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33461",
+      "name": "Fill",
+      "type": "RECTANGLE",
+      "w": 99,
+      "h": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33462",
+      "name": "12,950",
+      "type": "TEXT",
+      "w": 56,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "12,950"
+    },
+    {
+      "id": "52793:33463",
+      "name": "Consumer",
+      "type": "FRAME",
+      "w": 356,
+      "h": 18,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33464",
+      "name": "Neha T.",
+      "type": "TEXT",
+      "w": 140,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Neha T."
+    },
+    {
+      "id": "52793:33465",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 140,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33466",
+      "name": "Fill",
+      "type": "RECTANGLE",
+      "w": 75,
+      "h": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33467",
+      "name": "9,800",
+      "type": "TEXT",
+      "w": 56,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "9,800"
+    },
+    {
+      "id": "52793:33468",
+      "name": "Consumer",
+      "type": "FRAME",
+      "w": 356,
+      "h": 18,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33469",
+      "name": "Aditya K.",
+      "type": "TEXT",
+      "w": 140,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Aditya K."
+    },
+    {
+      "id": "52793:33470",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 140,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33471",
+      "name": "Fill",
+      "type": "RECTANGLE",
+      "w": 47,
+      "h": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33472",
+      "name": "6,200",
+      "type": "TEXT",
+      "w": 56,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "6,200"
+    },
+    {
+      "id": "52793:33473",
+      "name": "Consumer",
+      "type": "FRAME",
+      "w": 356,
+      "h": 18,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33474",
+      "name": "Sameer P.",
+      "type": "TEXT",
+      "w": 140,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Sameer P."
+    },
+    {
+      "id": "52793:33475",
+      "name": "Progress",
+      "type": "FRAME",
+      "w": 140,
+      "h": 8,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33476",
+      "name": "Fill",
+      "type": "RECTANGLE",
+      "w": 24,
+      "h": 8,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33477",
+      "name": "3,150",
+      "type": "TEXT",
+      "w": 56,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "3,150"
+    },
+    {
+      "id": "52793:33478",
+      "name": "Channel split",
+      "type": "FRAME",
+      "w": 404,
+      "h": 117,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33479",
+      "name": "Where credits sit",
+      "type": "TEXT",
+      "w": 115,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Where credits sit"
+    },
+    {
+      "id": "52793:33480",
+      "name": "Allocation",
+      "type": "FRAME",
+      "w": 360,
+      "h": 10,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33481",
+      "name": "Seg",
+      "type": "RECTANGLE",
+      "w": 84,
+      "h": 10,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33482",
+      "name": "Seg",
+      "type": "RECTANGLE",
+      "w": 63,
+      "h": 10,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33483",
+      "name": "Seg",
+      "type": "RECTANGLE",
+      "w": 56,
+      "h": 10,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33484",
+      "name": "Seg",
+      "type": "RECTANGLE",
+      "w": 70,
+      "h": 10,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33485",
+      "name": "Seg",
+      "type": "RECTANGLE",
+      "w": 18,
+      "h": 10,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33486",
+      "name": "Seg",
+      "type": "RECTANGLE",
+      "w": 59,
+      "h": 10,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33487",
+      "name": "Legend",
+      "type": "FRAME",
+      "w": 360,
+      "h": 36,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33488",
+      "name": "Legend row",
+      "type": "FRAME",
+      "w": 360,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33489",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33491",
+      "name": "Email",
+      "type": "TEXT",
+      "w": 29,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "Email"
+    },
+    {
+      "id": "52793:33492",
+      "name": "24%",
+      "type": "TEXT",
+      "w": 22,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "24%"
+    },
+    {
+      "id": "52793:33493",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33495",
+      "name": "SMS",
+      "type": "TEXT",
+      "w": 23,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "SMS"
+    },
+    {
+      "id": "52793:33496",
+      "name": "18%",
+      "type": "TEXT",
+      "w": 22,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "18%"
+    },
+    {
+      "id": "52793:33497",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33499",
+      "name": "WhatsApp",
+      "type": "TEXT",
+      "w": 53,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "WhatsApp"
+    },
+    {
+      "id": "52793:33500",
+      "name": "16%",
+      "type": "TEXT",
+      "w": 22,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "16%"
+    },
+    {
+      "id": "52793:33501",
+      "name": "Legend row",
+      "type": "FRAME",
+      "w": 360,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33502",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33504",
+      "name": "AI",
+      "type": "TEXT",
+      "w": 11,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "AI"
+    },
+    {
+      "id": "52793:33505",
+      "name": "20%",
+      "type": "TEXT",
+      "w": 22,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "20%"
+    },
+    {
+      "id": "52793:33506",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33508",
+      "name": "OCR",
+      "type": "TEXT",
+      "w": 23,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "OCR"
+    },
+    {
+      "id": "52793:33509",
+      "name": "5%",
+      "type": "TEXT",
+      "w": 16,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "5%"
+    },
+    {
+      "id": "52793:33510",
+      "name": "Item",
+      "type": "FRAME",
+      "w": 112,
+      "h": 15,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33512",
+      "name": "Voice Blast",
+      "type": "TEXT",
+      "w": 56,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "Voice Blast"
+    },
+    {
+      "id": "52793:33513",
+      "name": "17%",
+      "type": "TEXT",
+      "w": 22,
+      "h": 15,
+      "page": "Page 1",
+      "chars": "17%"
+    },
+    {
+      "id": "52793:33514",
+      "name": "Tabs",
+      "type": "INSTANCE",
+      "w": 387,
+      "h": 50,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23620",
+      "name": "Building Blocks",
+      "type": "INSTANCE",
+      "w": 129.67,
+      "h": 48,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23620;52790:32344",
+      "name": "container",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23620;52790:32345",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23620;52790:32346",
+      "name": "Icons/02",
+      "type": "INSTANCE",
+      "w": 18,
+      "h": 18,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23620;52790:32346;50731:11376",
+      "name": "icon",
+      "type": "VECTOR",
+      "w": 10.5,
+      "h": 9,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23620;52790:32347",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 64,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Overview"
+    },
+    {
+      "id": "I52793:33514;52790:23621",
+      "name": "Building Blocks",
+      "type": "INSTANCE",
+      "w": 129.67,
+      "h": 48,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23621;52790:32349",
+      "name": "container",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23621;52790:32350",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23621;52790:32351",
+      "name": "Icons/02",
+      "type": "INSTANCE",
+      "w": 18,
+      "h": 18,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23621;52790:32351;50731:11376",
+      "name": "icon",
+      "type": "VECTOR",
+      "w": 10.5,
+      "h": 9,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23621;52790:32352",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 48,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Ledger"
+    },
+    {
+      "id": "I52793:33514;52790:23622",
+      "name": "Building Blocks",
+      "type": "INSTANCE",
+      "w": 129.67,
+      "h": 48,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23622;52790:32349",
+      "name": "container",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23622;52790:32350",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 129.67,
+      "h": 40,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23622;52790:32351",
+      "name": "Icons/02",
+      "type": "INSTANCE",
+      "w": 18,
+      "h": 18,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23622;52790:32351;50731:11376",
+      "name": "icon",
+      "type": "VECTOR",
+      "w": 10.5,
+      "h": 9,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23622;52790:32352",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 42,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Limits"
+    },
+    {
+      "id": "I52793:33514;52790:23623",
+      "name": "Building Blocks",
+      "type": "INSTANCE",
+      "w": 199.2,
+      "h": 48,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23623;52790:32349",
+      "name": "container",
+      "type": "FRAME",
+      "w": 199.2,
+      "h": 40,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23623;52790:32350",
+      "name": "state-layer",
+      "type": "FRAME",
+      "w": 199.2,
+      "h": 40,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23623;52790:32351",
+      "name": "Icons/02",
+      "type": "INSTANCE",
+      "w": 18,
+      "h": 18,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23623;52790:32351;50731:11376",
+      "name": "icon",
+      "type": "VECTOR",
+      "w": 10.5,
+      "h": 9,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33514;52790:23623;52790:32352",
+      "name": "label-text",
+      "type": "TEXT",
+      "w": 71,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Rate cards"
+    },
+    {
+      "id": "52793:33515",
+      "name": "Filter · Users",
+      "type": "GROUP",
+      "w": 146,
+      "h": 38,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33516",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 7.79,
+      "h": 5.82,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33517",
+      "name": "All users",
+      "type": "TEXT",
+      "w": 100,
+      "h": 38,
+      "page": "Page 1",
+      "chars": "All users"
+    },
+    {
+      "id": "52793:33518",
+      "name": "Rectangle 844",
+      "type": "RECTANGLE",
+      "w": 146,
+      "h": 38,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33519",
+      "name": "Filter · Date range",
+      "type": "GROUP",
+      "w": 190,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33520",
+      "name": "Frame 2611179",
+      "type": "FRAME",
+      "w": 38,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33521",
+      "name": "Group 2474",
+      "type": "INSTANCE",
+      "w": 38,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33521;52790:74120",
+      "name": "Frame 2610700",
+      "type": "FRAME",
+      "w": 38,
+      "h": 38,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33521;52790:74121",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 15.41,
+      "h": 16.43,
+      "page": "Page 1"
+    },
+    {
+      "id": "I52793:33521;52790:74122",
+      "name": "Rectangle 847",
+      "type": "RECTANGLE",
+      "w": 38,
+      "h": 38,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33522",
+      "name": "Frame 2611178",
+      "type": "FRAME",
+      "w": 146,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33523",
+      "name": "Group 2609179",
+      "type": "GROUP",
+      "w": 146,
+      "h": 38,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33524",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 7.79,
+      "h": 5.82,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33525",
+      "name": "1 Jan - 14 Jan 2026",
+      "type": "TEXT",
+      "w": 124,
+      "h": 38,
+      "page": "Page 1",
+      "chars": "1 Jan - 14 Jan 2026"
+    },
+    {
+      "id": "52793:33526",
+      "name": "Rectangle 844",
+      "type": "RECTANGLE",
+      "w": 146,
+      "h": 38,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33527",
+      "name": "Backdrop",
+      "type": "RECTANGLE",
+      "w": 1366,
+      "h": 768,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33528",
+      "name": "Drawer",
+      "type": "FRAME",
+      "w": 480,
+      "h": 768,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33529",
+      "name": "Header",
+      "type": "FRAME",
+      "w": 480,
+      "h": 76,
+      "childCount": 4,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33530",
+      "name": "Title block",
+      "type": "FRAME",
+      "w": 247,
+      "h": 44,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33531",
+      "name": "Back",
+      "type": "VECTOR",
+      "w": 8,
+      "h": 13,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33532",
+      "name": "Title",
+      "type": "FRAME",
+      "w": 227,
+      "h": 44,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33533",
+      "name": "Withdraw Email credits",
+      "type": "TEXT",
+      "w": 203,
+      "h": 25,
+      "page": "Page 1",
+      "chars": "Withdraw Email credits"
+    },
+    {
+      "id": "52793:33534",
+      "name": "Move unused credits back to ",
+      "type": "TEXT",
+      "w": 227,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Move unused credits back to your wallet"
+    },
+    {
+      "id": "52793:33535",
+      "name": "Close",
+      "type": "GROUP",
+      "w": 19.06,
+      "h": 21,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33536",
+      "name": "Bounding box",
+      "type": "RECTANGLE",
+      "w": 19.06,
+      "h": 21,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33537",
+      "name": "close",
+      "type": "VECTOR",
+      "w": 14.92,
+      "h": 14.92,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33538",
+      "name": "Hotspot · back",
+      "type": "RECTANGLE",
+      "w": 40,
+      "h": 40,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33539",
+      "name": "Hotspot · close",
+      "type": "RECTANGLE",
+      "w": 40,
+      "h": 40,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33540",
+      "name": "Body",
+      "type": "FRAME",
+      "w": 480,
+      "h": 617,
+      "childCount": 5,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33541",
+      "name": "Transfer",
+      "type": "FRAME",
+      "w": 424,
+      "h": 135,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33542",
+      "name": "Side",
+      "type": "FRAME",
+      "w": 180,
+      "h": 135,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33543",
+      "name": "Channel tile",
+      "type": "FRAME",
+      "w": 40,
+      "h": 40,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33544",
+      "name": "icon/mail",
+      "type": "FRAME",
+      "w": 20,
+      "h": 20,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33545",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 15,
+      "h": 11.67,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33546",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 15,
+      "h": 5,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33547",
+      "name": "Email balance",
+      "type": "TEXT",
+      "w": 78,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Email balance"
+    },
+    {
+      "id": "52793:33548",
+      "name": "600K",
+      "type": "TEXT",
+      "w": 48,
+      "h": 28,
+      "page": "Page 1",
+      "chars": "600K"
+    },
+    {
+      "id": "52793:33549",
+      "name": "Arrow",
+      "type": "FRAME",
+      "w": 40,
+      "h": 40,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33550",
+      "name": "icon/arrow",
+      "type": "FRAME",
+      "w": 18,
+      "h": 18,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33551",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 10.5,
+      "h": 9,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33552",
+      "name": "Side",
+      "type": "FRAME",
+      "w": 180,
+      "h": 135,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33553",
+      "name": "Wallet",
+      "type": "FRAME",
+      "w": 40,
+      "h": 40,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33554",
+      "name": "icon/wallet",
+      "type": "FRAME",
+      "w": 20,
+      "h": 20,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33555",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 12.5,
+      "h": 3.33,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33556",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 14.17,
+      "h": 10.83,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33557",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 1.67,
+      "h": 1.67,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33558",
+      "name": "Wallet balance",
+      "type": "TEXT",
+      "w": 82,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Wallet balance"
+    },
+    {
+      "id": "52793:33559",
+      "name": "₹4,20,000",
+      "type": "TEXT",
+      "w": 92,
+      "h": 28,
+      "page": "Page 1",
+      "chars": "₹4,20,000"
+    },
+    {
+      "id": "52793:33560",
+      "name": "Amount",
+      "type": "FRAME",
+      "w": 424,
+      "h": 86,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33561",
+      "name": "Label",
+      "type": "FRAME",
+      "w": 135,
+      "h": 20,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33562",
+      "name": "Credits to withdraw",
+      "type": "TEXT",
+      "w": 135,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Credits to withdraw"
+    },
+    {
+      "id": "52793:33563",
+      "name": "Field",
+      "type": "FRAME",
+      "w": 424,
+      "h": 58,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33564",
+      "name": "Value",
+      "type": "FRAME",
+      "w": 70,
+      "h": 31,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33565",
+      "name": "20,000",
+      "type": "TEXT",
+      "w": 70,
+      "h": 31,
+      "page": "Page 1",
+      "chars": "20,000"
+    },
+    {
+      "id": "52793:33566",
+      "name": "Max 600K",
+      "type": "TEXT",
+      "w": 56,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Max 600K"
+    },
+    {
+      "id": "52793:33567",
+      "name": "Quick",
+      "type": "FRAME",
+      "w": 197,
+      "h": 34,
+      "childCount": 3,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33568",
+      "name": "Quick amount",
+      "type": "FRAME",
+      "w": 60,
+      "h": 34,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33569",
+      "name": "25%",
+      "type": "TEXT",
+      "w": 26,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "25%"
+    },
+    {
+      "id": "52793:33570",
+      "name": "Quick amount",
+      "type": "FRAME",
+      "w": 60,
+      "h": 34,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33571",
+      "name": "50%",
+      "type": "TEXT",
+      "w": 26,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "50%"
+    },
+    {
+      "id": "52793:33572",
+      "name": "Quick amount",
+      "type": "FRAME",
+      "w": 61,
+      "h": 34,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33573",
+      "name": "Max",
+      "type": "TEXT",
+      "w": 27,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Max"
+    },
+    {
+      "id": "52793:33574",
+      "name": "Summary",
+      "type": "FRAME",
+      "w": 424,
+      "h": 189,
+      "childCount": 6,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33575",
+      "name": "Withdrawal summary",
+      "type": "TEXT",
+      "w": 148,
+      "h": 20,
+      "page": "Page 1",
+      "chars": "Withdrawal summary"
+    },
+    {
+      "id": "52793:33576",
+      "name": "Divider",
+      "type": "RECTANGLE",
+      "w": 384,
+      "h": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33577",
+      "name": "Row",
+      "type": "FRAME",
+      "w": 384,
+      "h": 18,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33578",
+      "name": "You withdraw",
+      "type": "TEXT",
+      "w": 83,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "You withdraw"
+    },
+    {
+      "id": "52793:33579",
+      "name": "20,000 credits",
+      "type": "TEXT",
+      "w": 87,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "20,000 credits"
+    },
+    {
+      "id": "52793:33580",
+      "name": "Row",
+      "type": "FRAME",
+      "w": 384,
+      "h": 18,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33581",
+      "name": "Credited to",
+      "type": "TEXT",
+      "w": 68,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Credited to"
+    },
+    {
+      "id": "52793:33582",
+      "name": "Wallet · ₹20,000",
+      "type": "TEXT",
+      "w": 98,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Wallet · ₹20,000"
+    },
+    {
+      "id": "52793:33583",
+      "name": "Row",
+      "type": "FRAME",
+      "w": 384,
+      "h": 18,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33584",
+      "name": "Processing time",
+      "type": "TEXT",
+      "w": 98,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Processing time"
+    },
+    {
+      "id": "52793:33585",
+      "name": "Instant",
+      "type": "TEXT",
+      "w": 45,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Instant"
+    },
+    {
+      "id": "52793:33586",
+      "name": "Row",
+      "type": "FRAME",
+      "w": 384,
+      "h": 18,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33587",
+      "name": "Email balance after",
+      "type": "TEXT",
+      "w": 117,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Email balance after"
+    },
+    {
+      "id": "52793:33588",
+      "name": "580K",
+      "type": "TEXT",
+      "w": 31,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "580K"
+    },
+    {
+      "id": "52793:33589",
+      "name": "Note",
+      "type": "FRAME",
+      "w": 424,
+      "h": 17,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33590",
+      "name": "icon/info",
+      "type": "FRAME",
+      "w": 14,
+      "h": 14,
+      "childCount": 2,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33591",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 10.5,
+      "h": 10.5,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33592",
+      "name": "Vector",
+      "type": "VECTOR",
+      "w": 0,
+      "h": 4.67,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33593",
+      "name": "Withdrawals above 50K credit",
+      "type": "TEXT",
+      "w": 380,
+      "h": 17,
+      "page": "Page 1",
+      "chars": "Withdrawals above 50K credits need admin approval."
+    },
+    {
+      "id": "52793:33594",
+      "name": "Footer",
+      "type": "FRAME",
+      "w": 480,
+      "h": 75,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33595",
+      "name": "Button/Primary",
+      "type": "FRAME",
+      "w": 424,
+      "h": 38,
+      "childCount": 1,
+      "page": "Page 1"
+    },
+    {
+      "id": "52793:33596",
+      "name": "Withdraw credits",
+      "type": "TEXT",
+      "w": 106,
+      "h": 18,
+      "page": "Page 1",
+      "chars": "Withdraw credits"
+    }
+  ]
+}

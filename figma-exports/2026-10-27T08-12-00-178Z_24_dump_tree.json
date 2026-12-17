@@ -1,0 +1,3349 @@
+{
+  "id": "5:39820",
+  "name": "Product",
+  "type": "GROUP",
+  "x": 1,
+  "y": 70,
+  "w": 1224,
+  "h": 495,
+  "children": [
+    {
+      "id": "5:39821",
+      "name": "Rectangle 31",
+      "type": "VECTOR",
+      "x": 1,
+      "y": 70,
+      "w": 1224,
+      "h": 495,
+      "fill": [
+        "#ffffff"
+      ],
+      "radius": 20,
+      "effects": [
+        {
+          "type": "shadow",
+          "x": 0,
+          "y": 10,
+          "blur": 60,
+          "spread": 0,
+          "color": "#e2ecf980"
+        }
+      ]
+    },
+    {
+      "id": "5:39822",
+      "name": "Group 2610056",
+      "type": "GROUP",
+      "x": 52,
+      "y": 101,
+      "w": 1121.35,
+      "h": 433.23,
+      "children": [
+        {
+          "id": "5:39823",
+          "name": "Group 2609735",
+          "type": "GROUP",
+          "x": 55,
+          "y": 101,
+          "w": 1109.06,
+          "h": 40,
+          "children": [
+            {
+              "id": "5:39824",
+              "name": "Group 2104",
+              "type": "GROUP",
+              "x": 55,
+              "y": 101,
+              "w": 1109.06,
+              "h": 40,
+              "children": [
+                {
+                  "id": "5:39825",
+                  "name": "Group 2610057",
+                  "type": "GROUP",
+                  "x": 702,
+                  "y": 101,
+                  "w": 462.06,
+                  "h": 40,
+                  "children": [
+                    {
+                      "id": "5:39826",
+                      "name": "Frame 2610487",
+                      "type": "FRAME",
+                      "x": 702,
+                      "y": 101,
+                      "w": 462.06,
+                      "h": 40,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 8,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MAX",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "5:39827",
+                          "name": "Frame 2611243",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 1.5,
+                          "w": 42,
+                          "h": 37,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "5:39828",
+                              "name": "Component 228",
+                              "type": "INSTANCE",
+                              "x": -157.06,
+                              "y": 0,
+                              "w": 199,
+                              "h": 37,
+                              "fill": [
+                                {
+                                  "visible": false,
+                                  "type": "SOLID"
+                                }
+                              ],
+                              "constraints": {
+                                "h": "MAX",
+                                "v": "MIN"
+                              },
+                              "component": "Component 228",
+                              "componentId": "5:1668",
+                              "variant": {
+                                "Property 1": "Variant2"
+                              },
+                              "props": {
+                                "Property 1": "Variant2"
+                              },
+                              "children": [
+                                {
+                                  "id": "I5:39828;1270:12376",
+                                  "name": "Component 227",
+                                  "type": "INSTANCE",
+                                  "visible": false,
+                                  "x": 0,
+                                  "y": 0,
+                                  "w": 199,
+                                  "h": 37,
+                                  "component": "Component 224",
+                                  "componentId": "5:1653",
+                                  "variant": {
+                                    "Property 1": "Group 2610178"
+                                  },
+                                  "props": {
+                                    "Property 1": "Group 2610178"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "I5:39828;1270:12376;1270:12031",
+                                      "name": "Normal",
+                                      "type": "GROUP",
+                                      "x": 0,
+                                      "y": 0,
+                                      "w": 199,
+                                      "h": 37,
+                                      "children": [
+                                        {
+                                          "id": "I5:39828;1270:12376;1270:12032",
+                                          "name": "Rectangle",
+                                          "type": "RECTANGLE",
+                                          "x": 0,
+                                          "y": 0,
+                                          "w": 199,
+                                          "h": 37,
+                                          "fill": [
+                                            "#ffffff"
+                                          ],
+                                          "stroke": [
+                                            "#a8c9e580"
+                                          ],
+                                          "strokeWidth": 1,
+                                          "radius": 8
+                                        },
+                                        {
+                                          "id": "I5:39828;1270:12376;1270:12033",
+                                          "name": "Group 791",
+                                          "type": "GROUP",
+                                          "x": 170.5,
+                                          "y": 11,
+                                          "w": 15.38,
+                                          "h": 15.38,
+                                          "children": [
+                                            {
+                                              "id": "I5:39828;1270:12376;1270:12034",
+                                              "name": "Ellipse 4",
+                                              "type": "ELLIPSE",
+                                              "visible": false,
+                                              "x": 165.22,
+                                              "y": 5.72,
+                                              "w": 26.38,
+                                              "h": 26.38,
+                                              "fill": [
+                                                "#39a1d1"
+                                              ]
+                                            },
+                                            {
+                                              "id": "I5:39828;1270:12376;1270:12035",
+                                              "name": "Vector",
+                                              "type": "VECTOR",
+                                              "x": 170.5,
+                                              "y": 11,
+                                              "w": 15.38,
+                                              "h": 15.38,
+                                              "fill": [
+                                                "#008be2"
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "I5:39828;1270:12376;1270:12036",
+                                          "name": "|",
+                                          "type": "TEXT",
+                                          "x": 14.8,
+                                          "y": 6.04,
+                                          "w": 4,
+                                          "h": 24,
+                                          "fill": [
+                                            "#008be2"
+                                          ],
+                                          "text": {
+                                            "chars": "|",
+                                            "family": "Roboto",
+                                            "style": "Regular",
+                                            "size": 15,
+                                            "lineHeight": 24,
+                                            "align": "left",
+                                            "valign": "center",
+                                            "autoResize": "WIDTH_AND_HEIGHT"
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I5:39828;1270:12377",
+                                  "name": "Component 226",
+                                  "type": "INSTANCE",
+                                  "x": 157,
+                                  "y": 0,
+                                  "w": 42,
+                                  "h": 37,
+                                  "component": "Component 224",
+                                  "componentId": "5:1660",
+                                  "variant": {
+                                    "Property 1": "Group 791"
+                                  },
+                                  "props": {
+                                    "Property 1": "Group 791"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "I5:39828;1270:12377;1270:12046",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "x": 13.08,
+                                      "y": 11.01,
+                                      "w": 15.47,
+                                      "h": 15.4,
+                                      "fill": [
+                                        "#008be2"
+                                      ]
+                                    },
+                                    {
+                                      "id": "I5:39828;1270:12377;1270:12041",
+                                      "name": "Group 2005",
+                                      "type": "GROUP",
+                                      "x": 0,
+                                      "y": 0,
+                                      "w": 42,
+                                      "h": 37,
+                                      "children": [
+                                        {
+                                          "id": "I5:39828;1270:12377;1270:12045",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "x": 0,
+                                          "y": 0,
+                                          "w": 42,
+                                          "h": 37,
+                                          "stroke": [
+                                            "#b3d2e2"
+                                          ],
+                                          "strokeWidth": 1
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "5:39829",
+                          "name": "Frame 825",
+                          "type": "FRAME",
+                          "x": 50,
+                          "y": 0.5,
+                          "w": 144,
+                          "h": 39,
+                          "fill": [
+                            "#039bdc"
+                          ],
+                          "radius": 50,
+                          "layout": {
+                            "dir": "row",
+                            "gap": 8,
+                            "padding": [
+                              10,
+                              24,
+                              10,
+                              24
+                            ],
+                            "align": "MIN",
+                            "cross": "MIN",
+                            "sizing": [
+                              "AUTO",
+                              "AUTO"
+                            ]
+                          },
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "children": [
+                            {
+                              "id": "5:39830",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 24,
+                              "y": 10,
+                              "w": 19,
+                              "h": 19,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ]
+                            },
+                            {
+                              "id": "5:39831",
+                              "name": "Create User",
+                              "type": "TEXT",
+                              "x": 51,
+                              "y": 10,
+                              "w": 69,
+                              "h": 19,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "sizing": [
+                                "FIXED",
+                                "FIXED"
+                              ],
+                              "text": {
+                                "chars": "Create User",
+                                "family": "Roboto",
+                                "style": "SemiBold",
+                                "size": 13,
+                                "lineHeight": 17.8,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "5:39832",
+                          "name": "Group 2609055",
+                          "type": "GROUP",
+                          "x": 202,
+                          "y": 0,
+                          "w": 214.06,
+                          "h": 40,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "5:39833",
+                              "name": "container",
+                              "type": "FRAME",
+                              "x": 202,
+                              "y": 0,
+                              "w": 107.55,
+                              "h": 40,
+                              "fill": [
+                                "#039bdc"
+                              ],
+                              "radius": [
+                                100,
+                                0,
+                                0,
+                                100
+                              ],
+                              "clip": true,
+                              "children": [
+                                {
+                                  "id": "5:39834",
+                                  "name": "state-layer",
+                                  "type": "FRAME",
+                                  "x": 8.06,
+                                  "y": 3,
+                                  "w": 91.98,
+                                  "h": 34.21,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 8,
+                                    "padding": [
+                                      10,
+                                      12,
+                                      10,
+                                      12
+                                    ],
+                                    "align": "CENTER",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "FIXED",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "constraints": {
+                                    "h": "MIN",
+                                    "v": "MIN"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "5:39835",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "x": 12.26,
+                                      "y": 9.31,
+                                      "w": 16.47,
+                                      "h": 15.6,
+                                      "fill": [
+                                        "#ffffff"
+                                      ],
+                                      "sizing": [
+                                        "FIXED",
+                                        "FIXED"
+                                      ]
+                                    },
+                                    {
+                                      "id": "5:39836",
+                                      "name": "label-text",
+                                      "type": "TEXT",
+                                      "x": 36.72,
+                                      "y": 7.11,
+                                      "w": 43,
+                                      "h": 20,
+                                      "fill": [
+                                        "#ffffff"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "Tables",
+                                        "segments": [
+                                          {
+                                            "chars": "Tables",
+                                            "family": "Noto Sans",
+                                            "style": "Medium",
+                                            "size": 14,
+                                            "color": "#ffffff"
+                                          }
+                                        ],
+                                        "align": "center",
+                                        "valign": "center",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "5:39837",
+                              "name": "container",
+                              "type": "FRAME",
+                              "x": 308.51,
+                              "y": 0,
+                              "w": 107.55,
+                              "h": 40,
+                              "stroke": [
+                                "#c4dbee"
+                              ],
+                              "strokeWidth": 1,
+                              "radius": [
+                                0,
+                                100,
+                                100,
+                                0
+                              ],
+                              "clip": true,
+                              "children": [
+                                {
+                                  "id": "5:39838",
+                                  "name": "state-layer",
+                                  "type": "FRAME",
+                                  "x": 7.55,
+                                  "y": 3,
+                                  "w": 91.98,
+                                  "h": 34.21,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 8,
+                                    "padding": [
+                                      10,
+                                      12,
+                                      10,
+                                      12
+                                    ],
+                                    "align": "CENTER",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "FIXED",
+                                      "FIXED"
+                                    ]
+                                  },
+                                  "constraints": {
+                                    "h": "MIN",
+                                    "v": "MIN"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "5:39839",
+                                      "name": "Group 823",
+                                      "type": "GROUP",
+                                      "x": 9.09,
+                                      "y": 6.71,
+                                      "w": 20.8,
+                                      "h": 20.8,
+                                      "sizing": [
+                                        "FIXED",
+                                        "FIXED"
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "5:39840",
+                                          "name": "Frame",
+                                          "type": "FRAME",
+                                          "x": 9.09,
+                                          "y": 6.71,
+                                          "w": 20.8,
+                                          "h": 20.8,
+                                          "fill": [
+                                            {
+                                              "visible": false,
+                                              "type": "SOLID"
+                                            }
+                                          ],
+                                          "clip": true,
+                                          "children": [
+                                            {
+                                              "id": "5:39841",
+                                              "name": "Vector",
+                                              "type": "VECTOR",
+                                              "x": 0.87,
+                                              "y": 5.2,
+                                              "w": 19.07,
+                                              "h": 10.4,
+                                              "fill": [
+                                                "#000000"
+                                              ],
+                                              "constraints": {
+                                                "h": "SCALE",
+                                                "v": "SCALE"
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "5:39842",
+                                      "name": "label-text",
+                                      "type": "TEXT",
+                                      "x": 37.89,
+                                      "y": 7.11,
+                                      "w": 45,
+                                      "h": 20,
+                                      "fill": [
+                                        "#000000"
+                                      ],
+                                      "sizing": [
+                                        "HUG",
+                                        "HUG"
+                                      ],
+                                      "text": {
+                                        "chars": "Charts",
+                                        "segments": [
+                                          {
+                                            "chars": "Charts",
+                                            "family": "Noto Sans",
+                                            "style": "Medium",
+                                            "size": 14,
+                                            "color": "#000000"
+                                          }
+                                        ],
+                                        "align": "center",
+                                        "valign": "center",
+                                        "autoResize": "WIDTH_AND_HEIGHT"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "5:39843",
+                          "name": "Group 2474/Product/Group 2609178",
+                          "type": "INSTANCE",
+                          "x": 424.06,
+                          "y": 1,
+                          "w": 38,
+                          "h": 38,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "component": "Group 2474/Product/Group 2609178",
+                          "componentId": "5:58740",
+                          "children": [
+                            {
+                              "id": "I5:39843;5:58741",
+                              "name": "Rectangle 847",
+                              "type": "RECTANGLE",
+                              "x": 0,
+                              "y": 0,
+                              "w": 38,
+                              "h": 38,
+                              "stroke": [
+                                "#a9c9e5"
+                              ],
+                              "strokeWidth": 1,
+                              "radius": 8
+                            },
+                            {
+                              "id": "I5:39843;5:58742",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 10.27,
+                              "y": 11.3,
+                              "w": 16.43,
+                              "h": 15.41,
+                              "fill": [
+                                "#008be2"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "5:39844",
+                  "name": "Group 2609764",
+                  "type": "GROUP",
+                  "x": 55,
+                  "y": 107,
+                  "w": 132,
+                  "h": 29,
+                  "children": [
+                    {
+                      "id": "5:39845",
+                      "name": "User Manager",
+                      "type": "TEXT",
+                      "x": 55,
+                      "y": 107,
+                      "w": 132,
+                      "h": 12,
+                      "fill": [
+                        "#231f20"
+                      ],
+                      "text": {
+                        "chars": "User Manager",
+                        "family": "Noto Sans",
+                        "style": "Bold",
+                        "size": 18,
+                        "lineHeight": "auto",
+                        "align": "left",
+                        "valign": "center",
+                        "autoResize": "NONE"
+                      }
+                    },
+                    {
+                      "id": "5:39846",
+                      "name": "Total 33 Records",
+                      "type": "TEXT",
+                      "x": 57,
+                      "y": 127,
+                      "w": 108,
+                      "h": 9,
+                      "fill": [
+                        "#9e9e9e"
+                      ],
+                      "text": {
+                        "chars": "Total 33 Records",
+                        "family": "Noto Sans",
+                        "style": "Light",
+                        "size": 14,
+                        "lineHeight": "auto",
+                        "align": "left",
+                        "valign": "center",
+                        "autoResize": "NONE"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5:39847",
+          "name": "Group 2609734",
+          "type": "GROUP",
+          "x": 52,
+          "y": 161,
+          "w": 1121.35,
+          "h": 373.23,
+          "children": [
+            {
+              "id": "5:39848",
+              "name": "Group 2609729",
+              "type": "GROUP",
+              "x": 52,
+              "y": 161,
+              "w": 1120.84,
+              "h": 315,
+              "children": [
+                {
+                  "id": "5:39849",
+                  "name": "Group 22",
+                  "type": "GROUP",
+                  "x": 52,
+                  "y": 161,
+                  "w": 1120.84,
+                  "h": 315,
+                  "children": [
+                    {
+                      "id": "5:39850",
+                      "name": "Line 4",
+                      "type": "LINE",
+                      "x": 52,
+                      "y": 206,
+                      "w": 1120.84,
+                      "h": 0,
+                      "rotation": 0,
+                      "stroke": [
+                        "#eeeeee"
+                      ],
+                      "strokeWidth": 1,
+                      "strokeAlign": "CENTER"
+                    },
+                    {
+                      "id": "5:39851",
+                      "name": "Line 5",
+                      "type": "LINE",
+                      "x": 54.48,
+                      "y": 278.68,
+                      "w": 1117.61,
+                      "h": 0,
+                      "stroke": [
+                        "#eeeeee"
+                      ],
+                      "strokeWidth": 1,
+                      "strokeAlign": "CENTER"
+                    },
+                    {
+                      "id": "5:39852",
+                      "name": "Line 6",
+                      "type": "LINE",
+                      "x": 54.48,
+                      "y": 351.42,
+                      "w": 1117.61,
+                      "h": 0,
+                      "stroke": [
+                        "#eeeeee"
+                      ],
+                      "strokeWidth": 1,
+                      "strokeAlign": "CENTER"
+                    },
+                    {
+                      "id": "5:39853",
+                      "name": "Line 7",
+                      "type": "LINE",
+                      "x": 54.48,
+                      "y": 424.16,
+                      "w": 1117.61,
+                      "h": 0,
+                      "stroke": [
+                        "#eeeeee"
+                      ],
+                      "strokeWidth": 1,
+                      "strokeAlign": "CENTER"
+                    },
+                    {
+                      "id": "5:39854",
+                      "name": "Frame 2609709",
+                      "type": "FRAME",
+                      "x": 54.99,
+                      "y": 161,
+                      "w": 1116.85,
+                      "h": 315,
+                      "clip": true,
+                      "layout": {
+                        "dir": "row",
+                        "gap": 33,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "SPACE_BETWEEN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "FIXED",
+                          "AUTO"
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "5:39855",
+                          "name": "Group 2609667",
+                          "type": "GROUP",
+                          "x": 0,
+                          "y": 0,
+                          "w": 112.01,
+                          "h": 305.32,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "5:39856",
+                              "name": "Address",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 0,
+                              "w": 46,
+                              "h": 30,
+                              "fill": [
+                                "#7e92a2"
+                              ],
+                              "text": {
+                                "chars": "Name",
+                                "family": "Noto Sans",
+                                "style": "Medium",
+                                "size": 16,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39857",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 0.03,
+                              "y": 72.58,
+                              "w": 42,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "Apollo ",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            },
+                            {
+                              "id": "5:39858",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 0.01,
+                              "y": 145.32,
+                              "w": 46,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "Ardra",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            },
+                            {
+                              "id": "5:39859",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 0.01,
+                              "y": 218.32,
+                              "w": 103,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "Utpala Bordoloi",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            },
+                            {
+                              "id": "5:39860",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 0.01,
+                              "y": 291.32,
+                              "w": 112,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "Shakhi Talukder",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "5:39861",
+                          "name": "Group 2609656",
+                          "type": "GROUP",
+                          "x": 138.82,
+                          "y": 0,
+                          "w": 185.84,
+                          "h": 315,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "5:39862",
+                              "name": "Contact Details",
+                              "type": "TEXT",
+                              "x": 139.87,
+                              "y": 0,
+                              "w": 117,
+                              "h": 30,
+                              "fill": [
+                                "#7e92a2"
+                              ],
+                              "text": {
+                                "chars": "Contact Details",
+                                "family": "Noto Sans",
+                                "style": "Medium",
+                                "size": 16,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39863",
+                              "name": "Phone Cell",
+                              "type": "FRAME",
+                              "x": 139.35,
+                              "y": 62,
+                              "w": 184,
+                              "h": 33,
+                              "children": [
+                                {
+                                  "id": "5:39864",
+                                  "name": "Frame 2609523",
+                                  "type": "FRAME",
+                                  "x": 0.35,
+                                  "y": -6.05,
+                                  "w": 191.79,
+                                  "h": 44.64,
+                                  "constraints": {
+                                    "h": "MIN",
+                                    "v": "MIN"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "5:39865",
+                                      "name": "Group 857",
+                                      "type": "GROUP",
+                                      "x": 0.65,
+                                      "y": 1.05,
+                                      "w": 191.14,
+                                      "h": 42.17,
+                                      "children": [
+                                        {
+                                          "id": "5:39866",
+                                          "name": "Group 843",
+                                          "type": "GROUP",
+                                          "x": 0.65,
+                                          "y": 1.05,
+                                          "w": 191.14,
+                                          "h": 42.17,
+                                          "children": [
+                                            {
+                                              "id": "5:39867",
+                                              "name": "Group 2609109",
+                                              "type": "GROUP",
+                                              "x": 0.65,
+                                              "y": 1.05,
+                                              "w": 191.14,
+                                              "h": 42.17,
+                                              "children": [
+                                                {
+                                                  "id": "5:39868",
+                                                  "name": "Group 842",
+                                                  "type": "GROUP",
+                                                  "x": 0.65,
+                                                  "y": 1.05,
+                                                  "w": 191.14,
+                                                  "h": 18,
+                                                  "children": [
+                                                    {
+                                                      "id": "5:39869",
+                                                      "name": "Group 2609107",
+                                                      "type": "GROUP",
+                                                      "x": 0.65,
+                                                      "y": 1.05,
+                                                      "w": 191.14,
+                                                      "h": 18,
+                                                      "children": [
+                                                        {
+                                                          "id": "5:39870",
+                                                          "name": "vuesax/linear/directbox-notif",
+                                                          "type": "INSTANCE",
+                                                          "x": 0.65,
+                                                          "y": 1.05,
+                                                          "w": 18,
+                                                          "h": 18,
+                                                          "component": "vuesax/linear/directbox-notif",
+                                                          "componentId": "5:2952",
+                                                          "childCount": 1
+                                                        },
+                                                        {
+                                                          "id": "5:39871",
+                                                          "name": "rahiv61204@v2ssr.com",
+                                                          "type": "TEXT",
+                                                          "x": 26.79,
+                                                          "y": 1.1,
+                                                          "w": 165,
+                                                          "h": 17.6,
+                                                          "fill": [
+                                                            "#000000"
+                                                          ],
+                                                          "text": {
+                                                            "chars": "rahiv61204@v2ssr.com",
+                                                            "family": "Noto Sans",
+                                                            "style": "Regular",
+                                                            "size": 14,
+                                                            "lineHeight": 20.41,
+                                                            "align": "left",
+                                                            "valign": "center",
+                                                            "autoResize": "NONE"
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "id": "5:39872",
+                                                  "name": "Group 2609108",
+                                                  "type": "GROUP",
+                                                  "x": 0.65,
+                                                  "y": 24.05,
+                                                  "w": 115.07,
+                                                  "h": 19.17,
+                                                  "children": [
+                                                    {
+                                                      "id": "5:39873",
+                                                      "name": "vuesax/linear/call",
+                                                      "type": "INSTANCE",
+                                                      "x": 0.65,
+                                                      "y": 24.05,
+                                                      "w": 18,
+                                                      "h": 18,
+                                                      "component": "vuesax/linear/call",
+                                                      "componentId": "5:2960",
+                                                      "children": [
+                                                        {
+                                                          "id": "I5:39873;28:12015",
+                                                          "name": "vuesax/linear/call",
+                                                          "type": "GROUP",
+                                                          "x": 0,
+                                                          "y": 0,
+                                                          "w": 18,
+                                                          "h": 18,
+                                                          "childCount": 1
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "id": "5:39874",
+                                                      "name": "1215454565",
+                                                      "type": "TEXT",
+                                                      "x": 26.79,
+                                                      "y": 25.62,
+                                                      "w": 88.93,
+                                                      "h": 17.6,
+                                                      "fill": [
+                                                        "#000000"
+                                                      ],
+                                                      "text": {
+                                                        "chars": "1215454565",
+                                                        "family": "Noto Sans",
+                                                        "style": "Regular",
+                                                        "size": 14,
+                                                        "lineHeight": 20.41,
+                                                        "align": "left",
+                                                        "valign": "center",
+                                                        "autoResize": "NONE"
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "5:39875",
+                              "name": "Phone Cell",
+                              "type": "FRAME",
+                              "x": 140.66,
+                              "y": 138,
+                              "w": 184,
+                              "h": 33,
+                              "children": [
+                                {
+                                  "id": "5:39876",
+                                  "name": "Frame 2609523",
+                                  "type": "FRAME",
+                                  "x": 0.35,
+                                  "y": -6.05,
+                                  "w": 191.79,
+                                  "h": 44.64,
+                                  "constraints": {
+                                    "h": "MIN",
+                                    "v": "MIN"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "5:39877",
+                                      "name": "Group 857",
+                                      "type": "GROUP",
+                                      "x": 0.65,
+                                      "y": 1.05,
+                                      "w": 191.14,
+                                      "h": 42.17,
+                                      "children": [
+                                        {
+                                          "id": "5:39878",
+                                          "name": "Group 843",
+                                          "type": "GROUP",
+                                          "x": 0.65,
+                                          "y": 1.05,
+                                          "w": 191.14,
+                                          "h": 42.17,
+                                          "children": [
+                                            {
+                                              "id": "5:39879",
+                                              "name": "Group 2609109",
+                                              "type": "GROUP",
+                                              "x": 0.65,
+                                              "y": 1.05,
+                                              "w": 191.14,
+                                              "h": 42.17,
+                                              "children": [
+                                                {
+                                                  "id": "5:39880",
+                                                  "name": "Group 842",
+                                                  "type": "GROUP",
+                                                  "x": 0.65,
+                                                  "y": 1.05,
+                                                  "w": 191.14,
+                                                  "h": 18,
+                                                  "children": [
+                                                    {
+                                                      "id": "5:39881",
+                                                      "name": "Group 2609107",
+                                                      "type": "GROUP",
+                                                      "x": 0.65,
+                                                      "y": 1.05,
+                                                      "w": 191.14,
+                                                      "h": 18,
+                                                      "children": [
+                                                        {
+                                                          "id": "5:39882",
+                                                          "name": "vuesax/linear/directbox-notif",
+                                                          "type": "INSTANCE",
+                                                          "x": 0.65,
+                                                          "y": 1.05,
+                                                          "w": 18,
+                                                          "h": 18,
+                                                          "component": "vuesax/linear/directbox-notif",
+                                                          "componentId": "5:2952",
+                                                          "childCount": 1
+                                                        },
+                                                        {
+                                                          "id": "5:39883",
+                                                          "name": "rahiv61204@v2ssr.com",
+                                                          "type": "TEXT",
+                                                          "x": 26.79,
+                                                          "y": 1.1,
+                                                          "w": 165,
+                                                          "h": 17.6,
+                                                          "fill": [
+                                                            "#000000"
+                                                          ],
+                                                          "text": {
+                                                            "chars": "rahiv61204@v2ssr.com",
+                                                            "family": "Noto Sans",
+                                                            "style": "Regular",
+                                                            "size": 14,
+                                                            "lineHeight": 20.41,
+                                                            "align": "left",
+                                                            "valign": "center",
+                                                            "autoResize": "NONE"
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "id": "5:39884",
+                                                  "name": "Group 2609108",
+                                                  "type": "GROUP",
+                                                  "x": 0.65,
+                                                  "y": 24.05,
+                                                  "w": 115.07,
+                                                  "h": 19.17,
+                                                  "children": [
+                                                    {
+                                                      "id": "5:39885",
+                                                      "name": "vuesax/linear/call",
+                                                      "type": "INSTANCE",
+                                                      "x": 0.65,
+                                                      "y": 24.05,
+                                                      "w": 18,
+                                                      "h": 18,
+                                                      "component": "vuesax/linear/call",
+                                                      "componentId": "5:2960",
+                                                      "children": [
+                                                        {
+                                                          "id": "I5:39885;28:12015",
+                                                          "name": "vuesax/linear/call",
+                                                          "type": "GROUP",
+                                                          "x": 0,
+                                                          "y": 0,
+                                                          "w": 18,
+                                                          "h": 18,
+                                                          "childCount": 1
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "id": "5:39886",
+                                                      "name": "1215454565",
+                                                      "type": "TEXT",
+                                                      "x": 26.79,
+                                                      "y": 25.62,
+                                                      "w": 88.93,
+                                                      "h": 17.6,
+                                                      "fill": [
+                                                        "#000000"
+                                                      ],
+                                                      "text": {
+                                                        "chars": "1215454565",
+                                                        "family": "Noto Sans",
+                                                        "style": "Regular",
+                                                        "size": 14,
+                                                        "lineHeight": 20.41,
+                                                        "align": "left",
+                                                        "valign": "center",
+                                                        "autoResize": "NONE"
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "5:39887",
+                              "name": "Phone Cell",
+                              "type": "FRAME",
+                              "x": 138.82,
+                              "y": 208,
+                              "w": 184,
+                              "h": 33,
+                              "children": [
+                                {
+                                  "id": "5:39888",
+                                  "name": "Frame 2609523",
+                                  "type": "FRAME",
+                                  "x": 0.35,
+                                  "y": -6.05,
+                                  "w": 191.79,
+                                  "h": 44.64,
+                                  "constraints": {
+                                    "h": "MIN",
+                                    "v": "MIN"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "5:39889",
+                                      "name": "Group 857",
+                                      "type": "GROUP",
+                                      "x": 0.65,
+                                      "y": 1.05,
+                                      "w": 191.14,
+                                      "h": 42.17,
+                                      "children": [
+                                        {
+                                          "id": "5:39890",
+                                          "name": "Group 843",
+                                          "type": "GROUP",
+                                          "x": 0.65,
+                                          "y": 1.05,
+                                          "w": 191.14,
+                                          "h": 42.17,
+                                          "children": [
+                                            {
+                                              "id": "5:39891",
+                                              "name": "Group 2609109",
+                                              "type": "GROUP",
+                                              "x": 0.65,
+                                              "y": 1.05,
+                                              "w": 191.14,
+                                              "h": 42.17,
+                                              "children": [
+                                                {
+                                                  "id": "5:39892",
+                                                  "name": "Group 842",
+                                                  "type": "GROUP",
+                                                  "x": 0.65,
+                                                  "y": 1.05,
+                                                  "w": 191.14,
+                                                  "h": 18,
+                                                  "children": [
+                                                    {
+                                                      "id": "5:39893",
+                                                      "name": "Group 2609107",
+                                                      "type": "GROUP",
+                                                      "x": 0.65,
+                                                      "y": 1.05,
+                                                      "w": 191.14,
+                                                      "h": 18,
+                                                      "children": [
+                                                        {
+                                                          "id": "5:39894",
+                                                          "name": "vuesax/linear/directbox-notif",
+                                                          "type": "INSTANCE",
+                                                          "x": 0.65,
+                                                          "y": 1.05,
+                                                          "w": 18,
+                                                          "h": 18,
+                                                          "component": "vuesax/linear/directbox-notif",
+                                                          "componentId": "5:2952",
+                                                          "childCount": 1
+                                                        },
+                                                        {
+                                                          "id": "5:39895",
+                                                          "name": "rahiv61204@v2ssr.com",
+                                                          "type": "TEXT",
+                                                          "x": 26.79,
+                                                          "y": 1.1,
+                                                          "w": 165,
+                                                          "h": 17.6,
+                                                          "fill": [
+                                                            "#000000"
+                                                          ],
+                                                          "text": {
+                                                            "chars": "rahiv61204@v2ssr.com",
+                                                            "family": "Noto Sans",
+                                                            "style": "Regular",
+                                                            "size": 14,
+                                                            "lineHeight": 20.41,
+                                                            "align": "left",
+                                                            "valign": "center",
+                                                            "autoResize": "NONE"
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "id": "5:39896",
+                                                  "name": "Group 2609108",
+                                                  "type": "GROUP",
+                                                  "x": 0.65,
+                                                  "y": 24.05,
+                                                  "w": 115.07,
+                                                  "h": 19.17,
+                                                  "children": [
+                                                    {
+                                                      "id": "5:39897",
+                                                      "name": "vuesax/linear/call",
+                                                      "type": "INSTANCE",
+                                                      "x": 0.65,
+                                                      "y": 24.05,
+                                                      "w": 18,
+                                                      "h": 18,
+                                                      "component": "vuesax/linear/call",
+                                                      "componentId": "5:2960",
+                                                      "children": [
+                                                        {
+                                                          "id": "I5:39897;28:12015",
+                                                          "name": "vuesax/linear/call",
+                                                          "type": "GROUP",
+                                                          "x": 0,
+                                                          "y": 0,
+                                                          "w": 18,
+                                                          "h": 18,
+                                                          "childCount": 1
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "id": "5:39898",
+                                                      "name": "1215454565",
+                                                      "type": "TEXT",
+                                                      "x": 26.79,
+                                                      "y": 25.62,
+                                                      "w": 88.93,
+                                                      "h": 17.6,
+                                                      "fill": [
+                                                        "#000000"
+                                                      ],
+                                                      "text": {
+                                                        "chars": "1215454565",
+                                                        "family": "Noto Sans",
+                                                        "style": "Regular",
+                                                        "size": 14,
+                                                        "lineHeight": 20.41,
+                                                        "align": "left",
+                                                        "valign": "center",
+                                                        "autoResize": "NONE"
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "5:39899",
+                              "name": "Phone Cell",
+                              "type": "FRAME",
+                              "x": 140.56,
+                              "y": 282,
+                              "w": 184,
+                              "h": 33,
+                              "children": [
+                                {
+                                  "id": "5:39900",
+                                  "name": "Frame 2609523",
+                                  "type": "FRAME",
+                                  "x": 0.35,
+                                  "y": -6.05,
+                                  "w": 191.79,
+                                  "h": 44.64,
+                                  "constraints": {
+                                    "h": "MIN",
+                                    "v": "MIN"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "5:39901",
+                                      "name": "Group 857",
+                                      "type": "GROUP",
+                                      "x": 0.65,
+                                      "y": 1.05,
+                                      "w": 191.14,
+                                      "h": 42.17,
+                                      "children": [
+                                        {
+                                          "id": "5:39902",
+                                          "name": "Group 843",
+                                          "type": "GROUP",
+                                          "x": 0.65,
+                                          "y": 1.05,
+                                          "w": 191.14,
+                                          "h": 42.17,
+                                          "children": [
+                                            {
+                                              "id": "5:39903",
+                                              "name": "Group 2609109",
+                                              "type": "GROUP",
+                                              "x": 0.65,
+                                              "y": 1.05,
+                                              "w": 191.14,
+                                              "h": 42.17,
+                                              "children": [
+                                                {
+                                                  "id": "5:39904",
+                                                  "name": "Group 842",
+                                                  "type": "GROUP",
+                                                  "x": 0.65,
+                                                  "y": 1.05,
+                                                  "w": 191.14,
+                                                  "h": 18,
+                                                  "children": [
+                                                    {
+                                                      "id": "5:39905",
+                                                      "name": "Group 2609107",
+                                                      "type": "GROUP",
+                                                      "x": 0.65,
+                                                      "y": 1.05,
+                                                      "w": 191.14,
+                                                      "h": 18,
+                                                      "children": [
+                                                        {
+                                                          "id": "5:39906",
+                                                          "name": "vuesax/linear/directbox-notif",
+                                                          "type": "INSTANCE",
+                                                          "x": 0.65,
+                                                          "y": 1.05,
+                                                          "w": 18,
+                                                          "h": 18,
+                                                          "component": "vuesax/linear/directbox-notif",
+                                                          "componentId": "5:2952",
+                                                          "childCount": 1
+                                                        },
+                                                        {
+                                                          "id": "5:39907",
+                                                          "name": "rahiv61204@v2ssr.com",
+                                                          "type": "TEXT",
+                                                          "x": 26.79,
+                                                          "y": 1.1,
+                                                          "w": 165,
+                                                          "h": 17.6,
+                                                          "fill": [
+                                                            "#000000"
+                                                          ],
+                                                          "text": {
+                                                            "chars": "rahiv61204@v2ssr.com",
+                                                            "family": "Noto Sans",
+                                                            "style": "Regular",
+                                                            "size": 14,
+                                                            "lineHeight": 20.41,
+                                                            "align": "left",
+                                                            "valign": "center",
+                                                            "autoResize": "NONE"
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "id": "5:39908",
+                                                  "name": "Group 2609108",
+                                                  "type": "GROUP",
+                                                  "x": 0.65,
+                                                  "y": 24.05,
+                                                  "w": 115.07,
+                                                  "h": 19.17,
+                                                  "children": [
+                                                    {
+                                                      "id": "5:39909",
+                                                      "name": "vuesax/linear/call",
+                                                      "type": "INSTANCE",
+                                                      "x": 0.65,
+                                                      "y": 24.05,
+                                                      "w": 18,
+                                                      "h": 18,
+                                                      "component": "vuesax/linear/call",
+                                                      "componentId": "5:2960",
+                                                      "children": [
+                                                        {
+                                                          "id": "I5:39909;28:12015",
+                                                          "name": "vuesax/linear/call",
+                                                          "type": "GROUP",
+                                                          "x": 0,
+                                                          "y": 0,
+                                                          "w": 18,
+                                                          "h": 18,
+                                                          "childCount": 1
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "id": "5:39910",
+                                                      "name": "1215454565",
+                                                      "type": "TEXT",
+                                                      "x": 26.79,
+                                                      "y": 25.62,
+                                                      "w": 88.93,
+                                                      "h": 17.6,
+                                                      "fill": [
+                                                        "#000000"
+                                                      ],
+                                                      "text": {
+                                                        "chars": "1215454565",
+                                                        "family": "Noto Sans",
+                                                        "style": "Regular",
+                                                        "size": 14,
+                                                        "lineHeight": 20.41,
+                                                        "align": "left",
+                                                        "valign": "center",
+                                                        "autoResize": "NONE"
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "5:39911",
+                          "name": "Group 2609661",
+                          "type": "GROUP",
+                          "x": 351.47,
+                          "y": 0,
+                          "w": 86,
+                          "h": 313,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "5:39912",
+                              "name": "User Role",
+                              "type": "TEXT",
+                              "x": 357.47,
+                              "y": 0,
+                              "w": 74,
+                              "h": 30,
+                              "fill": [
+                                "#7e92a2"
+                              ],
+                              "text": {
+                                "chars": "User Role",
+                                "family": "Noto Sans",
+                                "style": "Medium",
+                                "size": 16,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39913",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 391.47,
+                              "y": 10,
+                              "w": 7,
+                              "h": 10,
+                              "fill": [
+                                "#7e92a2"
+                              ]
+                            },
+                            {
+                              "id": "5:39914",
+                              "name": "Email",
+                              "type": "TEXT",
+                              "x": 351.47,
+                              "y": 63,
+                              "w": 86,
+                              "h": 30,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "Super Admin",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39915",
+                              "name": "Email",
+                              "type": "TEXT",
+                              "x": 351.47,
+                              "y": 139,
+                              "w": 86,
+                              "h": 30,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "Super Admin",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39916",
+                              "name": "Email",
+                              "type": "TEXT",
+                              "x": 363.47,
+                              "y": 209,
+                              "w": 63,
+                              "h": 30,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "Publisher",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39917",
+                              "name": "Email",
+                              "type": "TEXT",
+                              "x": 351.47,
+                              "y": 283,
+                              "w": 86,
+                              "h": 30,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "Super Admin",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "5:39918",
+                          "name": "Group 2609665",
+                          "type": "GROUP",
+                          "x": 464.29,
+                          "y": 0,
+                          "w": 141,
+                          "h": 313,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "5:39919",
+                              "name": "Institute Allocated",
+                              "type": "TEXT",
+                              "x": 464.29,
+                              "y": 0,
+                              "w": 141,
+                              "h": 30,
+                              "fill": [
+                                "#7e92a2"
+                              ],
+                              "text": {
+                                "chars": "Institute Allocated",
+                                "family": "Noto Sans",
+                                "style": "Medium",
+                                "size": 16,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39920",
+                              "name": "Email",
+                              "type": "TEXT",
+                              "x": 464.29,
+                              "y": 63,
+                              "w": 140,
+                              "h": 30,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "The Apollo University",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39921",
+                              "name": "Email",
+                              "type": "TEXT",
+                              "x": 464.29,
+                              "y": 139,
+                              "w": 140,
+                              "h": 30,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "The Apollo University",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39922",
+                              "name": "Email",
+                              "type": "TEXT",
+                              "x": 464.29,
+                              "y": 209,
+                              "w": 140,
+                              "h": 30,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "The Apollo University",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39923",
+                              "name": "Email",
+                              "type": "TEXT",
+                              "x": 464.29,
+                              "y": 283,
+                              "w": 140,
+                              "h": 30,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "The Apollo University",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "5:39924",
+                          "name": "Group 2609662",
+                          "type": "GROUP",
+                          "x": 632.1,
+                          "y": 0,
+                          "w": 148,
+                          "h": 305.32,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "5:39925",
+                              "name": "Address",
+                              "type": "TEXT",
+                              "x": 632.87,
+                              "y": 0,
+                              "w": 87,
+                              "h": 30,
+                              "fill": [
+                                "#7e92a2"
+                              ],
+                              "text": {
+                                "chars": "Created On",
+                                "family": "Noto Sans",
+                                "style": "Medium",
+                                "size": 16,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39926",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 632.1,
+                              "y": 72.32,
+                              "w": 148,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "02 May 2023 06:10 PM",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            },
+                            {
+                              "id": "5:39927",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 632.1,
+                              "y": 145.32,
+                              "w": 148,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "02 May 2023 06:10 PM",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            },
+                            {
+                              "id": "5:39928",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 632.1,
+                              "y": 218.32,
+                              "w": 148,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "02 May 2023 06:10 PM",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            },
+                            {
+                              "id": "5:39929",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 632.1,
+                              "y": 291.32,
+                              "w": 148,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "02 May 2023 06:10 PM",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "5:39930",
+                          "name": "Group 2609668",
+                          "type": "GROUP",
+                          "x": 806.91,
+                          "y": 0,
+                          "w": 148,
+                          "h": 305.32,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "5:39931",
+                              "name": "Address",
+                              "type": "TEXT",
+                              "x": 807.68,
+                              "y": 0,
+                              "w": 109,
+                              "h": 30,
+                              "fill": [
+                                "#7e92a2"
+                              ],
+                              "text": {
+                                "chars": "Last Active On",
+                                "family": "Noto Sans",
+                                "style": "Medium",
+                                "size": 16,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39932",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 806.91,
+                              "y": 72.32,
+                              "w": 148,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "02 May 2023 06:10 PM",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            },
+                            {
+                              "id": "5:39933",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 806.91,
+                              "y": 145.32,
+                              "w": 148,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "02 May 2023 06:10 PM",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            },
+                            {
+                              "id": "5:39934",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 806.91,
+                              "y": 218.32,
+                              "w": 148,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "02 May 2023 06:10 PM",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            },
+                            {
+                              "id": "5:39935",
+                              "name": "First Name",
+                              "type": "TEXT",
+                              "x": 806.91,
+                              "y": 291.32,
+                              "w": 148,
+                              "h": 14,
+                              "fill": [
+                                "#092c4c"
+                              ],
+                              "text": {
+                                "chars": "02 May 2023 06:10 PM",
+                                "family": "Noto Sans",
+                                "style": "Regular",
+                                "size": 14,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "valign": "center",
+                                "autoResize": "NONE"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "5:39936",
+                          "name": "Group 2609664",
+                          "type": "GROUP",
+                          "x": 981.73,
+                          "y": 0,
+                          "w": 59.31,
+                          "h": 308.58,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "5:39937",
+                              "name": "Status",
+                              "type": "TEXT",
+                              "x": 981.73,
+                              "y": 0,
+                              "w": 49,
+                              "h": 30,
+                              "fill": [
+                                "#7e92a2"
+                              ],
+                              "text": {
+                                "chars": "Status",
+                                "family": "Noto Sans",
+                                "style": "Medium",
+                                "size": 16,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39938",
+                              "name": "Frame 1114",
+                              "type": "FRAME",
+                              "x": 982.04,
+                              "y": 67.58,
+                              "w": 59,
+                              "h": 21,
+                              "fill": [
+                                "#cceeff"
+                              ],
+                              "radius": 100,
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 4,
+                                "padding": [
+                                  0,
+                                  10,
+                                  0,
+                                  10
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "children": [
+                                {
+                                  "id": "5:39939",
+                                  "name": "Active",
+                                  "type": "TEXT",
+                                  "x": 8.19,
+                                  "y": 0,
+                                  "w": 31,
+                                  "h": 21,
+                                  "fill": [
+                                    "#0583d2"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "text": {
+                                    "chars": "Active",
+                                    "family": "Roboto",
+                                    "style": "Regular",
+                                    "size": 11,
+                                    "lineHeight": 20.41,
+                                    "align": "left",
+                                    "valign": "center",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                },
+                                {
+                                  "id": "5:39940",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "x": 43.19,
+                                  "y": 8.59,
+                                  "w": 7.63,
+                                  "h": 3.81,
+                                  "fill": [
+                                    "#008be2"
+                                  ],
+                                  "sizing": [
+                                    "FIXED",
+                                    "FIXED"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "5:39941",
+                              "name": "Frame 1116",
+                              "type": "FRAME",
+                              "x": 982.04,
+                              "y": 143.58,
+                              "w": 59,
+                              "h": 21,
+                              "fill": [
+                                "#cceeff"
+                              ],
+                              "radius": 100,
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 4,
+                                "padding": [
+                                  0,
+                                  10,
+                                  0,
+                                  10
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "children": [
+                                {
+                                  "id": "5:39942",
+                                  "name": "Active",
+                                  "type": "TEXT",
+                                  "x": 8.19,
+                                  "y": 0,
+                                  "w": 31,
+                                  "h": 21,
+                                  "fill": [
+                                    "#0583d2"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "text": {
+                                    "chars": "Active",
+                                    "family": "Roboto",
+                                    "style": "Regular",
+                                    "size": 11,
+                                    "lineHeight": 20.41,
+                                    "align": "left",
+                                    "valign": "center",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                },
+                                {
+                                  "id": "5:39943",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "x": 43.19,
+                                  "y": 8.59,
+                                  "w": 7.63,
+                                  "h": 3.81,
+                                  "fill": [
+                                    "#008be2"
+                                  ],
+                                  "sizing": [
+                                    "FIXED",
+                                    "FIXED"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "5:39944",
+                              "name": "Frame 1115",
+                              "type": "FRAME",
+                              "x": 982.04,
+                              "y": 213.58,
+                              "w": 59,
+                              "h": 21,
+                              "fill": [
+                                "#cceeff"
+                              ],
+                              "radius": 100,
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 4,
+                                "padding": [
+                                  0,
+                                  10,
+                                  0,
+                                  10
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "children": [
+                                {
+                                  "id": "5:39945",
+                                  "name": "Active",
+                                  "type": "TEXT",
+                                  "x": 8.19,
+                                  "y": 0,
+                                  "w": 31,
+                                  "h": 21,
+                                  "fill": [
+                                    "#0583d2"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "text": {
+                                    "chars": "Active",
+                                    "family": "Roboto",
+                                    "style": "Regular",
+                                    "size": 11,
+                                    "lineHeight": 20.41,
+                                    "align": "left",
+                                    "valign": "center",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                },
+                                {
+                                  "id": "5:39946",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "x": 43.19,
+                                  "y": 8.59,
+                                  "w": 7.63,
+                                  "h": 3.81,
+                                  "fill": [
+                                    "#008be2"
+                                  ],
+                                  "sizing": [
+                                    "FIXED",
+                                    "FIXED"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "5:39947",
+                              "name": "Frame 1117",
+                              "type": "FRAME",
+                              "x": 982.04,
+                              "y": 287.58,
+                              "w": 59,
+                              "h": 21,
+                              "fill": [
+                                "#cceeff"
+                              ],
+                              "radius": 100,
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 4,
+                                "padding": [
+                                  0,
+                                  10,
+                                  0,
+                                  10
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "children": [
+                                {
+                                  "id": "5:39948",
+                                  "name": "Active",
+                                  "type": "TEXT",
+                                  "x": 8.19,
+                                  "y": 0,
+                                  "w": 31,
+                                  "h": 21,
+                                  "fill": [
+                                    "#0583d2"
+                                  ],
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "text": {
+                                    "chars": "Active",
+                                    "family": "Roboto",
+                                    "style": "Regular",
+                                    "size": 11,
+                                    "lineHeight": 20.41,
+                                    "align": "left",
+                                    "valign": "center",
+                                    "autoResize": "WIDTH_AND_HEIGHT"
+                                  }
+                                },
+                                {
+                                  "id": "5:39949",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "x": 43.19,
+                                  "y": 8.59,
+                                  "w": 7.63,
+                                  "h": 3.81,
+                                  "fill": [
+                                    "#008be2"
+                                  ],
+                                  "sizing": [
+                                    "FIXED",
+                                    "FIXED"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "5:39950",
+                          "name": "Group 2609670",
+                          "type": "GROUP",
+                          "x": 1067.85,
+                          "y": 0,
+                          "w": 49,
+                          "h": 310,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "5:39951",
+                              "name": "Action",
+                              "type": "TEXT",
+                              "x": 1067.85,
+                              "y": 0,
+                              "w": 49,
+                              "h": 30,
+                              "fill": [
+                                "#7e92a2"
+                              ],
+                              "text": {
+                                "chars": "Action",
+                                "family": "Noto Sans",
+                                "style": "Medium",
+                                "size": 16,
+                                "lineHeight": 30,
+                                "align": "left",
+                                "autoResize": "WIDTH_AND_HEIGHT"
+                              }
+                            },
+                            {
+                              "id": "5:39952",
+                              "name": "Group 2539",
+                              "type": "GROUP",
+                              "x": 1068.31,
+                              "y": 66,
+                              "w": 24,
+                              "h": 24,
+                              "children": [
+                                {
+                                  "id": "5:39953",
+                                  "name": "edit",
+                                  "type": "GROUP",
+                                  "x": 1068.31,
+                                  "y": 66,
+                                  "w": 24,
+                                  "h": 24,
+                                  "children": [
+                                    {
+                                      "id": "5:39954",
+                                      "name": "Bounding box",
+                                      "type": "RECTANGLE",
+                                      "x": 1068.31,
+                                      "y": 66,
+                                      "w": 24,
+                                      "h": 24,
+                                      "fill": [
+                                        "#000000"
+                                      ]
+                                    },
+                                    {
+                                      "id": "5:39955",
+                                      "name": "edit",
+                                      "type": "VECTOR",
+                                      "x": 1071.31,
+                                      "y": 68.75,
+                                      "w": 18.28,
+                                      "h": 18.25,
+                                      "fill": [
+                                        "#008be2"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "5:39956",
+                              "name": "Group 2538",
+                              "type": "GROUP",
+                              "x": 1068.31,
+                              "y": 142,
+                              "w": 24,
+                              "h": 24,
+                              "children": [
+                                {
+                                  "id": "5:39957",
+                                  "name": "edit",
+                                  "type": "GROUP",
+                                  "x": 1068.31,
+                                  "y": 142,
+                                  "w": 24,
+                                  "h": 24,
+                                  "children": [
+                                    {
+                                      "id": "5:39958",
+                                      "name": "Bounding box",
+                                      "type": "RECTANGLE",
+                                      "x": 1068.31,
+                                      "y": 142,
+                                      "w": 24,
+                                      "h": 24,
+                                      "fill": [
+                                        "#000000"
+                                      ]
+                                    },
+                                    {
+                                      "id": "5:39959",
+                                      "name": "edit",
+                                      "type": "VECTOR",
+                                      "x": 1071.31,
+                                      "y": 144.75,
+                                      "w": 18.28,
+                                      "h": 18.25,
+                                      "fill": [
+                                        "#008be2"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "5:39960",
+                              "name": "Group 2540",
+                              "type": "GROUP",
+                              "x": 1068.31,
+                              "y": 212,
+                              "w": 24,
+                              "h": 24,
+                              "children": [
+                                {
+                                  "id": "5:39961",
+                                  "name": "edit",
+                                  "type": "GROUP",
+                                  "x": 1068.31,
+                                  "y": 212,
+                                  "w": 24,
+                                  "h": 24,
+                                  "children": [
+                                    {
+                                      "id": "5:39962",
+                                      "name": "Bounding box",
+                                      "type": "RECTANGLE",
+                                      "x": 1068.31,
+                                      "y": 212,
+                                      "w": 24,
+                                      "h": 24,
+                                      "fill": [
+                                        "#000000"
+                                      ]
+                                    },
+                                    {
+                                      "id": "5:39963",
+                                      "name": "edit",
+                                      "type": "VECTOR",
+                                      "x": 1071.31,
+                                      "y": 214.75,
+                                      "w": 18.28,
+                                      "h": 18.25,
+                                      "fill": [
+                                        "#008be2"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "5:39964",
+                              "name": "Group 2537",
+                              "type": "GROUP",
+                              "x": 1068.31,
+                              "y": 286,
+                              "w": 24,
+                              "h": 24,
+                              "children": [
+                                {
+                                  "id": "5:39965",
+                                  "name": "edit",
+                                  "type": "GROUP",
+                                  "x": 1068.31,
+                                  "y": 286,
+                                  "w": 24,
+                                  "h": 24,
+                                  "children": [
+                                    {
+                                      "id": "5:39966",
+                                      "name": "Bounding box",
+                                      "type": "RECTANGLE",
+                                      "x": 1068.31,
+                                      "y": 286,
+                                      "w": 24,
+                                      "h": 24,
+                                      "fill": [
+                                        "#000000"
+                                      ]
+                                    },
+                                    {
+                                      "id": "5:39967",
+                                      "name": "edit",
+                                      "type": "VECTOR",
+                                      "x": 1071.31,
+                                      "y": 288.75,
+                                      "w": 18.28,
+                                      "h": 18.25,
+                                      "fill": [
+                                        "#008be2"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "5:39968",
+              "name": "Group 2610942",
+              "type": "INSTANCE",
+              "x": 93,
+              "y": 502.11,
+              "w": 1080.35,
+              "h": 32.11,
+              "component": "Group 2610942",
+              "componentId": "5:18850",
+              "variant": {
+                "Property 1": "Variant2"
+              },
+              "props": {
+                "Property 1": "Variant2"
+              },
+              "children": [
+                {
+                  "id": "I5:39968;5:18851",
+                  "name": "Group 300",
+                  "type": "GROUP",
+                  "x": 683.96,
+                  "y": 0,
+                  "w": 396.39,
+                  "h": 32.11,
+                  "children": [
+                    {
+                      "id": "I5:39968;5:18852",
+                      "name": "Frame 292",
+                      "type": "FRAME",
+                      "x": 732.01,
+                      "y": 8.11,
+                      "w": 25,
+                      "h": 24,
+                      "fill": [
+                        "#008be2"
+                      ],
+                      "stroke": [
+                        "#008be2"
+                      ],
+                      "strokeWidth": 1,
+                      "radius": 4,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          6,
+                          10,
+                          6,
+                          10
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "I5:39968;5:18853",
+                          "name": "1",
+                          "type": "TEXT",
+                          "x": 10,
+                          "y": 6,
+                          "w": 5,
+                          "h": 12,
+                          "fill": [
+                            "#ffffff"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "1",
+                            "family": "Poppins",
+                            "style": "Medium",
+                            "size": 12,
+                            "lineHeight": "100%",
+                            "letterSpacing": "-1%",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I5:39968;5:18854",
+                      "name": "Frame 293",
+                      "type": "FRAME",
+                      "x": 778.79,
+                      "y": 8.11,
+                      "w": 25,
+                      "h": 24,
+                      "fill": [
+                        "#f5f5f5"
+                      ],
+                      "stroke": [
+                        "#eeeeee"
+                      ],
+                      "strokeWidth": 1,
+                      "radius": 4,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          6,
+                          9,
+                          6,
+                          9
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "I5:39968;5:18855",
+                          "name": "2",
+                          "type": "TEXT",
+                          "x": 9,
+                          "y": 6,
+                          "w": 7,
+                          "h": 12,
+                          "fill": [
+                            "#404b52"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "2",
+                            "family": "Poppins",
+                            "style": "Medium",
+                            "size": 12,
+                            "lineHeight": "100%",
+                            "letterSpacing": "-1%",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I5:39968;5:18856",
+                      "name": "Frame 295",
+                      "type": "FRAME",
+                      "x": 871.1,
+                      "y": 8.11,
+                      "w": 26,
+                      "h": 24,
+                      "fill": [
+                        "#f5f5f5"
+                      ],
+                      "stroke": [
+                        "#eeeeee"
+                      ],
+                      "strokeWidth": 1,
+                      "radius": 4,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          6,
+                          9,
+                          6,
+                          9
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "I5:39968;5:18857",
+                          "name": "4",
+                          "type": "TEXT",
+                          "x": 9,
+                          "y": 6,
+                          "w": 8,
+                          "h": 12,
+                          "fill": [
+                            "#404b52"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "4",
+                            "family": "Poppins",
+                            "style": "Medium",
+                            "size": 12,
+                            "lineHeight": "100%",
+                            "letterSpacing": "-1%",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I5:39968;5:18858",
+                      "name": "Frame 296",
+                      "type": "FRAME",
+                      "x": 945.71,
+                      "y": 8.11,
+                      "w": 26,
+                      "h": 24,
+                      "fill": [
+                        "#f5f5f5"
+                      ],
+                      "stroke": [
+                        "#eeeeee"
+                      ],
+                      "strokeWidth": 1,
+                      "radius": 4,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          6,
+                          5,
+                          6,
+                          5
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "I5:39968;5:18859",
+                          "name": "40",
+                          "type": "TEXT",
+                          "x": 5,
+                          "y": 6,
+                          "w": 16,
+                          "h": 12,
+                          "fill": [
+                            "#404b52"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "40",
+                            "family": "Poppins",
+                            "style": "Medium",
+                            "size": 12,
+                            "lineHeight": "100%",
+                            "letterSpacing": "-1%",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I5:39968;5:18860",
+                      "name": "Frame 297",
+                      "type": "FRAME",
+                      "x": 993.75,
+                      "y": 8.11,
+                      "w": 26,
+                      "h": 24,
+                      "fill": [
+                        "#f5f5f5"
+                      ],
+                      "stroke": [
+                        "#eeeeee"
+                      ],
+                      "strokeWidth": 1,
+                      "radius": 4,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          6,
+                          9,
+                          6,
+                          9
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "I5:39968;5:18861",
+                          "name": ">",
+                          "type": "TEXT",
+                          "x": 9,
+                          "y": 6,
+                          "w": 8,
+                          "h": 12,
+                          "fill": [
+                            "#404b52"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": ">",
+                            "family": "Poppins",
+                            "style": "Medium",
+                            "size": 12,
+                            "lineHeight": "100%",
+                            "letterSpacing": "-1%",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I5:39968;5:18862",
+                      "name": "Frame 298",
+                      "type": "FRAME",
+                      "x": 683.96,
+                      "y": 8.11,
+                      "w": 26,
+                      "h": 24,
+                      "fill": [
+                        "#f5f5f5"
+                      ],
+                      "stroke": [
+                        "#eeeeee"
+                      ],
+                      "strokeWidth": 1,
+                      "radius": 4,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          6,
+                          9,
+                          6,
+                          9
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "I5:39968;5:18863",
+                          "name": "<",
+                          "type": "TEXT",
+                          "x": 9,
+                          "y": 6,
+                          "w": 8,
+                          "h": 12,
+                          "fill": [
+                            "#404b52"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "<",
+                            "family": "Poppins",
+                            "style": "Medium",
+                            "size": 12,
+                            "lineHeight": "100%",
+                            "letterSpacing": "-1%",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I5:39968;5:18864",
+                      "name": "...",
+                      "type": "TEXT",
+                      "x": 919.15,
+                      "y": 16.55,
+                      "w": 11.38,
+                      "h": 12.65,
+                      "fill": [
+                        "#000000"
+                      ],
+                      "text": {
+                        "chars": "...",
+                        "family": "Poppins",
+                        "style": "Medium",
+                        "size": 12,
+                        "lineHeight": "100%",
+                        "letterSpacing": "-1%",
+                        "align": "left",
+                        "autoResize": "NONE"
+                      }
+                    },
+                    {
+                      "id": "I5:39968;5:18865",
+                      "name": "Frame 294",
+                      "type": "FRAME",
+                      "x": 825.58,
+                      "y": 8.11,
+                      "w": 24,
+                      "h": 24,
+                      "fill": [
+                        "#f5f5f5"
+                      ],
+                      "stroke": [
+                        "#eeeeee"
+                      ],
+                      "strokeWidth": 1,
+                      "radius": 4,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 10,
+                        "padding": [
+                          6,
+                          8,
+                          6,
+                          8
+                        ],
+                        "align": "CENTER",
+                        "cross": "CENTER",
+                        "sizing": [
+                          "AUTO",
+                          "AUTO"
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "I5:39968;5:18866",
+                          "name": "3",
+                          "type": "TEXT",
+                          "x": 8,
+                          "y": 6,
+                          "w": 8,
+                          "h": 12,
+                          "fill": [
+                            "#404b52"
+                          ],
+                          "sizing": [
+                            "HUG",
+                            "HUG"
+                          ],
+                          "text": {
+                            "chars": "3",
+                            "family": "Poppins",
+                            "style": "Medium",
+                            "size": 12,
+                            "lineHeight": "100%",
+                            "letterSpacing": "-1%",
+                            "align": "left",
+                            "autoResize": "WIDTH_AND_HEIGHT"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I5:39968;5:18867",
+                      "name": "Group 987",
+                      "type": "GROUP",
+                      "x": 1031.96,
+                      "y": 0,
+                      "w": 48.39,
+                      "h": 32,
+                      "children": [
+                        {
+                          "id": "I5:39968;5:18868",
+                          "name": "Frame",
+                          "type": "FRAME",
+                          "x": 1063.07,
+                          "y": 12.49,
+                          "w": 16.59,
+                          "h": 14.63,
+                          "fill": [
+                            {
+                              "visible": false,
+                              "type": "SOLID"
+                            }
+                          ],
+                          "clip": true,
+                          "children": [
+                            {
+                              "id": "I5:39968;5:18869",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 4.84,
+                              "y": 6.1,
+                              "w": 6.91,
+                              "h": 3.05,
+                              "fill": [
+                                "#6b7280"
+                              ],
+                              "constraints": {
+                                "h": "SCALE",
+                                "v": "SCALE"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I5:39968;5:18870",
+                          "name": "6",
+                          "type": "TEXT",
+                          "x": 1038.96,
+                          "y": 13.71,
+                          "w": 11.75,
+                          "h": 11.58,
+                          "fill": [
+                            "#000000"
+                          ],
+                          "text": {
+                            "chars": "6",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 13,
+                            "lineHeight": 18.59,
+                            "letterSpacing": 0.14,
+                            "align": "center",
+                            "valign": "center",
+                            "autoResize": "NONE"
+                          }
+                        },
+                        {
+                          "id": "I5:39968;5:18871",
+                          "name": "Rectangle",
+                          "type": "RECTANGLE",
+                          "x": 1031.96,
+                          "y": 4.56,
+                          "w": 48.39,
+                          "h": 27.44,
+                          "stroke": [
+                            "#e6e8f0"
+                          ],
+                          "strokeWidth": 1,
+                          "radius": 4
+                        },
+                        {
+                          "id": "I5:39968;5:18872",
+                          "name": "Rectangle 405",
+                          "type": "RECTANGLE",
+                          "x": 1036.96,
+                          "y": 0,
+                          "w": 22,
+                          "h": 10,
+                          "fill": [
+                            "#ffffff"
+                          ]
+                        },
+                        {
+                          "id": "I5:39968;5:18873",
+                          "name": "Row",
+                          "type": "TEXT",
+                          "x": 1038.96,
+                          "y": 2,
+                          "w": 19,
+                          "h": 6,
+                          "fill": [
+                            "#6b7280"
+                          ],
+                          "text": {
+                            "chars": "Row",
+                            "family": "Noto Sans",
+                            "style": "Regular",
+                            "size": 9,
+                            "lineHeight": 23,
+                            "align": "left",
+                            "valign": "center",
+                            "autoResize": "NONE"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

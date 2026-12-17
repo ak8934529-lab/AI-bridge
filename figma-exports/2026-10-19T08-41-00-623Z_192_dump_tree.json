@@ -1,0 +1,3574 @@
+{
+  "id": "40000805:72991",
+  "name": "Results – Club Detail",
+  "type": "FRAME",
+  "x": 1906,
+  "y": 1168,
+  "w": 1366,
+  "h": 768,
+  "fill": [
+    "#ffffff"
+  ],
+  "clip": true,
+  "children": [
+    {
+      "id": "40000805:72992",
+      "name": "Content",
+      "type": "FRAME",
+      "x": 207,
+      "y": 99,
+      "w": 1131,
+      "h": 504.6,
+      "layout": {
+        "dir": "col",
+        "gap": 20,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "align": "MIN",
+        "cross": "MIN",
+        "sizing": [
+          "AUTO",
+          "FIXED"
+        ]
+      },
+      "constraints": {
+        "h": "MIN",
+        "v": "MIN"
+      },
+      "children": [
+        {
+          "id": "40000805:72993",
+          "name": "Filter row",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "w": 1131,
+          "h": 36,
+          "layout": {
+            "dir": "row",
+            "gap": 28,
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align": "SPACE_BETWEEN",
+            "cross": "CENTER",
+            "sizing": [
+              "FIXED",
+              "AUTO"
+            ]
+          },
+          "sizing": [
+            "FILL",
+            "HUG"
+          ],
+          "children": [
+            {
+              "id": "40000805:72994",
+              "name": "Batch filter",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "w": 443,
+              "h": 36,
+              "layout": {
+                "dir": "row",
+                "gap": 8,
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "align": "MIN",
+                "cross": "CENTER",
+                "sizing": [
+                  "AUTO",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "HUG",
+                "HUG"
+              ],
+              "children": [
+                {
+                  "id": "40000805:72995",
+                  "name": "Batch",
+                  "type": "TEXT",
+                  "x": 0,
+                  "y": 11,
+                  "w": 35,
+                  "h": 14,
+                  "fill": [
+                    "#858494"
+                  ],
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "text": {
+                    "chars": "Batch",
+                    "family": "Rubik",
+                    "style": "Medium",
+                    "size": 12,
+                    "lineHeight": "auto",
+                    "align": "left",
+                    "autoResize": "WIDTH_AND_HEIGHT"
+                  }
+                },
+                {
+                  "id": "40000805:72996",
+                  "name": "Button / All batches",
+                  "type": "INSTANCE",
+                  "x": 43,
+                  "y": 1,
+                  "w": 102,
+                  "h": 34,
+                  "fill": [
+                    "#6a5ae0"
+                  ],
+                  "radius": 8,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 0,
+                    "padding": [
+                      10,
+                      20,
+                      10,
+                      20
+                    ],
+                    "align": "CENTER",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "component": "Button",
+                  "componentId": "40000803:59721",
+                  "variant": {
+                    "Type": "Primary"
+                  },
+                  "props": {
+                    "Type": "Primary"
+                  },
+                  "childCount": 1
+                },
+                {
+                  "id": "40000805:72998",
+                  "name": "Button / Sem-1 · Section A",
+                  "type": "INSTANCE",
+                  "x": 153,
+                  "y": 0,
+                  "w": 141,
+                  "h": 36,
+                  "stroke": [
+                    "#6a5ae0"
+                  ],
+                  "strokeWidth": 1,
+                  "radius": 8,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 0,
+                    "padding": [
+                      10,
+                      20,
+                      10,
+                      20
+                    ],
+                    "align": "CENTER",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "component": "Button",
+                  "componentId": "40000803:59723",
+                  "variant": {
+                    "Type": "Outline"
+                  },
+                  "props": {
+                    "Type": "Outline"
+                  },
+                  "childCount": 1
+                },
+                {
+                  "id": "40000805:73000",
+                  "name": "Button / Sem-1 · Section B",
+                  "type": "INSTANCE",
+                  "x": 302,
+                  "y": 0,
+                  "w": 141,
+                  "h": 36,
+                  "stroke": [
+                    "#6a5ae0"
+                  ],
+                  "strokeWidth": 1,
+                  "radius": 8,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 0,
+                    "padding": [
+                      10,
+                      20,
+                      10,
+                      20
+                    ],
+                    "align": "CENTER",
+                    "cross": "CENTER",
+                    "sizing": [
+                      "AUTO",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "component": "Button",
+                  "componentId": "40000803:59723",
+                  "variant": {
+                    "Type": "Outline"
+                  },
+                  "props": {
+                    "Type": "Outline"
+                  },
+                  "childCount": 1
+                }
+              ]
+            },
+            {
+              "id": "40000805:73002",
+              "name": "View toggle",
+              "type": "INSTANCE",
+              "x": 965,
+              "y": 0,
+              "w": 166,
+              "h": 36,
+              "layout": {
+                "dir": "row",
+                "gap": -1,
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "align": "MIN",
+                "cross": "MIN",
+                "sizing": [
+                  "AUTO",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "HUG",
+                "HUG"
+              ],
+              "component": "Segmented toggle",
+              "componentId": "40000803:59711",
+              "variant": {
+                "Selected": "Right"
+              },
+              "props": {
+                "Selected": "Right"
+              },
+              "childCount": 2
+            }
+          ]
+        },
+        {
+          "id": "40000805:73007",
+          "name": "Accordion – Test SRMJEE Activity",
+          "type": "FRAME",
+          "x": 0,
+          "y": 56,
+          "w": 1131,
+          "h": 360.8,
+          "fill": [
+            "#ffffff"
+          ],
+          "stroke": [
+            "#efeefc"
+          ],
+          "strokeWidth": 1.399999976158142,
+          "radius": 21.799999237060547,
+          "effects": [
+            {
+              "type": "shadow",
+              "x": 5.4561238288879395,
+              "y": 5.4561238288879395,
+              "blur": 49.1051139831543,
+              "spread": 6.820154666900635,
+              "color": "#150e4914"
+            }
+          ],
+          "effectStyle": "shadow",
+          "clip": true,
+          "layout": {
+            "dir": "col",
+            "gap": 0,
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align": "MIN",
+            "cross": "MIN",
+            "sizing": [
+              "AUTO",
+              "FIXED"
+            ]
+          },
+          "sizing": [
+            "FILL",
+            "HUG"
+          ],
+          "children": [
+            {
+              "id": "40000805:73008",
+              "name": "Accordion header",
+              "type": "INSTANCE",
+              "x": 1.4,
+              "y": 1.4,
+              "w": 1128.2,
+              "h": 65,
+              "fill": [
+                "#ffffff"
+              ],
+              "layout": {
+                "dir": "row",
+                "gap": 20,
+                "padding": [
+                  16,
+                  20,
+                  16,
+                  20
+                ],
+                "align": "MIN",
+                "cross": "CENTER",
+                "sizing": [
+                  "FIXED",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "FILL",
+                "HUG"
+              ],
+              "component": "Accordion header",
+              "componentId": "40000803:59886",
+              "variant": {
+                "State": "Open",
+                "Chip": "Alert"
+              },
+              "props": {
+                "State": "Open",
+                "Chip": "Alert"
+              },
+              "childCount": 4
+            },
+            {
+              "id": "40000805:73017",
+              "name": "Divider",
+              "type": "FRAME",
+              "x": 1.4,
+              "y": 66.4,
+              "w": 1128.2,
+              "h": 1,
+              "fill": [
+                "#efeefc"
+              ],
+              "sizing": [
+                "FILL",
+                "FIXED"
+              ]
+            },
+            {
+              "id": "40000805:73018",
+              "name": "Accordion body",
+              "type": "FRAME",
+              "x": 1.4,
+              "y": 67.4,
+              "w": 1128.2,
+              "h": 292,
+              "layout": {
+                "dir": "col",
+                "gap": 12,
+                "padding": [
+                  12,
+                  20,
+                  20,
+                  20
+                ],
+                "align": "MIN",
+                "cross": "MIN",
+                "sizing": [
+                  "AUTO",
+                  "FIXED"
+                ]
+              },
+              "sizing": [
+                "FILL",
+                "HUG"
+              ],
+              "children": [
+                {
+                  "id": "40000805:73019",
+                  "name": "Export row",
+                  "type": "FRAME",
+                  "x": 20,
+                  "y": 12,
+                  "w": 1088.2,
+                  "h": 30,
+                  "layout": {
+                    "dir": "row",
+                    "gap": 0,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MAX",
+                    "cross": "MIN",
+                    "sizing": [
+                      "FIXED",
+                      "AUTO"
+                    ]
+                  },
+                  "sizing": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000805:73020",
+                      "name": "Export Excel (outline)",
+                      "type": "INSTANCE",
+                      "x": 968.2,
+                      "y": 0,
+                      "w": 120,
+                      "h": 30,
+                      "sizing": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "component": "Component 220",
+                      "componentId": "40000798:23305",
+                      "variant": {
+                        "Property 1": "Frame 1984078047"
+                      },
+                      "props": {
+                        "Property 1": "Frame 1984078047"
+                      },
+                      "childCount": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "40000805:73026",
+                  "name": "Table",
+                  "type": "FRAME",
+                  "x": 20,
+                  "y": 54,
+                  "w": 1088.2,
+                  "h": 218,
+                  "layout": {
+                    "dir": "col",
+                    "gap": 6,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "align": "MIN",
+                    "cross": "MIN",
+                    "sizing": [
+                      "AUTO",
+                      "FIXED"
+                    ]
+                  },
+                  "sizing": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "children": [
+                    {
+                      "id": "40000805:73027",
+                      "name": "Table viewport",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 1088.2,
+                      "h": 206,
+                      "clip": true,
+                      "layout": {
+                        "dir": "col",
+                        "gap": 0,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "align": "MIN",
+                        "cross": "MIN",
+                        "sizing": [
+                          "FIXED",
+                          "FIXED"
+                        ]
+                      },
+                      "sizing": [
+                        "FILL",
+                        "FIXED"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000805:73028",
+                          "name": "Header row",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 1896,
+                          "h": 46,
+                          "fill": [
+                            "#ffffff"
+                          ],
+                          "stroke": [
+                            "#b6aeff"
+                          ],
+                          "strokeWidth": {
+                            "top": 0,
+                            "right": 0,
+                            "bottom": 1,
+                            "left": 0
+                          },
+                          "clip": true,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000805:73029",
+                              "name": "Header / Email",
+                              "type": "INSTANCE",
+                              "x": 190,
+                              "y": 0,
+                              "w": 250,
+                              "h": 46,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71577",
+                              "variant": {
+                                "Align": "Left"
+                              },
+                              "props": {
+                                "Align": "Left"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73031",
+                              "name": "Header / Status",
+                              "type": "INSTANCE",
+                              "x": 440,
+                              "y": 0,
+                              "w": 170,
+                              "h": 46,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71577",
+                              "variant": {
+                                "Align": "Left"
+                              },
+                              "props": {
+                                "Align": "Left"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73033",
+                              "name": "Header / Completed on",
+                              "type": "INSTANCE",
+                              "x": 610,
+                              "y": 0,
+                              "w": 190,
+                              "h": 46,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71577",
+                              "variant": {
+                                "Align": "Left"
+                              },
+                              "props": {
+                                "Align": "Left"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73035",
+                              "name": "Header / Evaluator",
+                              "type": "INSTANCE",
+                              "x": 800,
+                              "y": 0,
+                              "w": 150,
+                              "h": 46,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71577",
+                              "variant": {
+                                "Align": "Left"
+                              },
+                              "props": {
+                                "Align": "Left"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73037",
+                              "name": "Header / Evaluated on",
+                              "type": "INSTANCE",
+                              "x": 950,
+                              "y": 0,
+                              "w": 190,
+                              "h": 46,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71577",
+                              "variant": {
+                                "Align": "Left"
+                              },
+                              "props": {
+                                "Align": "Left"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73039",
+                              "name": "Header / Total marks",
+                              "type": "INSTANCE",
+                              "x": 1140,
+                              "y": 0,
+                              "w": 110,
+                              "h": 46,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71581",
+                              "variant": {
+                                "Align": "Right"
+                              },
+                              "props": {
+                                "Align": "Right"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73041",
+                              "name": "Header / Awarded marks",
+                              "type": "INSTANCE",
+                              "x": 1250,
+                              "y": 0,
+                              "w": 130,
+                              "h": 46,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71581",
+                              "variant": {
+                                "Align": "Right"
+                              },
+                              "props": {
+                                "Align": "Right"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73043",
+                              "name": "Header / Physics",
+                              "type": "INSTANCE",
+                              "x": 1380,
+                              "y": 0,
+                              "w": 140,
+                              "h": 46,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "col",
+                                "gap": 2,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "CENTER",
+                                "cross": "MAX",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71583",
+                              "variant": {
+                                "Align": "Right two-line"
+                              },
+                              "props": {
+                                "Align": "Right two-line"
+                              },
+                              "childCount": 2
+                            },
+                            {
+                              "id": "40000805:73046",
+                              "name": "Header / Chemistry",
+                              "type": "INSTANCE",
+                              "x": 1520,
+                              "y": 0,
+                              "w": 140,
+                              "h": 46,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "col",
+                                "gap": 2,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "CENTER",
+                                "cross": "MAX",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71583",
+                              "variant": {
+                                "Align": "Right two-line"
+                              },
+                              "props": {
+                                "Align": "Right two-line"
+                              },
+                              "childCount": 2
+                            },
+                            {
+                              "id": "40000805:73049",
+                              "name": "Header / Mathematics",
+                              "type": "INSTANCE",
+                              "x": 1660,
+                              "y": 0,
+                              "w": 140,
+                              "h": 46,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "col",
+                                "gap": 2,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "CENTER",
+                                "cross": "MAX",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71583",
+                              "variant": {
+                                "Align": "Right two-line"
+                              },
+                              "props": {
+                                "Align": "Right two-line"
+                              },
+                              "childCount": 2
+                            },
+                            {
+                              "id": "40000805:73052",
+                              "name": "Header / Name",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 0,
+                              "w": 190,
+                              "h": 46,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#e9e6ff"
+                              ],
+                              "strokeWidth": {
+                                "top": 0,
+                                "right": 1,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71577",
+                              "variant": {
+                                "Align": "Left"
+                              },
+                              "props": {
+                                "Align": "Left"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73054",
+                              "name": "Header / Actions",
+                              "type": "INSTANCE",
+                              "x": 995,
+                              "y": 0,
+                              "w": 96,
+                              "h": 46,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#e9e6ff"
+                              ],
+                              "strokeWidth": {
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 1
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Header cell",
+                              "componentId": "40000805:71579",
+                              "variant": {
+                                "Align": "Center"
+                              },
+                              "props": {
+                                "Align": "Center"
+                              },
+                              "childCount": 1
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000805:73056",
+                          "name": "Row – Shubh Agrawal",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 46,
+                          "w": 1896,
+                          "h": 40,
+                          "fill": [
+                            "#ffffff"
+                          ],
+                          "stroke": [
+                            "#b6aeff"
+                          ],
+                          "strokeWidth": {
+                            "top": 0,
+                            "right": 0,
+                            "bottom": 1,
+                            "left": 0
+                          },
+                          "clip": true,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000805:73057",
+                              "name": "Cell / shubh.agrawal@headstart.",
+                              "type": "INSTANCE",
+                              "x": 190,
+                              "y": 0,
+                              "w": 250,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73059",
+                              "name": "Cell",
+                              "type": "FRAME",
+                              "x": 440,
+                              "y": 0,
+                              "w": 170,
+                              "h": 40,
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 8,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "children": [
+                                {
+                                  "id": "40000805:73060",
+                                  "name": "Status chip",
+                                  "type": "INSTANCE",
+                                  "x": 14,
+                                  "y": 9.5,
+                                  "w": 68,
+                                  "h": 21,
+                                  "fill": [
+                                    "#6a5ae038"
+                                  ],
+                                  "radius": 100,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 0,
+                                    "padding": [
+                                      4,
+                                      10,
+                                      4,
+                                      10
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "component": "Chip",
+                                  "componentId": "40000803:59731",
+                                  "variant": {
+                                    "Type": "Success"
+                                  },
+                                  "props": {
+                                    "Type": "Success"
+                                  },
+                                  "childCount": 1
+                                }
+                              ]
+                            },
+                            {
+                              "id": "40000805:73062",
+                              "name": "Cell / 14 Oct 2026, 12:47 PM",
+                              "type": "INSTANCE",
+                              "x": 610,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73064",
+                              "name": "Cell / SRM Evaluator",
+                              "type": "INSTANCE",
+                              "x": 800,
+                              "y": 0,
+                              "w": 150,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73066",
+                              "name": "Cell / 15 Oct 2026, 10:12 AM",
+                              "type": "INSTANCE",
+                              "x": 950,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73068",
+                              "name": "Cell / 120",
+                              "type": "INSTANCE",
+                              "x": 1140,
+                              "y": 0,
+                              "w": 110,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73070",
+                              "name": "Cell / 104",
+                              "type": "INSTANCE",
+                              "x": 1250,
+                              "y": 0,
+                              "w": 130,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71595",
+                              "variant": {
+                                "Style": "Number bold"
+                              },
+                              "props": {
+                                "Style": "Number bold"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73072",
+                              "name": "Cell / 36",
+                              "type": "INSTANCE",
+                              "x": 1380,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73074",
+                              "name": "Cell / 32",
+                              "type": "INSTANCE",
+                              "x": 1520,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73076",
+                              "name": "Cell / 36",
+                              "type": "INSTANCE",
+                              "x": 1660,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73078",
+                              "name": "Cell / Shubh Agrawal",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#e9e6ff"
+                              ],
+                              "strokeWidth": {
+                                "top": 0,
+                                "right": 1,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71589",
+                              "variant": {
+                                "Style": "Name"
+                              },
+                              "props": {
+                                "Style": "Name"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73080",
+                              "name": "Cell (sticky)",
+                              "type": "FRAME",
+                              "x": 995,
+                              "y": 0,
+                              "w": 96,
+                              "h": 40,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#e9e6ff"
+                              ],
+                              "strokeWidth": {
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 1
+                              },
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 8,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "children": [
+                                {
+                                  "id": "40000805:73081",
+                                  "name": "Row actions button",
+                                  "type": "INSTANCE",
+                                  "x": 31,
+                                  "y": 3.5,
+                                  "w": 35,
+                                  "h": 33,
+                                  "sizing": [
+                                    "FIXED",
+                                    "FIXED"
+                                  ],
+                                  "component": "Component 529",
+                                  "componentId": "40000798:25079",
+                                  "variant": {
+                                    "Property 1": "Frame 1984078094"
+                                  },
+                                  "props": {
+                                    "Property 1": "Frame 1984078094"
+                                  },
+                                  "childCount": 1
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000805:73088",
+                          "name": "Row – Shobhit",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 86,
+                          "w": 1896,
+                          "h": 40,
+                          "fill": [
+                            "#ffffff"
+                          ],
+                          "stroke": [
+                            "#b6aeff"
+                          ],
+                          "strokeWidth": {
+                            "top": 0,
+                            "right": 0,
+                            "bottom": 1,
+                            "left": 0
+                          },
+                          "clip": true,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000805:73089",
+                              "name": "Cell / shobhit96rocks@gmail.com",
+                              "type": "INSTANCE",
+                              "x": 190,
+                              "y": 0,
+                              "w": 250,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73091",
+                              "name": "Cell",
+                              "type": "FRAME",
+                              "x": 440,
+                              "y": 0,
+                              "w": 170,
+                              "h": 40,
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 8,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "children": [
+                                {
+                                  "id": "40000805:73092",
+                                  "name": "Status chip",
+                                  "type": "INSTANCE",
+                                  "x": 14,
+                                  "y": 9.5,
+                                  "w": 68,
+                                  "h": 21,
+                                  "fill": [
+                                    "#6a5ae038"
+                                  ],
+                                  "radius": 100,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 0,
+                                    "padding": [
+                                      4,
+                                      10,
+                                      4,
+                                      10
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "component": "Chip",
+                                  "componentId": "40000803:59731",
+                                  "variant": {
+                                    "Type": "Success"
+                                  },
+                                  "props": {
+                                    "Type": "Success"
+                                  },
+                                  "childCount": 1
+                                }
+                              ]
+                            },
+                            {
+                              "id": "40000805:73094",
+                              "name": "Cell / 14 Oct 2026, 12:39 PM",
+                              "type": "INSTANCE",
+                              "x": 610,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73096",
+                              "name": "Cell / Evaluator Test",
+                              "type": "INSTANCE",
+                              "x": 800,
+                              "y": 0,
+                              "w": 150,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73098",
+                              "name": "Cell / 15 Oct 2026, 10:30 AM",
+                              "type": "INSTANCE",
+                              "x": 950,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73100",
+                              "name": "Cell / 120",
+                              "type": "INSTANCE",
+                              "x": 1140,
+                              "y": 0,
+                              "w": 110,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73102",
+                              "name": "Cell / 76",
+                              "type": "INSTANCE",
+                              "x": 1250,
+                              "y": 0,
+                              "w": 130,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71595",
+                              "variant": {
+                                "Style": "Number bold"
+                              },
+                              "props": {
+                                "Style": "Number bold"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73104",
+                              "name": "Cell / 27",
+                              "type": "INSTANCE",
+                              "x": 1380,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73106",
+                              "name": "Cell / 22",
+                              "type": "INSTANCE",
+                              "x": 1520,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73108",
+                              "name": "Cell / 27",
+                              "type": "INSTANCE",
+                              "x": 1660,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73110",
+                              "name": "Cell / Shobhit",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#e9e6ff"
+                              ],
+                              "strokeWidth": {
+                                "top": 0,
+                                "right": 1,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71589",
+                              "variant": {
+                                "Style": "Name"
+                              },
+                              "props": {
+                                "Style": "Name"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73112",
+                              "name": "Cell (sticky)",
+                              "type": "FRAME",
+                              "x": 995,
+                              "y": 0,
+                              "w": 96,
+                              "h": 40,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#e9e6ff"
+                              ],
+                              "strokeWidth": {
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 1
+                              },
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 8,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "children": [
+                                {
+                                  "id": "40000805:73113",
+                                  "name": "Row actions button",
+                                  "type": "INSTANCE",
+                                  "x": 31,
+                                  "y": 3.5,
+                                  "w": 35,
+                                  "h": 33,
+                                  "sizing": [
+                                    "FIXED",
+                                    "FIXED"
+                                  ],
+                                  "component": "Component 529",
+                                  "componentId": "40000798:25079",
+                                  "variant": {
+                                    "Property 1": "Frame 1984078094"
+                                  },
+                                  "props": {
+                                    "Property 1": "Frame 1984078094"
+                                  },
+                                  "childCount": 1
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000805:73120",
+                          "name": "Row – Abhinav",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 126,
+                          "w": 1896,
+                          "h": 40,
+                          "fill": [
+                            "#ffffff"
+                          ],
+                          "stroke": [
+                            "#b6aeff"
+                          ],
+                          "strokeWidth": {
+                            "top": 0,
+                            "right": 0,
+                            "bottom": 1,
+                            "left": 0
+                          },
+                          "clip": true,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000805:73121",
+                              "name": "Cell / abhigtm79@gmail.com",
+                              "type": "INSTANCE",
+                              "x": 190,
+                              "y": 0,
+                              "w": 250,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73123",
+                              "name": "Cell",
+                              "type": "FRAME",
+                              "x": 440,
+                              "y": 0,
+                              "w": 170,
+                              "h": 40,
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 8,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "children": [
+                                {
+                                  "id": "40000805:73124",
+                                  "name": "Status chip",
+                                  "type": "INSTANCE",
+                                  "x": 14,
+                                  "y": 9.5,
+                                  "w": 114,
+                                  "h": 21,
+                                  "fill": [
+                                    "#d0004b38"
+                                  ],
+                                  "radius": 100,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 0,
+                                    "padding": [
+                                      4,
+                                      10,
+                                      4,
+                                      10
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "component": "Chip",
+                                  "componentId": "40000803:59733",
+                                  "variant": {
+                                    "Type": "Alert"
+                                  },
+                                  "props": {
+                                    "Type": "Alert"
+                                  },
+                                  "childCount": 1
+                                }
+                              ]
+                            },
+                            {
+                              "id": "40000805:73126",
+                              "name": "Cell / 14 Oct 2026, 12:31 PM",
+                              "type": "INSTANCE",
+                              "x": 610,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73128",
+                              "name": "Cell / SRM Evaluator",
+                              "type": "INSTANCE",
+                              "x": 800,
+                              "y": 0,
+                              "w": 150,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73130",
+                              "name": "Cell / —",
+                              "type": "INSTANCE",
+                              "x": 950,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73132",
+                              "name": "Cell / 120",
+                              "type": "INSTANCE",
+                              "x": 1140,
+                              "y": 0,
+                              "w": 110,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73134",
+                              "name": "Cell / —",
+                              "type": "INSTANCE",
+                              "x": 1250,
+                              "y": 0,
+                              "w": 130,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71595",
+                              "variant": {
+                                "Style": "Number bold"
+                              },
+                              "props": {
+                                "Style": "Number bold"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73136",
+                              "name": "Cell / —",
+                              "type": "INSTANCE",
+                              "x": 1380,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73138",
+                              "name": "Cell / —",
+                              "type": "INSTANCE",
+                              "x": 1520,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73140",
+                              "name": "Cell / —",
+                              "type": "INSTANCE",
+                              "x": 1660,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73142",
+                              "name": "Cell / Abhinav",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#e9e6ff"
+                              ],
+                              "strokeWidth": {
+                                "top": 0,
+                                "right": 1,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71589",
+                              "variant": {
+                                "Style": "Name"
+                              },
+                              "props": {
+                                "Style": "Name"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73144",
+                              "name": "Cell (sticky)",
+                              "type": "FRAME",
+                              "x": 995,
+                              "y": 0,
+                              "w": 96,
+                              "h": 40,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#e9e6ff"
+                              ],
+                              "strokeWidth": {
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 1
+                              },
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 8,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "children": [
+                                {
+                                  "id": "40000805:73145",
+                                  "name": "Row actions button",
+                                  "type": "INSTANCE",
+                                  "x": 31,
+                                  "y": 3.5,
+                                  "w": 35,
+                                  "h": 33,
+                                  "sizing": [
+                                    "FIXED",
+                                    "FIXED"
+                                  ],
+                                  "component": "Component 529",
+                                  "componentId": "40000798:25079",
+                                  "variant": {
+                                    "Property 1": "Frame 1984078094"
+                                  },
+                                  "props": {
+                                    "Property 1": "Frame 1984078094"
+                                  },
+                                  "childCount": 1
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40000805:73152",
+                          "name": "Row – Sahil Rana",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 166,
+                          "w": 1896,
+                          "h": 40,
+                          "fill": [
+                            "#ffffff"
+                          ],
+                          "stroke": [
+                            "#b6aeff"
+                          ],
+                          "strokeWidth": {
+                            "top": 0,
+                            "right": 0,
+                            "bottom": 1,
+                            "left": 0
+                          },
+                          "clip": true,
+                          "sizing": [
+                            "FIXED",
+                            "FIXED"
+                          ],
+                          "children": [
+                            {
+                              "id": "40000805:73153",
+                              "name": "Cell / sahilstk29@gmail.com",
+                              "type": "INSTANCE",
+                              "x": 190,
+                              "y": 0,
+                              "w": 250,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73155",
+                              "name": "Cell",
+                              "type": "FRAME",
+                              "x": 440,
+                              "y": 0,
+                              "w": 170,
+                              "h": 40,
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 8,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "children": [
+                                {
+                                  "id": "40000805:73156",
+                                  "name": "Status chip",
+                                  "type": "INSTANCE",
+                                  "x": 14,
+                                  "y": 9.5,
+                                  "w": 68,
+                                  "h": 21,
+                                  "fill": [
+                                    "#6a5ae038"
+                                  ],
+                                  "radius": 100,
+                                  "layout": {
+                                    "dir": "row",
+                                    "gap": 0,
+                                    "padding": [
+                                      4,
+                                      10,
+                                      4,
+                                      10
+                                    ],
+                                    "align": "MIN",
+                                    "cross": "CENTER",
+                                    "sizing": [
+                                      "AUTO",
+                                      "AUTO"
+                                    ]
+                                  },
+                                  "sizing": [
+                                    "HUG",
+                                    "HUG"
+                                  ],
+                                  "component": "Chip",
+                                  "componentId": "40000803:59731",
+                                  "variant": {
+                                    "Type": "Success"
+                                  },
+                                  "props": {
+                                    "Type": "Success"
+                                  },
+                                  "childCount": 1
+                                }
+                              ]
+                            },
+                            {
+                              "id": "40000805:73158",
+                              "name": "Cell / 14 Oct 2026, 12:22 PM",
+                              "type": "INSTANCE",
+                              "x": 610,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73160",
+                              "name": "Cell / Evaluator Test",
+                              "type": "INSTANCE",
+                              "x": 800,
+                              "y": 0,
+                              "w": 150,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73162",
+                              "name": "Cell / 15 Oct 2026, 11:05 AM",
+                              "type": "INSTANCE",
+                              "x": 950,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71587",
+                              "variant": {
+                                "Style": "Text"
+                              },
+                              "props": {
+                                "Style": "Text"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73164",
+                              "name": "Cell / 120",
+                              "type": "INSTANCE",
+                              "x": 1140,
+                              "y": 0,
+                              "w": 110,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73166",
+                              "name": "Cell / 62",
+                              "type": "INSTANCE",
+                              "x": 1250,
+                              "y": 0,
+                              "w": 130,
+                              "h": 40,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71595",
+                              "variant": {
+                                "Style": "Number bold"
+                              },
+                              "props": {
+                                "Style": "Number bold"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73168",
+                              "name": "Cell / 22",
+                              "type": "INSTANCE",
+                              "x": 1380,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73170",
+                              "name": "Cell / 18",
+                              "type": "INSTANCE",
+                              "x": 1520,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73172",
+                              "name": "Cell / 22",
+                              "type": "INSTANCE",
+                              "x": 1660,
+                              "y": 0,
+                              "w": 140,
+                              "h": 40,
+                              "fill": [
+                                "#d2cdf638"
+                              ],
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MAX",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71593",
+                              "variant": {
+                                "Style": "Number"
+                              },
+                              "props": {
+                                "Style": "Number"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73174",
+                              "name": "Cell / Sahil Rana",
+                              "type": "INSTANCE",
+                              "x": 0,
+                              "y": 0,
+                              "w": 190,
+                              "h": 40,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#e9e6ff"
+                              ],
+                              "strokeWidth": {
+                                "top": 0,
+                                "right": 1,
+                                "bottom": 0,
+                                "left": 0
+                              },
+                              "layout": {
+                                "dir": "row",
+                                "gap": 0,
+                                "padding": [
+                                  0,
+                                  14,
+                                  0,
+                                  14
+                                ],
+                                "align": "MIN",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "component": "Table / Cell",
+                              "componentId": "40000805:71589",
+                              "variant": {
+                                "Style": "Name"
+                              },
+                              "props": {
+                                "Style": "Name"
+                              },
+                              "childCount": 1
+                            },
+                            {
+                              "id": "40000805:73176",
+                              "name": "Cell (sticky)",
+                              "type": "FRAME",
+                              "x": 995,
+                              "y": 0,
+                              "w": 96,
+                              "h": 40,
+                              "fill": [
+                                "#ffffff"
+                              ],
+                              "stroke": [
+                                "#e9e6ff"
+                              ],
+                              "strokeWidth": {
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 1
+                              },
+                              "clip": true,
+                              "layout": {
+                                "dir": "row",
+                                "gap": 8,
+                                "padding": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "align": "CENTER",
+                                "cross": "CENTER",
+                                "sizing": [
+                                  "FIXED",
+                                  "FIXED"
+                                ]
+                              },
+                              "constraints": {
+                                "h": "MIN",
+                                "v": "MIN"
+                              },
+                              "children": [
+                                {
+                                  "id": "40000805:73177",
+                                  "name": "Row actions button",
+                                  "type": "INSTANCE",
+                                  "x": 31,
+                                  "y": 3.5,
+                                  "w": 35,
+                                  "h": 33,
+                                  "sizing": [
+                                    "FIXED",
+                                    "FIXED"
+                                  ],
+                                  "component": "Component 529",
+                                  "componentId": "40000798:25079",
+                                  "variant": {
+                                    "Property 1": "Frame 1984078094"
+                                  },
+                                  "props": {
+                                    "Property 1": "Frame 1984078094"
+                                  },
+                                  "childCount": 1
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "40000805:73184",
+                      "name": "Horizontal scrollbar",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 212,
+                      "w": 1088.2,
+                      "h": 6,
+                      "fill": [
+                        "#efeefc"
+                      ],
+                      "radius": 3,
+                      "clip": true,
+                      "sizing": [
+                        "FILL",
+                        "FIXED"
+                      ],
+                      "children": [
+                        {
+                          "id": "40000805:73185",
+                          "name": "Thumb",
+                          "type": "RECTANGLE",
+                          "x": 0,
+                          "y": 0,
+                          "w": 628,
+                          "h": 6,
+                          "fill": [
+                            "#b6aeff"
+                          ],
+                          "radius": 3,
+                          "constraints": {
+                            "h": "MIN",
+                            "v": "MIN"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "40000805:73186",
+          "name": "Accordion – B.Tech Sem-1 Mid-Term",
+          "type": "FRAME",
+          "x": 0,
+          "y": 436.8,
+          "w": 1131,
+          "h": 67.8,
+          "fill": [
+            "#ffffff"
+          ],
+          "stroke": [
+            "#efeefc"
+          ],
+          "strokeWidth": 1.399999976158142,
+          "radius": 21.799999237060547,
+          "effects": [
+            {
+              "type": "shadow",
+              "x": 5.4561238288879395,
+              "y": 5.4561238288879395,
+              "blur": 49.1051139831543,
+              "spread": 6.820154666900635,
+              "color": "#150e4914"
+            }
+          ],
+          "effectStyle": "shadow",
+          "clip": true,
+          "layout": {
+            "dir": "col",
+            "gap": 0,
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align": "MIN",
+            "cross": "MIN",
+            "sizing": [
+              "AUTO",
+              "FIXED"
+            ]
+          },
+          "sizing": [
+            "FILL",
+            "HUG"
+          ],
+          "children": [
+            {
+              "id": "40000805:73187",
+              "name": "Accordion header",
+              "type": "INSTANCE",
+              "x": 1.4,
+              "y": 1.4,
+              "w": 1128.2,
+              "h": 65,
+              "fill": [
+                "#ffffff"
+              ],
+              "layout": {
+                "dir": "row",
+                "gap": 20,
+                "padding": [
+                  16,
+                  20,
+                  16,
+                  20
+                ],
+                "align": "MIN",
+                "cross": "CENTER",
+                "sizing": [
+                  "FIXED",
+                  "AUTO"
+                ]
+              },
+              "sizing": [
+                "FILL",
+                "HUG"
+              ],
+              "component": "Accordion header",
+              "componentId": "40000803:59913",
+              "variant": {
+                "State": "Closed",
+                "Chip": "Success"
+              },
+              "props": {
+                "State": "Closed",
+                "Chip": "Success"
+              },
+              "childCount": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40000805:73196",
+      "name": "Sidebar",
+      "type": "INSTANCE",
+      "x": 0,
+      "y": -7,
+      "w": 180.05,
+      "h": 782.27,
+      "fill": [
+        "#3b3d90"
+      ],
+      "clip": true,
+      "layout": {
+        "dir": "col",
+        "gap": 131.6289825439453,
+        "padding": [
+          27.280616760253906,
+          16.36837387084961,
+          27.280616760253906,
+          16.36837387084961
+        ],
+        "align": "SPACE_BETWEEN",
+        "cross": "CENTER",
+        "sizing": [
+          "FIXED",
+          "FIXED"
+        ]
+      },
+      "constraints": {
+        "h": "MIN",
+        "v": "MIN"
+      },
+      "component": "Sidebar",
+      "componentId": "40000798:21089",
+      "variant": {
+        "Property 1": "3"
+      },
+      "props": {
+        "Property 1": "3"
+      },
+      "childCount": 4
+    },
+    {
+      "id": "40000805:73325",
+      "name": "Navbar",
+      "type": "INSTANCE",
+      "x": 180,
+      "y": 0,
+      "w": 1186,
+      "h": 71,
+      "fill": [
+        "#ffffff"
+      ],
+      "effects": [
+        {
+          "type": "shadow",
+          "x": 5.4561238288879395,
+          "y": 5.4561238288879395,
+          "blur": 49.1051139831543,
+          "spread": 6.820154666900635,
+          "color": "#150e4914"
+        }
+      ],
+      "effectStyle": "shadow",
+      "layout": {
+        "dir": "row",
+        "gap": 16.399999618530273,
+        "padding": [
+          16.399999618530273,
+          27.299999237060547,
+          16.399999618530273,
+          27.299999237060547
+        ],
+        "align": "MIN",
+        "cross": "CENTER",
+        "sizing": [
+          "FIXED",
+          "FIXED"
+        ]
+      },
+      "constraints": {
+        "h": "MIN",
+        "v": "MIN"
+      },
+      "component": "Navbar",
+      "componentId": "40000803:63365",
+      "variant": {
+        "Depth": "3"
+      },
+      "props": {
+        "Depth": "3"
+      },
+      "childCount": 2
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+[
+  {
+    "id": "1961101771",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 489,
+      "y": 328
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T13:21:57.169Z",
+    "resolved": true,
+    "message": "Add check box for selection",
+    "replies": [
+      {
+        "author": "aditya",
+        "created_at": "2026-10-11T17:36:52.052Z",
+        "message": "and on selection the actions which can be performed individually will be performed in bulk\n\none toolbar will be shown whcih will have those action iteams"
+      }
+    ]
+  },
+  {
+    "id": "1961101996",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 799,
+      "y": 327
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T13:23:12.555Z",
+    "resolved": true,
+    "message": "If this is not scanned, can we have option to scan here itself.",
+    "replies": []
+  },
+  {
+    "id": "1961106306",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 1261,
+      "y": 255
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T13:49:01.763Z",
+    "resolved": true,
+    "message": "this can be removed, SCAN GOUP Not needed",
+    "replies": []
+  },
+  {
+    "id": "1961106493",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 533,
+      "y": 507
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T13:50:17.603Z",
+    "resolved": true,
+    "message": "in the current structure we show one if document is REUPLOADED that is missing.",
+    "replies": [
+      {
+        "author": "aditya",
+        "created_at": "2026-10-11T17:37:04.846Z",
+        "message": "will be shown with a badge"
+      }
+    ]
+  },
+  {
+    "id": "1961106593",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 940,
+      "y": 292
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T13:51:00.386Z",
+    "resolved": true,
+    "message": "make STATUS only.",
+    "replies": []
+  },
+  {
+    "id": "1961108593",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 1138,
+      "y": 343
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T14:03:43.961Z",
+    "resolved": true,
+    "message": "this can be just Setting button.",
+    "replies": []
+  },
+  {
+    "id": "1961109239",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 1156,
+      "y": 212
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T14:07:40.952Z",
+    "resolved": true,
+    "message": "On NOTIFY student - \n\n* By default, Student Dashboard will have an update\n* Can we give option to select Email, SMS, and Whatsapp to notify the user.",
+    "replies": []
+  },
+  {
+    "id": "1961111619",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 1223,
+      "y": 291
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T14:22:02.978Z",
+    "resolved": true,
+    "message": "Somewhere we need show the name of reviewer.",
+    "replies": []
+  },
+  {
+    "id": "1961111863",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 650,
+      "y": 289
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T14:23:41.275Z",
+    "resolved": true,
+    "message": "How it is going to work in case documents are uploaded by Digilocker? In that you need to show weather it is Manual Upload of through Digilocker.",
+    "replies": [
+      {
+        "author": "aditya",
+        "created_at": "2026-10-11T17:36:02.970Z",
+        "message": "We can add digilocker icon on documents submitted by digilocked"
+      }
+    ]
+  },
+  {
+    "id": "1961339873",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 939,
+      "y": 295
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "aditya",
+    "created_at": "2026-10-11T17:30:21.082Z",
+    "resolved": true,
+    "message": "make STATUS only. \nInstead of Final Status",
+    "replies": []
+  },
+  {
+    "id": "1961339995",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 1145,
+      "y": 336
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "aditya",
+    "created_at": "2026-10-11T17:31:03.377Z",
+    "resolved": true,
+    "message": "Replace actions with 3dots and inside that 3 dost when clicked we will show these options",
+    "replies": []
+  },
+  {
+    "id": "1961340534",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 510,
+      "y": 206
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "aditya",
+    "created_at": "2026-10-11T17:33:57.829Z",
+    "resolved": true,
+    "message": "Treat this All as a filter in dropdown will have values for each section \nas \n1. General Documents \n2. School Documents\n3. etc",
+    "replies": []
+  },
+  {
+    "id": "1961340784",
+    "node_id": "25:25970",
+    "offset": {
+      "x": 508,
+      "y": 255
+    },
+    "node_name": "03 · Document Tab · OCR Subscribed · On-Demand Scan",
+    "author": "aditya",
+    "created_at": "2026-10-11T17:35:27.817Z",
+    "resolved": true,
+    "message": "Accordion patterns will be removed all documents will be shown",
+    "replies": []
+  },
+  {
+    "id": "1964180195",
+    "node_id": "77:46658",
+    "offset": {
+      "x": 906,
+      "y": 651
+    },
+    "node_name": "03a · Document Tab · Documents Selected · Bulk Action Bar",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T14:39:58.990Z",
+    "resolved": false,
+    "message": "It should be only SCAN, re-scan will be only on already scanned doc. \n\nif user is selecting docs of both types and doing scan then one pop-up should appear showing no. of docs which are going to be scanned excluding the number of already scanned docs selected.",
+    "replies": []
+  },
+  {
+    "id": "1964181785",
+    "node_id": "77:46658",
+    "offset": {
+      "x": 684,
+      "y": 327
+    },
+    "node_name": "03a · Document Tab · Documents Selected · Bulk Action Bar",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T14:40:40.094Z",
+    "resolved": false,
+    "message": "Digilocker icon will be part of SCAN STATUS, in this case no AI value needed",
+    "replies": []
+  },
+  {
+    "id": "1964185051",
+    "node_id": "77:46658",
+    "offset": {
+      "x": 1014,
+      "y": 686
+    },
+    "node_name": "03a · Document Tab · Documents Selected · Bulk Action Bar",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T14:42:09.414Z",
+    "resolved": false,
+    "message": "This strip will have Add comment option too. \nRequest upload, Rescan will be removed.",
+    "replies": []
+  },
+  {
+    "id": "1964155486",
+    "node_id": "77:47290",
+    "offset": {
+      "x": 638,
+      "y": 325
+    },
+    "node_name": "03b · Document Tab · Row Menu Open",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T14:28:34.933Z",
+    "resolved": false,
+    "message": "is there possibility that user is uploading doc first time using the digilocker later doing it manually",
+    "replies": []
+  },
+  {
+    "id": "1964163499",
+    "node_id": "80:49335",
+    "offset": {
+      "x": 623,
+      "y": 277
+    },
+    "node_name": "03d · Document Tab · Section Filter Open",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T14:32:13.133Z",
+    "resolved": false,
+    "message": "give multiselect option",
+    "replies": []
+  },
+  {
+    "id": "1963223613",
+    "node_id": "31:73237",
+    "offset": {
+      "x": 564,
+      "y": 363
+    },
+    "node_name": "04 · Document Tab · OCR Subscribed · Auto Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T06:32:00.771Z",
+    "resolved": true,
+    "message": "Name of doc is not that imp, can show that on courser hover at same place.",
+    "replies": []
+  },
+  {
+    "id": "1963229142",
+    "node_id": "31:73237",
+    "offset": {
+      "x": 797,
+      "y": 288
+    },
+    "node_name": "04 · Document Tab · OCR Subscribed · Auto Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T06:35:59.369Z",
+    "resolved": true,
+    "message": "Font size, spacing is not in sync with rest of the CRM design.",
+    "replies": []
+  },
+  {
+    "id": "1963230331",
+    "node_id": "31:73237",
+    "offset": {
+      "x": 739,
+      "y": 320
+    },
+    "node_name": "04 · Document Tab · OCR Subscribed · Auto Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T06:36:47.494Z",
+    "resolved": true,
+    "message": "AI scan Status and And AI response should be two different columns.\n\nChange Column Head to - SCAN STATUS from AI SCAN STATUS\nit will have following responses\n1.  AI Scan Done \n2. Scan button as it is if not done\n3. DigiLocker ( icon or text)\n4. In Progress\n5. Scan Failed ( need to discuss scenarios)\n\nMismatched, Blacklisted, and any other response will be part of another colums - AI Response.",
+    "replies": []
+  },
+  {
+    "id": "1963254361",
+    "node_id": "31:73237",
+    "offset": {
+      "x": 468,
+      "y": 362
+    },
+    "node_name": "04 · Document Tab · OCR Subscribed · Auto Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T06:52:46.539Z",
+    "resolved": true,
+    "message": "Column Order will be:\n\nDocument\nScan Status\nAI Confidence\nAI Response\nReviewed By\nStatus\nComments",
+    "replies": []
+  },
+  {
+    "id": "1963256475",
+    "node_id": "31:73237",
+    "offset": {
+      "x": 1010,
+      "y": 221
+    },
+    "node_name": "04 · Document Tab · OCR Subscribed · Auto Scan",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T06:54:13.283Z",
+    "resolved": true,
+    "message": "this strip should not take extra space, manage between gap of - ALL SECTION -14 and Notify student icon",
+    "replies": []
+  },
+  {
+    "id": "1961112222",
+    "node_id": "14:23247",
+    "offset": {
+      "x": 992,
+      "y": 600
+    },
+    "node_name": "06 · Preview · Rejected",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T14:25:52.647Z",
+    "resolved": true,
+    "message": "Shall we show status of aadhar card verification, if it is done through Govt. portal.\n\nAlso, shall we show status of verification for ABC and DEB id too somewhere here in  doc verification section.",
+    "replies": [
+      {
+        "author": "aditya",
+        "created_at": "2026-10-11T17:39:13.997Z",
+        "message": "If we take any document for that ABC and DEB then we will be showing that verification in that document only \n\nwe can have an badge for showing that it is verified or not"
+      }
+    ]
+  },
+  {
+    "id": "1963224505",
+    "node_id": "14:23247",
+    "offset": {
+      "x": 1063,
+      "y": 410
+    },
+    "node_name": "06 · Preview · Rejected",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T06:32:39.407Z",
+    "resolved": true,
+    "message": "Same as not of doc.",
+    "replies": [
+      {
+        "author": "aditya",
+        "created_at": "2026-10-13T08:23:06.598Z",
+        "message": "would need some clarity"
+      }
+    ]
+  },
+  {
+    "id": "1963225736",
+    "node_id": "14:23247",
+    "offset": {
+      "x": 797,
+      "y": 405
+    },
+    "node_name": "06 · Preview · Rejected",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T06:33:31.251Z",
+    "resolved": true,
+    "message": "Same as name of doc, there would be no second line. design will look clean",
+    "replies": [
+      {
+        "author": "aditya",
+        "created_at": "2026-10-13T08:23:03.272Z",
+        "message": "would need some clarity"
+      }
+    ]
+  },
+  {
+    "id": "1961109841",
+    "node_id": "25:71656",
+    "offset": {
+      "x": 27,
+      "y": 252
+    },
+    "node_name": "07 · Preview · Accepted",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T14:11:22.978Z",
+    "resolved": true,
+    "message": "We can have 3 standard colors, GREEN, BLUE, and RED",
+    "replies": [
+      {
+        "author": "aditya",
+        "created_at": "2026-10-11T17:40:17.322Z",
+        "message": "We have them they represent \nGreen=Accepted\nRejected=Red\nUnder Review=Blue"
+      }
+    ]
+  },
+  {
+    "id": "1961110901",
+    "node_id": "25:71813",
+    "offset": {
+      "x": 362,
+      "y": 136
+    },
+    "node_name": "08 · Preview · Under Review",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T14:17:47.820Z",
+    "resolved": true,
+    "message": "This layout is better where entire screen is being used.",
+    "replies": []
+  },
+  {
+    "id": "1961111056",
+    "node_id": "25:71813",
+    "offset": {
+      "x": 1218,
+      "y": 20
+    },
+    "node_name": "08 · Preview · Under Review",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T14:18:41.417Z",
+    "resolved": true,
+    "message": "This will change",
+    "replies": [
+      {
+        "author": "aditya",
+        "created_at": "2026-10-11T17:43:39.020Z",
+        "message": "In situation where we have an rescan option we will not have an scan option and the document which is scanned will have rescan option"
+      }
+    ]
+  },
+  {
+    "id": "1961111177",
+    "node_id": "25:71813",
+    "offset": {
+      "x": 988,
+      "y": 34
+    },
+    "node_name": "08 · Preview · Under Review",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T14:19:22.896Z",
+    "resolved": true,
+    "message": "Bring next and previous button here",
+    "replies": []
+  },
+  {
+    "id": "1961111411",
+    "node_id": "25:71813",
+    "offset": {
+      "x": 302,
+      "y": 95
+    },
+    "node_name": "08 · Preview · Under Review",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-10T14:20:46.025Z",
+    "resolved": true,
+    "message": "No need to show name of Doc again here",
+    "replies": []
+  },
+  {
+    "id": "1964713452",
+    "node_id": "25:71976",
+    "offset": {
+      "x": 1160,
+      "y": 101
+    },
+    "node_name": "13 · Preview · Tenth Marksheet · Subject Marks Collapsed",
+    "author": "aditya",
+    "created_at": "2026-10-13T20:35:34.078Z",
+    "resolved": false,
+    "message": "need to have a title for this section and the word status can be removes and title style should be like \"Extracted Details\"\n\nalso this should feel like a drodown and comment is saperate from dropdown it hould be visible all the time",
+    "replies": []
+  },
+  {
+    "id": "1964200486",
+    "node_id": "25:72209",
+    "offset": {
+      "x": 1263,
+      "y": 636
+    },
+    "node_name": "14 · Preview · Tenth Marksheet · Subject Marks Expanded",
+    "author": "Alkendra Singh",
+    "created_at": "2026-10-13T14:49:16.637Z",
+    "resolved": false,
+    "message": "This needs to be discussed with dev team.",
+    "replies": [
+      {
+        "author": "aditya",
+        "created_at": "2026-10-13T20:33:09.697Z",
+        "message": "we need to show an AI scan feature for subject marks for the scenerio when user is opted for AI scan"
+      }
+    ]
+  }
+]
